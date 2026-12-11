@@ -12,7 +12,7 @@ uses
   ExtCtrls, Menus, ComCtrls, EditBtn, Spin, DataPortIP, UniqueInstance,
   rxfolderlister, rxclock, RxTimeEdit, lNetComponents, menu, lNet, log, splash,
   registro, setmain, IMP, toolsfalar, DateUtils, hint, Process, uFilaProtocol,
-  uFilaService, uFilaRepositorySQLite;
+  uFilaService, uFilaRepositorySQLite, uIdioma;
 
 const
   intversao = 4;
@@ -178,6 +178,10 @@ type
     item : string;
     FQueueService: TFilaService;
     FQueueRepository: TFilaSQLiteRepository;
+    lbIdioma: TLabel;
+    cbIdioma: TComboBox;
+    FAtualizandoIdioma: Boolean;
+    procedure cbIdiomaChange(Sender: TObject);
     procedure SobreProjeto();
     procedure InicializaPersistencia();
     procedure CarregaFilasDoBanco();
@@ -528,26 +532,26 @@ var
   mensagem: string;
   QueueId: Integer;
   DeskId: string;
-  Action, Ticket, Details: string;
+  LifeAction, Ticket, Details: string;
   LifeOk: Boolean;
 begin
   aSocket.GetMessage(mensagem);
   frmlog.Log('Receive:' + aSocket.PeerAddress + ',msg:' + mensagem);
 
-  if TryParseLifecycleCommand(mensagem, Action, Ticket, DeskId, Details) then
+  if TryParseLifecycleCommand(mensagem, LifeAction, Ticket, DeskId, Details) then
   begin
     LifeOk := False;
 
     if Assigned(FQueueRepository) then
     begin
       try
-        if Action = 'INICIAR' then
+        if LifeAction = 'INICIAR' then
           LifeOk := FQueueRepository.StartService(Ticket, DeskId)
-        else if Action = 'FINALIZAR' then
+        else if LifeAction = 'FINALIZAR' then
           LifeOk := FQueueRepository.FinishService(Ticket, DeskId)
-        else if Action = 'AUSENTE' then
+        else if LifeAction = 'AUSENTE' then
           LifeOk := FQueueRepository.MarkAbsent(Ticket, DeskId)
-        else if Action = 'CANCELAR' then
+        else if LifeAction = 'CANCELAR' then
         begin
           LifeOk := FQueueRepository.CancelTicket(Ticket, DeskId, Details);
           if LifeOk then
@@ -562,12 +566,12 @@ begin
         on E: Exception do
         begin
           LifeOk := False;
-          frmlog.Log('Lifecycle ' + Action + ': ' + E.Message);
+          frmlog.Log('Lifecycle ' + LifeAction + ': ' + E.Message);
         end;
       end;
     end;
 
-    aSocket.SendMessage(EncodeLifecycleResponse(Action, Ticket, LifeOk));
+    aSocket.SendMessage(EncodeLifecycleResponse(LifeAction, Ticket, LifeOk));
   end
   else if TryParseCallRequest(mensagem, QueueId, DeskId) then
   begin
@@ -646,7 +650,18 @@ begin
     if(FileExists(fileimagem.Text)) then
       FSETMAIN.Imagem:= fileimagem.Text
     else
-      ShowMessage('Caminho inválido da imagem.');
+      ShowMessage(Tr('Caminho inválido da imagem.'));
+  end;
+end;
+
+procedure Tfrmmain.cbIdiomaChange(Sender: TObject);
+begin
+  if FAtualizandoIdioma then Exit;
+  if (cbIdioma.ItemIndex >= 0) and (cbIdioma.ItemIndex <= High(IDIOMAS_SUPORTADOS)) then
+  begin
+    DefinirIdioma(IDIOMAS_SUPORTADOS[cbIdioma.ItemIndex].Codigo);
+    SalvarIdiomaConfig(IdiomaAtual);
+    TraduzirTodosFormularios;
   end;
 end;
 
@@ -692,6 +707,27 @@ begin
     Fsetmain.splash :=  not frmSplash.cbnotsplash.Checked;
 
   SobreProjeto();
+
+  lbIdioma := TLabel.Create(Self);
+  lbIdioma.Parent := tbIniciar;
+  lbIdioma.Left := 16;
+  lbIdioma.Top := 16;
+  lbIdioma.Caption := 'Idioma:';
+
+  cbIdioma := TComboBox.Create(Self);
+  cbIdioma.Parent := tbIniciar;
+  cbIdioma.Left := 16;
+  cbIdioma.Top := 36;
+  cbIdioma.Width := 220;
+  FAtualizandoIdioma := True;
+  try
+    PopularComboIdiomas(cbIdioma);
+  finally
+    FAtualizandoIdioma := False;
+  end;
+  cbIdioma.OnChange := @cbIdiomaChange;
+
+  TraduzirTodosFormularios;
 end;
 
 procedure Tfrmmain.FormDestroy(Sender: TObject);
@@ -773,7 +809,7 @@ var
 begin
   if(frmMenu=nil) then
   begin
-    ShowMessage('Aplicação já esta rodando');
+    ShowMessage(Tr('Aplicação já esta rodando'));
     Application.Terminate;
   end;
 end;

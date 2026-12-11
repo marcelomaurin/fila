@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Écran TV</string>
+    <string name="header_title">Panneau d’appel des tickets</string>
+    <string name="label_current_guiche">GUICHET</string>
+    <string name="label_current_senha">TICKET</string>
+    <string name="default_guiche">01</string>
+    <string name="default_senha">A000</string>
+    <string name="history_title">DERNIERS APPELS</string>
+    <string name="default_history_guiche">Guichet %1$d</string>
+    <string name="default_history_senha">----</string>
+    <string name="default_message">Panneau d’appel, veuillez patienter.</string>
+    <string name="status_listening">Écoute sur le port %1$d | IP : %2$s</string>
+    <string name="status_connecting">Connexion...</string>
+    <string name="status_error">Erreur réseau</string>
+    <string name="btn_settings">Paramètres</string>
+    <string name="title_settings">Paramètres du panneau</string>
+    <string name="pref_port">Port TCP</string>
+    <string name="pref_tts_enabled">Activer la voix (TTS)</string>
+    <string name="pref_chime_enabled">Alerte sonore</string>
+    <string name="pref_ads_url">URL des images/annonces</string>
+    <string name="pref_idle_seconds">Délai avant annonces (secondes)</string>
+    <string name="btn_save">Enregistrer et fermer</string>
+    <string name="btn_test">Simuler un appel</string>
+    <string name="btn_check_update">Vérifier les mises à jour</string>
+    <string name="central_admin_title">Administration centrale</string>
+    <string name="pref_panel_id">ID du panneau</string>
+    <string name="pref_panel_name">Nom du panneau (ex. : Accueil principal)</string>
+    <string name="pref_panel_unit">Unité/Emplacement</string>
+    <string name="pref_admin_url">URL web-admin (ex. : http://serveur/fila/web-admin)</string>
+    <string name="pref_panel_token">Jeton du panneau</string>
+    <string name="diagnostics_title">Diagnostic du panneau</string>
+    <string name="diagnostics_loading">Chargement du diagnostic...</string>
+    <string name="media_content">Médias institutionnels</string>
+    <string name="media_offline_cache">Médias en cache hors ligne</string>
+    <string name="pref_language">Langue</string>
+    <string name="tts_call_template">Ticket %1$s, veuillez vous présenter au guichet %2$s</string>
+</resources>

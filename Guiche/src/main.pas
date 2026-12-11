@@ -7,7 +7,7 @@ interface
 uses
   Classes, SysUtils, FileUtil, Forms, Controls, Graphics, Dialogs, ExtCtrls,
   StdCtrls, Menus, ComCtrls, PopupNotifier, Buttons, lNetComponents, lNet,
-  setmain, setup, splash, registro, log, hint, uFilaProtocol;
+  setmain, setup, splash, registro, log, hint, uFilaProtocol, uIdioma;
 
 const Versao = '1.28';
 
@@ -166,12 +166,14 @@ type
     procedure UpdateLifecycleControls;
     procedure SendLifecycle(const AAction, ADetails: string);
     procedure GravaLog(const AMsg: string);
+    procedure OnIdiomaAlterado(Sender: TObject);
   public
     tnFila : TTreeNode;
     tnsel : TTreeNode;
     procedure Rechamar();
     procedure CadastraRaiz();
     procedure AtualizaBotoes();
+    procedure AtualizarIdiomaUI;
   end;
 
 var
@@ -227,7 +229,7 @@ begin
        else
        begin
          //frmHint.MessageHint('Não há senhas a serem chamadas!');
-         ShowMessage('Não há senhas a serem chamadas!');
+         ShowMessage(Tr('Não há senhas a serem chamadas!'));
        end;
   end;
   //ShowMessage(lastcall);
@@ -236,7 +238,7 @@ end;
 
 procedure Tfrmmain.CadastraRaiz();
 begin
-  tnFila := tvFila.Items.AddFirst(nil,'Histórico de Atendimentos');
+  tnFila := tvFila.Items.AddFirst(nil, Tr('Histórico de Atendimentos'));
   tnFila.ImageIndex:= 5;
   tnFila.Expanded:= true;
 end;
@@ -254,11 +256,11 @@ begin
        btTipo4.Visible:= FSetMain.Habilitado04;
        btTipo5.Visible:= FSetMain.Habilitado05;
        if Assigned(lbGuicheHeader) then
-         lbGuicheHeader.Caption := 'GUICHÊ ' + FSetMain.NROGUICHE;
+         lbGuicheHeader.Caption := Tr('GUICHÊ') + ' ' + FSetMain.NROGUICHE;
        if Assigned(lbStatusInfo) then
-         lbStatusInfo.Caption := 'Guichê ' + FSetMain.NROGUICHE + ' • Servidor Fila: ' + FSetMain.IPFILA + ':8095';
+         lbStatusInfo.Caption := Tr('Guichê') + ' ' + FSetMain.NROGUICHE + ' • ' + Tr('Servidor Fila:') + ' ' + FSetMain.IPFILA + ':8095';
        if Assigned(lbConexaoStatus) then
-         lbConexaoStatus.Caption := '● Servidor Fila: ' + FSetMain.IPFILA + ':8095';
+         lbConexaoStatus.Caption := '● ' + Tr('Servidor Fila:') + ' ' + FSetMain.IPFILA + ':8095';
 end;
 
 procedure Tfrmmain.btStartClick(Sender: TObject);
@@ -317,10 +319,62 @@ begin
       FsetMain.SalvaContexto(false);
 end;
 
+procedure Tfrmmain.OnIdiomaAlterado(Sender: TObject);
+begin
+  AtualizarIdiomaUI;
+end;
+
+procedure Tfrmmain.AtualizarIdiomaUI;
+begin
+  TraduzirFormulario(Self);
+  self.Caption := Tr('Guichê de Atendimento') + ' - v' + versao;
+  lbVersao.Caption := 'v' + versao;
+  if Assigned(lbStatusVersao) then
+    lbStatusVersao.Caption := 'Maurinsoft Fila v' + versao;
+  if Assigned(lbAppTitle) then
+    lbAppTitle.Caption := Tr('Guichê de Atendimento');
+  if Assigned(btnHeaderSetup) then
+    btnHeaderSetup.Caption := Tr('Configurações');
+  if Assigned(btnHeaderSobre) then
+    btnHeaderSobre.Caption := Tr('Sobre');
+  if Assigned(lbCallTitle) then
+    lbCallTitle.Caption := Tr('CHAMAR PRÓXIMO');
+  if Assigned(lbCardAtivaTitulo) then
+    lbCardAtivaTitulo.Caption := Tr('SENHA ATIVA NO GUICHÊ');
+  if Assigned(lbHistTitulo) then
+    lbHistTitulo.Caption := Tr('Histórico de Atendimentos Chamados');
+  if Assigned(btnLimparHist) then
+    btnLimparHist.Caption := Tr('Limpar Lista');
+  if Assigned(tnFila) then
+    tnFila.Text := Tr('Histórico de Atendimentos');
+  if Assigned(btIniciarAtendimento) then
+  begin
+    btIniciarAtendimento.Caption := Tr('Iniciar');
+    btIniciarAtendimento.Hint := Tr('Iniciar atendimento presencial desta senha');
+  end;
+  if Assigned(btFinalizarAtendimento) then
+  begin
+    btFinalizarAtendimento.Caption := Tr('Finalizar');
+    btFinalizarAtendimento.Hint := Tr('Concluir atendimento com sucesso');
+  end;
+  if Assigned(btAusenteAtendimento) then
+  begin
+    btAusenteAtendimento.Caption := Tr('Ausente');
+    btAusenteAtendimento.Hint := Tr('Cliente não compareceu ao chamado');
+  end;
+  if Assigned(btCancelarAtendimento) then
+  begin
+    btCancelarAtendimento.Caption := Tr('Cancelar');
+    btCancelarAtendimento.Hint := Tr('Cancelar atendimento com justificativa');
+  end;
+  AtualizaBotoes();
+  UpdateLifecycleControls;
+end;
+
 procedure Tfrmmain.FormCreate(Sender: TObject);
 begin
   frmhint := TfrmHint.create(self);
-  self.Caption := 'Guichê de Atendimento - v' + versao;
+  self.Caption := Tr('Guichê de Atendimento') + ' - v' + versao;
   lbVersao.Caption := 'v' + versao;
   if Assigned(lbStatusVersao) then
     lbStatusVersao.Caption := 'Maurinsoft Fila v' + versao;
@@ -330,26 +384,12 @@ begin
   CarregaContexto();
 
   frmsetup := Tfrmsetup.Create(self);
+  frmsetup.OnIdiomaAlterado := @OnIdiomaAlterado;
   frmLog := TfrmLog.create(self);
   frmSplash.show();
   application.ProcessMessages;
   frmRegistrar := TfrmRegistrar.create(self);
   frmRegistrar.Identifica(); (*Bate na Maurinsoft*)
-
-  if Assigned(lbAppTitle) then
-    lbAppTitle.Caption := 'Guichê de Atendimento';
-  if Assigned(btnHeaderSetup) then
-    btnHeaderSetup.Caption := 'Configurações';
-  if Assigned(btnHeaderSobre) then
-    btnHeaderSobre.Caption := 'Sobre';
-  if Assigned(lbCallTitle) then
-    lbCallTitle.Caption := 'CHAMAR PRÓXIMO';
-  if Assigned(lbCardAtivaTitulo) then
-    lbCardAtivaTitulo.Caption := 'SENHA ATIVA NO GUICHÊ';
-  if Assigned(lbHistTitulo) then
-    lbHistTitulo.Caption := 'Histórico de Atendimentos Chamados';
-  if Assigned(btnLimparHist) then
-    btnLimparHist.Caption := 'Limpar Lista';
 
   AtualizaBotoes();
   lista := TStringList.create;
@@ -361,7 +401,8 @@ begin
   FPendingLifecycleTicket := '';
   FCurrentLifecycleState := '';
   CreateLifecycleControls;
-  UpdateLifecycleControls;
+  AtualizarIdiomaUI;
+  TraduzirTodosFormularios;
 end;
 
 procedure Tfrmmain.FormDestroy(Sender: TObject);
@@ -418,7 +459,7 @@ begin
     FPendingLifecycleAction := '';
     FPendingLifecycleTicket := '';
     UpdateLifecycleControls;
-    ShowMessage('Não foi possível concluir a operação de atendimento: ' + msg);
+    ShowMessage(Tr('Não foi possível concluir a operação de atendimento: ') + msg);
   end;
 end;
 
@@ -439,7 +480,7 @@ begin
     if LifeOk then
     begin
       GravaLog('Atendimento ' + LifeAction + ' confirmado para ' + LifeTicket);
-      frmHint.MessageHint('Senha ' + LifeTicket + ': ' + LifeAction);
+      frmHint.MessageHint(Tr('Senha ') + LifeTicket + ': ' + LifeAction);
 
       if LifeAction = 'INICIAR' then
         FCurrentLifecycleState := 'EM_ATENDIMENTO'
@@ -454,7 +495,7 @@ begin
     else
     begin
       GravaLog('Atendimento ' + LifeAction + ' recusado para ' + LifeTicket);
-      ShowMessage('Operação não permitida para a senha ' + LifeTicket + '.');
+      ShowMessage(TrFmt('Operação não permitida para a senha %s.', [LifeTicket]));
     end;
 
     FPendingLifecycleAction := '';
@@ -476,7 +517,7 @@ begin
         Painel3(strNro, LGuiche);
       end;
 
-      frmHint.MessageHint('Senha:' + strNro);
+      frmHint.MessageHint(Tr('Senha:') + strNro);
       if Assigned(frmLog) then
         frmLog.meLog.Append(strNro + ' - ' + TimeToStr(Now));
 
@@ -487,7 +528,7 @@ begin
       UpdateLifecycleControls;
     end
     else
-      ShowMessage('Fila Vazia');
+      ShowMessage(Tr('Fila Vazia'));
   end
   else
     GravaLog('Resposta invalida recebida do Fila: ' + info);
@@ -695,7 +736,7 @@ begin
        else
        begin
          //frmHint.MessageHint('Não há senhas a serem chamadas!');
-         ShowMessage('Não há senhas a serem chamadas!');
+         ShowMessage(Tr('Não há senhas a serem chamadas!'));
        end;
   end;
   //ShowMessage(lastcall);
@@ -846,25 +887,25 @@ begin
   begin
     if not HasTicket then
     begin
-      lbStatusAtendimento.Caption := '⚪ Livre • Aguardando chamada';
+      lbStatusAtendimento.Caption := Tr('⚪ Livre • Aguardando chamada');
       pnlStatusBadge.Color := $00F1F5F9;
       lbStatusAtendimento.Font.Color := $0064748B;
     end
     else if SameText(FCurrentLifecycleState, 'CHAMADA') then
     begin
-      lbStatusAtendimento.Caption := '🟡 Senha Chamada • Aguardando cliente';
+      lbStatusAtendimento.Caption := Tr('🟡 Senha Chamada • Aguardando cliente');
       pnlStatusBadge.Color := $00C7F3FE; // Amber-100
       lbStatusAtendimento.Font.Color := $000677D9; // Amber-700
     end
     else if SameText(FCurrentLifecycleState, 'EM_ATENDIMENTO') then
     begin
-      lbStatusAtendimento.Caption := '🟢 Em Atendimento no Guichê';
+      lbStatusAtendimento.Caption := Tr('🟢 Em Atendimento no Guichê');
       pnlStatusBadge.Color := $00E7FCDC; // Emerald-100
       lbStatusAtendimento.Font.Color := $0015803D; // Emerald-700
     end
     else
     begin
-      lbStatusAtendimento.Caption := '⚪ Senha ' + TicketText;
+      lbStatusAtendimento.Caption := '⚪ ' + Tr('Senha') + ' ' + TicketText;
       pnlStatusBadge.Color := $00F1F5F9;
       lbStatusAtendimento.Font.Color := $0064748B;
     end;
@@ -889,18 +930,18 @@ begin
        (SameText(FCurrentLifecycleState, 'EM_ATENDIMENTO'))) and not Busy;
 
   if Assigned(lbGuicheHeader) and Assigned(FSetMain) then
-    lbGuicheHeader.Caption := 'GUICHÊ ' + FSetMain.NROGUICHE;
+    lbGuicheHeader.Caption := Tr('GUICHÊ') + ' ' + FSetMain.NROGUICHE;
 
   if Assigned(lbConexaoStatus) and Assigned(FSetMain) then
   begin
     if (LTCPComponent1 <> nil) and LTCPComponent1.Connected then
     begin
-      lbConexaoStatus.Caption := '● Conectado (Fila: ' + FSetMain.IPFILA + ')';
+      lbConexaoStatus.Caption := '● ' + TrFmt('Conectado (Fila: %s)', [FSetMain.IPFILA]);
       lbConexaoStatus.Font.Color := $004ADE80;
     end
     else
     begin
-      lbConexaoStatus.Caption := '● Servidor Fila: ' + FSetMain.IPFILA + ':8095';
+      lbConexaoStatus.Caption := '● ' + Tr('Servidor Fila:') + ' ' + FSetMain.IPFILA + ':8095';
       lbConexaoStatus.Font.Color := $0094A3B8;
     end;
   end;
@@ -913,13 +954,13 @@ begin
   Ticket := CurrentTicket;
   if Ticket = '' then
   begin
-    ShowMessage('Selecione uma senha ou chame uma senha antes desta operação.');
+    ShowMessage(Tr('Selecione uma senha ou chame uma senha antes desta operação.'));
     Exit;
   end;
 
   if FPendingLifecycleAction <> '' then
   begin
-    ShowMessage('Existe uma operação de atendimento aguardando resposta.');
+    ShowMessage(Tr('Existe uma operação de atendimento aguardando resposta.'));
     Exit;
   end;
 
@@ -952,11 +993,11 @@ procedure Tfrmmain.LifecycleAbsentClick(Sender: TObject);
 begin
   if CurrentTicket = '' then
   begin
-    ShowMessage('Nenhuma senha selecionada.');
+    ShowMessage(Tr('Nenhuma senha selecionada.'));
     Exit;
   end;
 
-  if MessageDlg('Confirmar ausência da senha ' + CurrentTicket + '?',
+  if MessageDlg(TrFmt('Confirmar ausência da senha %s?', [CurrentTicket]),
     mtConfirmation, [mbYes, mbNo], 0) = mrYes then
     SendLifecycle('AUSENTE', '');
 end;
@@ -967,13 +1008,13 @@ var
 begin
   if CurrentTicket = '' then
   begin
-    ShowMessage('Nenhuma senha selecionada.');
+    ShowMessage(Tr('Nenhuma senha selecionada.'));
     Exit;
   end;
 
   Reason := '';
-  if InputQuery('Cancelar atendimento',
-    'Informe o motivo do cancelamento da senha ' + CurrentTicket + ':', Reason) then
+  if InputQuery(Tr('Cancelar atendimento'),
+    TrFmt('Informe o motivo do cancelamento da senha %s:', [CurrentTicket]), Reason) then
     SendLifecycle('CANCELAR', Trim(Reason));
 end;
 

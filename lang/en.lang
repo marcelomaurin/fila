@@ -1,0 +1,220 @@
+# Projeto Fila - Language file (en)
+  Configurar Servidores e Guichê	  Configure Servers and Counter
+  Rechamar	  Recall
+  Visualizar Histórico e Logs	  View History and Logs
+&Salvar Configuração	&Save Configuration
+Abreviação 01	Abbreviation 01
+Abreviação 02	Abbreviation 02
+Abreviação 03	Abbreviation 03
+Abreviação 04	Abbreviation 04
+Abreviação 05	Abbreviation 05
+Acessibilidade	Accessibility
+Antigo Painel APP	Legacy Panel APP
+Anuncios	Announcements
+Aplicação Fila	Fila Application
+Aplicação já esta rodando	Application is already running
+Atendimento	Service
+Ausente	Absent
+Banco : 	Database: 
+CHAMAR PROXIMO	CALL NEXT
+CHAMAR PRÓXIMO	CALL NEXT
+CUPOM	TICKET
+Caminho inválido da imagem.	Invalid image path.
+Cancelar	Cancel
+Cancelar atendimento	Cancel service
+Cancelar atendimento com justificativa	Cancel service with reason
+Chama Painel	Call Panel
+Chamar	Call
+Chamar no painel	Call on panel
+Click ou Pressione o botão para imprimir seu ticket	Click or press the button to print your ticket
+Cliente não compareceu ao chamado	Customer did not show up
+Concluir atendimento com sucesso	Complete service successfully
+Conect	Connect
+Conectado (Fila: %s)	Connected (Queue: %s)
+Configuracoes	Settings
+Configurar	Configure
+Configurações	Settings
+Confirmar ausência da senha %s?	Confirm absence for ticket %s?
+Contador - projeto FILA, gerenciador de atendimentos	Contador - FILA project, service manager
+Contagem1	Count 1
+Contagem2	Count 2
+Contagem3	Count 3
+Contagem4	Count 4
+Contagem5	Count 5
+Criado por Marcelo Maurin Martins	Created by Marcelo Maurin Martins
+DATA:	DATE:
+Data:	Date:
+Disconect	Disconnect
+Duvidas ou sugestoes: marcelomaurinmartins@gmail.com	Questions or suggestions: marcelomaurinmartins@gmail.com
+EMPRESA	COMPANY
+Email não é valido!	Email is not valid!
+Email:	Email:
+Empresa	Company
+Erro ao carregar imagem: 	Error loading image: 
+Erro na impressão serial: 	Serial printing error: 
+Erro: 	Error: 
+Esconder Painel Esquerdo	Hide Left Panel
+Executa o programa:	Run program:
+Existe uma operação de atendimento aguardando resposta.	There is a service operation awaiting response.
+FILA - Configuração	FILA - Configuration
+Fala Senha	Speak Ticket
+Fila	Queue
+Fila Vazia	Empty Queue
+Fila1	Queue 1
+Fila2	Queue 2
+Fila3	Queue 3
+Finalizar	Finish
+Fonte Size	Font Size
+GUICHE	COUNTER
+GUICHÊ	COUNTER
+Guiche de Atendimento	Service Counter
+Guiche invalido. Deve ser inteiro >= 0.	Invalid counter. Must be an integer >= 0.
+Guiche pronto para atendimento - Porta 8095	Counter ready for service - Port 8095
+Guichê	Counter
+Guichê 1:	Counter 1:
+Guichê 2:	Counter 2:
+Guichê 3:	Counter 3:
+Guichê 4:	Counter 4:
+Guichê de Atendimento	Service Counter
+Guichê de Atendimento de Senha	Ticket Service Counter
+Guichê:	Counter:
+Habilita 1	Enable 1
+Habilita 2	Enable 2
+Habilita 3	Enable 3
+Habilita 4	Enable 4
+Habilita 5	Enable 5
+Historico de Atendimentos Chamados	Called Service History
+Histórico de Atendimentos	Service History
+Histórico de Atendimentos Chamados	Called Service History
+Hora	Time
+Hora Programada	Scheduled Time
+Hora:	Time:
+IP Falar:	Speak IP:
+IP Fila:	Queue IP:
+IP Painel 01:	Panel 01 IP:
+IP Painel 02:	Panel 02 IP:
+IP Painel 03:	Panel 03 IP:
+IP Painel:	Panel IP:
+Idioma:	Language:
+Imagem	Image
+Imagem apresentada	Displayed image
+Imagem caminho:	Image path:
+Impressora Bluetooth	Bluetooth Printer
+Impressora Elgin i7	Elgin i7 Printer
+Impressora Elgin i9	Elgin i9 Printer
+Impressora Genérica 58mm	Generic 58mm Printer
+Impressora Serial	Serial Printer
+Impressora por Driver	Driver Printer
+Informe o motivo do cancelamento da senha %s:	Enter the cancellation reason for ticket %s:
+Iniciar	Start
+Iniciar ao Entrar	Start on Login
+Iniciar atendimento presencial desta senha	Start in-person service for this ticket
+Itens	Items
+Limpar	Clear
+Limpar Lista	Clear List
+Limpar log	Clear log
+Listagem	Listing
+Listagem01	Listing 01
+Listagem02	Listing 02
+Listagem03	Listing 03
+Listagem04	Listing 04
+Listagem05	Listing 05
+Livre - Aguardando chamada	Free - Waiting for call
+Localizacao	Location
+Localizacao:	Location:
+Log de Ocorrências	Event Log
+Marcar	Mark
+Maximizar ao Iniciar	Maximize on Start
+Mensagem:	Message:
+Modelo:	Model:
+Mostrar	Show
+Nenhuma imagem JPG encontrada na pasta: 	No JPG images found in folder: 
+Nenhuma senha selecionada.	No ticket selected.
+Nome:	Name:
+Nro do Guiche:	Counter No.:
+Não foi possível concluir a operação de atendimento: 	Could not complete the service operation: 
+Não há senhas a serem chamadas!	There are no tickets to call!
+Operação não permitida para a senha %s.	Operation not allowed for ticket %s.
+Painel	Panel
+Painel Android 	Android Panel 
+Painel Desktop	Desktop Panel
+Painel de Atendimento de senhas	Ticket Service Panel
+Painel de chamada, aguarde atendimento.	Call panel, please wait for service.
+Painel:	Panel:
+Papel 58mm	58mm Paper
+Papel 80mm	80mm Paper
+Parametros insuficientes.	Insufficient parameters.
+Pasta de dados do Windows não encontrada: 	Windows data folder not found: 
+Plataforma:	Platform:
+Plataforma: Windows %s (%s bits)	Platform: Windows %s (%s bits)
+Port:	Port:
+Porta Serial:	Serial Port:
+Porta:	Port:
+Preencha os dados do registro!	Please fill in the registration details!
+Principal	Main
+Programação	Schedule
+Projeto FILA, sistema Opensource de emissão de tickets para controle de fila.	FILA Project, an Open Source ticket issuing system for queue control.
+Projeto Open Source	Open Source Project
+Projeto Open Source FILA	FILA Open Source Project
+Protocolo Padrão:	Default Protocol:
+Rechamar	Recall
+Rechamar senha no Painel	Recall ticket on Panel
+Registrar	Register
+Registro	Registration
+Registro de Marcação	Check-in Record
+Registro inserido com sucesso!	Record inserted successfully!
+Registro necessário	Registration required
+Reset automático	Auto reset
+Reset de numeração	Numbering reset
+Rotulo 01	Label 01
+Rotulo 02	Label 02
+Rotulo 03	Label 03
+Rotulo 04	Label 04
+Rotulo 05	Label 05
+Rótulo Topo do Ticket	Ticket Top Label
+SENHA ATIVA NO GUICHE	ACTIVE TICKET AT COUNTER
+SENHA ATIVA NO GUICHÊ	ACTIVE TICKET AT COUNTER
+Sair	Exit
+Salvar	Save
+Selecione uma senha ou chame uma senha antes desta operação.	Select or call a ticket before this operation.
+Seleção tipo papel	Paper type selection
+Senha	Ticket
+Senha 	Ticket 
+Senha vazia nao eh permitida.	Empty ticket is not allowed.
+Senha:	Ticket:
+Senhas	Tickets
+Servidor Fila:	Queue Server:
+Servidores	Servers
+Serviço de Sintetização de Voz	Speech Synthesis Service
+Setup	Setup
+Setup 	Setup 
+Sobre	About
+Speak	Speak
+Speak:	Speak:
+TIPO:	TYPE:
+Tela de Tickets	Tickets Screen
+Tickets	Tickets
+Tipo 1	Type 1
+Tipo 2	Type 2
+Tipo 3	Type 3
+Tipo 4	Type 4
+Tipo 5	Type 5
+Tipo Impressora:	Printer Type:
+Tipo Papel:	Paper Type:
+Tipo Protocolo:	Protocol Type:
+Tipo invalido. Deve ser inteiro.	Invalid type. Must be an integer.
+Tipo:	Type:
+Valores: guiche=%d, senha="%s", tipo=%d	Values: counter=%d, ticket="%s", type=%d
+Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).	Check if table "registro" has column "tipo" (INTEGER).
+Versao:	Version:
+Versão:	Version:
+don´t show again	Don't show again
+habilitado 01	enabled 01
+habilitado 02	enabled 02
+habilitado 03	enabled 03
+habilitado 04	enabled 04
+habilitado 05	enabled 05
+srv Falar:	Speak Server:
+⚪ Livre • Aguardando chamada	⚪ Free • Waiting for call
+🟡 Senha Chamada • Aguardando cliente	🟡 Ticket Called • Waiting for customer
+🟢 Em Atendimento no Guichê	🟢 In Service at Counter

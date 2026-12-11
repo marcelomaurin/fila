@@ -1,0 +1,220 @@
+# Projeto Fila - Language file (ar)
+  Configurar Servidores e Guichê	  إعداد الخوادم والشباك
+  Rechamar	  إعادة النداء
+  Visualizar Histórico e Logs	  عرض السجل والملفات
+&Salvar Configuração	&حفظ الإعدادات
+Abreviação 01	اختصار 01
+Abreviação 02	اختصار 02
+Abreviação 03	اختصار 03
+Abreviação 04	اختصار 04
+Abreviação 05	اختصار 05
+Acessibilidade	إمكانية الوصول
+Antigo Painel APP	تطبيق اللوحة القديم
+Anuncios	الإعلانات
+Aplicação Fila	تطبيق الطابور
+Aplicação já esta rodando	التطبيق قيد التشغيل بالفعل
+Atendimento	الخدمة
+Ausente	غائب
+Banco : 	قاعدة البيانات: 
+CHAMAR PROXIMO	نداء التالي
+CHAMAR PRÓXIMO	نداء التالي
+CUPOM	تذكرة
+Caminho inválido da imagem.	مسار الصورة غير صالح.
+Cancelar	إلغاء
+Cancelar atendimento	إلغاء الخدمة
+Cancelar atendimento com justificativa	إلغاء الخدمة مع ذكر السبب
+Chama Painel	نداء الشاشة
+Chamar	نداء
+Chamar no painel	النداء على الشاشة
+Click ou Pressione o botão para imprimir seu ticket	انقر أو اضغط على الزر لطباعة تذكرتك
+Cliente não compareceu ao chamado	لم يحضر العميل عند النداء
+Concluir atendimento com sucesso	إنهاء الخدمة بنجاح
+Conect	اتصال
+Conectado (Fila: %s)	متصل (الطابور: %s)
+Configuracoes	الإعدادات
+Configurar	إعداد
+Configurações	الإعدادات
+Confirmar ausência da senha %s?	هل تريد تأكيد غياب التذكرة %s؟
+Contador - projeto FILA, gerenciador de atendimentos	Contador - مشروع FILA، مدير الخدمة
+Contagem1	العداد 1
+Contagem2	العداد 2
+Contagem3	العداد 3
+Contagem4	العداد 4
+Contagem5	العداد 5
+Criado por Marcelo Maurin Martins	أنشأه Marcelo Maurin Martins
+DATA:	التاريخ:
+Data:	التاريخ:
+Disconect	قطع الاتصال
+Duvidas ou sugestoes: marcelomaurinmartins@gmail.com	للاستفسارات أو الاقتراحات: marcelomaurinmartins@gmail.com
+EMPRESA	الشركة
+Email não é valido!	البريد الإلكتروني غير صالح!
+Email:	البريد الإلكتروني:
+Empresa	الشركة
+Erro ao carregar imagem: 	خطأ في تحميل الصورة: 
+Erro na impressão serial: 	خطأ في الطباعة التسلسلية: 
+Erro: 	خطأ: 
+Esconder Painel Esquerdo	إخفاء اللوحة اليسرى
+Executa o programa:	تشغيل البرنامج:
+Existe uma operação de atendimento aguardando resposta.	توجد عملية خدمة بانتظار الرد.
+FILA - Configuração	FILA - الإعدادات
+Fala Senha	نطق التذكرة
+Fila	الطابور
+Fila Vazia	الطابور فارغ
+Fila1	طابور 1
+Fila2	طابور 2
+Fila3	طابور 3
+Finalizar	إنهاء
+Fonte Size	حجم الخط
+GUICHE	الشباك
+GUICHÊ	الشباك
+Guiche de Atendimento	شباك الخدمة
+Guiche invalido. Deve ser inteiro >= 0.	رقم شباك غير صالح. يجب أن يكون عددًا صحيحًا >= 0.
+Guiche pronto para atendimento - Porta 8095	الشباك جاهز للخدمة - المنفذ 8095
+Guichê	الشباك
+Guichê 1:	الشباك 1:
+Guichê 2:	الشباك 2:
+Guichê 3:	الشباك 3:
+Guichê 4:	الشباك 4:
+Guichê de Atendimento	شباك الخدمة
+Guichê de Atendimento de Senha	شباك خدمة التذاكر
+Guichê:	الشباك:
+Habilita 1	تفعيل 1
+Habilita 2	تفعيل 2
+Habilita 3	تفعيل 3
+Habilita 4	تفعيل 4
+Habilita 5	تفعيل 5
+Historico de Atendimentos Chamados	سجل النداءات السابقة
+Histórico de Atendimentos	سجل الخدمة
+Histórico de Atendimentos Chamados	سجل النداءات السابقة
+Hora	الوقت
+Hora Programada	الوقت المجدول
+Hora:	الوقت:
+IP Falar:	عنوان IP للنطق:
+IP Fila:	عنوان IP للطابور:
+IP Painel 01:	عنوان IP للشاشة 01:
+IP Painel 02:	عنوان IP للشاشة 02:
+IP Painel 03:	عنوان IP للشاشة 03:
+IP Painel:	عنوان IP للشاشة:
+Idioma:	اللغة:
+Imagem	صورة
+Imagem apresentada	الصورة المعروضة
+Imagem caminho:	مسار الصورة:
+Impressora Bluetooth	طابعة بلوتوث
+Impressora Elgin i7	طابعة Elgin i7
+Impressora Elgin i9	طابعة Elgin i9
+Impressora Genérica 58mm	طابعة عامة 58 مم
+Impressora Serial	طابعة تسلسلية
+Impressora por Driver	طابعة عبر التعريف
+Informe o motivo do cancelamento da senha %s:	أدخل سبب إلغاء التذكرة %s:
+Iniciar	بدء
+Iniciar ao Entrar	البدء عند الدخول
+Iniciar atendimento presencial desta senha	بدء الخدمة الحضورية لهذه التذكرة
+Itens	العناصر
+Limpar	مسح
+Limpar Lista	مسح القائمة
+Limpar log	مسح السجل
+Listagem	القائمة
+Listagem01	قائمة 01
+Listagem02	قائمة 02
+Listagem03	قائمة 03
+Listagem04	قائمة 04
+Listagem05	قائمة 05
+Livre - Aguardando chamada	متاح - بانتظار النداء
+Localizacao	الموقع
+Localizacao:	الموقع:
+Log de Ocorrências	سجل الأحداث
+Marcar	تحديد
+Maximizar ao Iniciar	تكبير عند البدء
+Mensagem:	الرسالة:
+Modelo:	الطراز:
+Mostrar	إظهار
+Nenhuma imagem JPG encontrada na pasta: 	لم يتم العثور على صور JPG في المجلد: 
+Nenhuma senha selecionada.	لم يتم تحديد أي تذكرة.
+Nome:	الاسم:
+Nro do Guiche:	رقم الشباك:
+Não foi possível concluir a operação de atendimento: 	تعذر إتمام عملية الخدمة: 
+Não há senhas a serem chamadas!	لا توجد تذاكر للنداء!
+Operação não permitida para a senha %s.	العملية غير مسموح بها للتذكرة %s.
+Painel	الشاشة
+Painel Android 	شاشة أندرويد 
+Painel Desktop	شاشة سطح المكتب
+Painel de Atendimento de senhas	شاشة خدمة التذاكر
+Painel de chamada, aguarde atendimento.	شاشة النداء، يرجى الانتظار للخدمة.
+Painel:	الشاشة:
+Papel 58mm	ورق 58 مم
+Papel 80mm	ورق 80 مم
+Parametros insuficientes.	معلمات غير كافية.
+Pasta de dados do Windows não encontrada: 	لم يتم العثور على مجلد بيانات ويندوز: 
+Plataforma:	المنصة:
+Plataforma: Windows %s (%s bits)	المنصة: Windows %s (%s بت)
+Port:	المنفذ:
+Porta Serial:	المنفذ التسلسلي:
+Porta:	المنفذ:
+Preencha os dados do registro!	يرجى ملء بيانات التسجيل!
+Principal	الرئيسية
+Programação	الجدولة
+Projeto FILA, sistema Opensource de emissão de tickets para controle de fila.	مشروع FILA، نظام مفتوح المصدر لإصدار التذاكر وإدارة الطوابير.
+Projeto Open Source	مشروع مفتوح المصدر
+Projeto Open Source FILA	مشروع FILA مفتوح المصدر
+Protocolo Padrão:	البروتوكول الافتراضي:
+Rechamar	إعادة النداء
+Rechamar senha no Painel	إعادة نداء التذكرة على الشاشة
+Registrar	تسجيل
+Registro	التسجيل
+Registro de Marcação	سجل التسجيل
+Registro inserido com sucesso!	تم إدراج السجل بنجاح!
+Registro necessário	التسجيل مطلوب
+Reset automático	إعادة ضبط تلقائي
+Reset de numeração	إعادة ضبط الترقيم
+Rotulo 01	تسمية 01
+Rotulo 02	تسمية 02
+Rotulo 03	تسمية 03
+Rotulo 04	تسمية 04
+Rotulo 05	تسمية 05
+Rótulo Topo do Ticket	عنوان أعلى التذكرة
+SENHA ATIVA NO GUICHE	التذكرة النشطة في الشباك
+SENHA ATIVA NO GUICHÊ	التذكرة النشطة في الشباك
+Sair	خروج
+Salvar	حفظ
+Selecione uma senha ou chame uma senha antes desta operação.	حدد تذكرة أو قم بندائها قبل هذه العملية.
+Seleção tipo papel	اختيار نوع الورق
+Senha	التذكرة
+Senha 	التذكرة 
+Senha vazia nao eh permitida.	لا يُسمح بتذكرة فارغة.
+Senha:	التذكرة:
+Senhas	التذاكر
+Servidor Fila:	خادم الطابور:
+Servidores	الخوادم
+Serviço de Sintetização de Voz	خدمة تحويل النص إلى كلام
+Setup	الإعداد
+Setup 	الإعداد 
+Sobre	حول
+Speak	نطق
+Speak:	نطق:
+TIPO:	النوع:
+Tela de Tickets	شاشة التذاكر
+Tickets	التذاكر
+Tipo 1	النوع 1
+Tipo 2	النوع 2
+Tipo 3	النوع 3
+Tipo 4	النوع 4
+Tipo 5	النوع 5
+Tipo Impressora:	نوع الطابعة:
+Tipo Papel:	نوع الورق:
+Tipo Protocolo:	نوع البروتوكول:
+Tipo invalido. Deve ser inteiro.	نوع غير صالح. يجب أن يكون عددًا صحيحًا.
+Tipo:	النوع:
+Valores: guiche=%d, senha="%s", tipo=%d	القيم: الشباك=%d، التذكرة="%s"، النوع=%d
+Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).	تحقق مما إذا كان الجدول "registro" يحتوي على العمود "tipo" (INTEGER).
+Versao:	الإصدار:
+Versão:	الإصدار:
+don´t show again	عدم الإظهار مرة أخرى
+habilitado 01	مفعل 01
+habilitado 02	مفعل 02
+habilitado 03	مفعل 03
+habilitado 04	مفعل 04
+habilitado 05	مفعل 05
+srv Falar:	خادم النطق:
+⚪ Livre • Aguardando chamada	⚪ متاح • بانتظار النداء
+🟡 Senha Chamada • Aguardando cliente	🟡 تم نداء التذكرة • بانتظار العميل
+🟢 Em Atendimento no Guichê	🟢 قيد الخدمة في الشباك

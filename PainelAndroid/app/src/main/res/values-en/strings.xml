@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Panel</string>
+    <string name="header_title">Ticket Service Panel</string>
+    <string name="label_current_guiche">COUNTER</string>
+    <string name="label_current_senha">TICKET</string>
+    <string name="default_guiche">01</string>
+    <string name="default_senha">A000</string>
+    <string name="history_title">LAST CALLS</string>
+    <string name="default_history_guiche">Counter %1$d</string>
+    <string name="default_history_senha">----</string>
+    <string name="default_message">Call panel, please wait for service.</string>
+    <string name="status_listening">Listening on port %1$d | IP: %2$s</string>
+    <string name="status_connecting">Connecting...</string>
+    <string name="status_error">Network error</string>
+    <string name="btn_settings">Settings</string>
+    <string name="title_settings">Panel Settings</string>
+    <string name="pref_port">TCP Port</string>
+    <string name="pref_tts_enabled">Enable Voice (TTS)</string>
+    <string name="pref_chime_enabled">Sound Alert</string>
+    <string name="pref_ads_url">Images/Ads URL</string>
+    <string name="pref_idle_seconds">Idle Time for Ads (seconds)</string>
+    <string name="btn_save">Save &amp; Close</string>
+    <string name="btn_test">Simulate Call</string>
+    <string name="btn_check_update">Check for Update</string>
+    <string name="central_admin_title">Central Administration</string>
+    <string name="pref_panel_id">Panel ID</string>
+    <string name="pref_panel_name">Panel Name (e.g., Main Reception)</string>
+    <string name="pref_panel_unit">Unit/Location</string>
+    <string name="pref_admin_url">web-admin URL (e.g., http://server/fila/web-admin)</string>
+    <string name="pref_panel_token">Panel Token</string>
+    <string name="diagnostics_title">Panel Diagnostics</string>
+    <string name="diagnostics_loading">Loading diagnostics...</string>
+    <string name="media_content">Institutional media</string>
+    <string name="media_offline_cache">Media in offline cache</string>
+    <string name="pref_language">Language</string>
+    <string name="tts_call_template">Ticket %1$s, please proceed to counter %2$s</string>
+</resources>

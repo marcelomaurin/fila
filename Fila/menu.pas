@@ -7,7 +7,7 @@ interface
 uses
   Classes, SysUtils, FileUtil, Forms, Controls, Graphics, Dialogs, StdCtrls,
   ExtCtrls, RLReport, LazSerial, Impressao, Impressao2, imp_ELGINI9,
-  cupom,funcoes, imp, setmain, toolsfalar, hint;
+  cupom,funcoes, imp, setmain, toolsfalar, hint, uIdioma;
 
 
 
@@ -223,7 +223,7 @@ begin
     on E: EInOutError do
       ShowMessage(E.ClassName + ' / ' + E.Message);
     on E: Exception do
-      ShowMessage('Erro na impressão serial: ' + E.Message);
+      ShowMessage(Tr('Erro na impressão serial: ') + E.Message);
   end;
 end;
 
@@ -301,8 +301,7 @@ begin
   frmcupom := tfrmcupom.create(self);
 
   FIMP := TImp.create(LazSerial1);
-
-
+  TraduzirFormulario(Self);
 end;
 
 procedure TfrmMenu.FormDestroy(Sender: TObject);

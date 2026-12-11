@@ -1,0 +1,220 @@
+# Projeto Fila - Language file (de)
+  Configurar Servidores e Guichê	  Server und Schalter konfigurieren
+  Rechamar	  Erneut aufrufen
+  Visualizar Histórico e Logs	  Verlauf und Protokolle anzeigen
+&Salvar Configuração	&Konfiguration speichern
+Abreviação 01	Abkürzung 01
+Abreviação 02	Abkürzung 02
+Abreviação 03	Abkürzung 03
+Abreviação 04	Abkürzung 04
+Abreviação 05	Abkürzung 05
+Acessibilidade	Barrierefreiheit
+Antigo Painel APP	Alte Panel-App
+Anuncios	Ankündigungen
+Aplicação Fila	Fila-Anwendung
+Aplicação já esta rodando	Anwendung wird bereits ausgeführt
+Atendimento	Bedienung
+Ausente	Abwesend
+Banco : 	Datenbank: 
+CHAMAR PROXIMO	NÄCHSTEN AUFRUFEN
+CHAMAR PRÓXIMO	NÄCHSTEN AUFRUFEN
+CUPOM	TICKET
+Caminho inválido da imagem.	Ungültiger Bildpfad.
+Cancelar	Abbrechen
+Cancelar atendimento	Bedienung abbrechen
+Cancelar atendimento com justificativa	Bedienung mit Begründung abbrechen
+Chama Painel	Anzeige rufen
+Chamar	Aufrufen
+Chamar no painel	Auf Anzeige aufrufen
+Click ou Pressione o botão para imprimir seu ticket	Klicken oder drücken Sie die Taste, um Ihr Ticket zu drucken
+Cliente não compareceu ao chamado	Kunde ist nicht erschienen
+Concluir atendimento com sucesso	Bedienung erfolgreich abschließen
+Conect	Verbinden
+Conectado (Fila: %s)	Verbunden (Warteschlange: %s)
+Configuracoes	Einstellungen
+Configurar	Konfigurieren
+Configurações	Einstellungen
+Confirmar ausência da senha %s?	Abwesenheit für Ticket %s bestätigen?
+Contador - projeto FILA, gerenciador de atendimentos	Contador - FILA-Projekt, Bedienungsmanager
+Contagem1	Zähler 1
+Contagem2	Zähler 2
+Contagem3	Zähler 3
+Contagem4	Zähler 4
+Contagem5	Zähler 5
+Criado por Marcelo Maurin Martins	Erstellt von Marcelo Maurin Martins
+DATA:	DATUM:
+Data:	Datum:
+Disconect	Trennen
+Duvidas ou sugestoes: marcelomaurinmartins@gmail.com	Fragen oder Vorschläge: marcelomaurinmartins@gmail.com
+EMPRESA	UNTERNEHMEN
+Email não é valido!	E-Mail ist ungültig!
+Email:	E-Mail:
+Empresa	Unternehmen
+Erro ao carregar imagem: 	Fehler beim Laden des Bildes: 
+Erro na impressão serial: 	Fehler beim seriellen Druck: 
+Erro: 	Fehler: 
+Esconder Painel Esquerdo	Linkes Panel ausblenden
+Executa o programa:	Programm ausführen:
+Existe uma operação de atendimento aguardando resposta.	Ein Bedienungsvorgang wartet auf Antwort.
+FILA - Configuração	FILA - Konfiguration
+Fala Senha	Ticket ansagen
+Fila	Warteschlange
+Fila Vazia	Warteschlange leer
+Fila1	Warteschlange 1
+Fila2	Warteschlange 2
+Fila3	Warteschlange 3
+Finalizar	Beenden
+Fonte Size	Schriftgröße
+GUICHE	SCHALTER
+GUICHÊ	SCHALTER
+Guiche de Atendimento	Bedienungsschalter
+Guiche invalido. Deve ser inteiro >= 0.	Ungültiger Schalter. Muss eine Ganzzahl >= 0 sein.
+Guiche pronto para atendimento - Porta 8095	Schalter bereit - Port 8095
+Guichê	Schalter
+Guichê 1:	Schalter 1:
+Guichê 2:	Schalter 2:
+Guichê 3:	Schalter 3:
+Guichê 4:	Schalter 4:
+Guichê de Atendimento	Bedienungsschalter
+Guichê de Atendimento de Senha	Ticket-Bedienungsschalter
+Guichê:	Schalter:
+Habilita 1	Aktivieren 1
+Habilita 2	Aktivieren 2
+Habilita 3	Aktivieren 3
+Habilita 4	Aktivieren 4
+Habilita 5	Aktivieren 5
+Historico de Atendimentos Chamados	Verlauf der aufgerufenen Bedienungen
+Histórico de Atendimentos	Bedienungsverlauf
+Histórico de Atendimentos Chamados	Verlauf der aufgerufenen Bedienungen
+Hora	Uhrzeit
+Hora Programada	Geplante Zeit
+Hora:	Uhrzeit:
+IP Falar:	Sprach-IP:
+IP Fila:	Warteschlangen-IP:
+IP Painel 01:	Anzeige 01 IP:
+IP Painel 02:	Anzeige 02 IP:
+IP Painel 03:	Anzeige 03 IP:
+IP Painel:	Anzeige-IP:
+Idioma:	Sprache:
+Imagem	Bild
+Imagem apresentada	Angezeigtes Bild
+Imagem caminho:	Bildpfad:
+Impressora Bluetooth	Bluetooth-Drucker
+Impressora Elgin i7	Elgin i7 Drucker
+Impressora Elgin i9	Elgin i9 Drucker
+Impressora Genérica 58mm	Generischer 58mm-Drucker
+Impressora Serial	Serieller Drucker
+Impressora por Driver	Treiberdrucker
+Informe o motivo do cancelamento da senha %s:	Grund für die Stornierung von Ticket %s eingeben:
+Iniciar	Starten
+Iniciar ao Entrar	Beim Start ausführen
+Iniciar atendimento presencial desta senha	Persönliche Bedienung für dieses Ticket starten
+Itens	Elemente
+Limpar	Leeren
+Limpar Lista	Liste leeren
+Limpar log	Protokoll leeren
+Listagem	Auflistung
+Listagem01	Liste 01
+Listagem02	Liste 02
+Listagem03	Liste 03
+Listagem04	Liste 04
+Listagem05	Liste 05
+Livre - Aguardando chamada	Frei - Wartet auf Aufruf
+Localizacao	Standort
+Localizacao:	Standort:
+Log de Ocorrências	Ereignisprotokoll
+Marcar	Markieren
+Maximizar ao Iniciar	Beim Start maximieren
+Mensagem:	Nachricht:
+Modelo:	Modell:
+Mostrar	Anzeigen
+Nenhuma imagem JPG encontrada na pasta: 	Keine JPG-Bilder im Ordner gefunden: 
+Nenhuma senha selecionada.	Kein Ticket ausgewählt.
+Nome:	Name:
+Nro do Guiche:	Schalternr.:
+Não foi possível concluir a operação de atendimento: 	Bedienungsvorgang konnte nicht abgeschlossen werden: 
+Não há senhas a serem chamadas!	Es gibt keine Tickets zum Aufrufen!
+Operação não permitida para a senha %s.	Vorgang für Ticket %s nicht zulässig.
+Painel	Anzeige
+Painel Android 	Android-Anzeige 
+Painel Desktop	Desktop-Anzeige
+Painel de Atendimento de senhas	Ticket-Anzeigetafel
+Painel de chamada, aguarde atendimento.	Aufrufanzeige, bitte warten Sie.
+Painel:	Anzeige:
+Papel 58mm	58mm-Papier
+Papel 80mm	80mm-Papier
+Parametros insuficientes.	Unzureichende Parameter.
+Pasta de dados do Windows não encontrada: 	Windows-Datenordner nicht gefunden: 
+Plataforma:	Plattform:
+Plataforma: Windows %s (%s bits)	Plattform: Windows %s (%s Bit)
+Port:	Port:
+Porta Serial:	Serieller Port:
+Porta:	Port:
+Preencha os dados do registro!	Bitte füllen Sie die Registrierungsdaten aus!
+Principal	Hauptseite
+Programação	Zeitplan
+Projeto FILA, sistema Opensource de emissão de tickets para controle de fila.	FILA-Projekt, ein Open-Source-Ticketausgabesystem zur Warteschlangensteuerung.
+Projeto Open Source	Open-Source-Projekt
+Projeto Open Source FILA	FILA Open-Source-Projekt
+Protocolo Padrão:	Standardprotokoll:
+Rechamar	Erneut aufrufen
+Rechamar senha no Painel	Ticket auf Anzeige erneut aufrufen
+Registrar	Registrieren
+Registro	Registrierung
+Registro de Marcação	Registrierungseintrag
+Registro inserido com sucesso!	Datensatz erfolgreich eingefügt!
+Registro necessário	Registrierung erforderlich
+Reset automático	Automatischer Reset
+Reset de numeração	Nummerierung zurücksetzen
+Rotulo 01	Beschriftung 01
+Rotulo 02	Beschriftung 02
+Rotulo 03	Beschriftung 03
+Rotulo 04	Beschriftung 04
+Rotulo 05	Beschriftung 05
+Rótulo Topo do Ticket	Ticket-Kopfzeile
+SENHA ATIVA NO GUICHE	AKTIVES TICKET AM SCHALTER
+SENHA ATIVA NO GUICHÊ	AKTIVES TICKET AM SCHALTER
+Sair	Beenden
+Salvar	Speichern
+Selecione uma senha ou chame uma senha antes desta operação.	Wählen oder rufen Sie vor diesem Vorgang ein Ticket auf.
+Seleção tipo papel	Papiertyp-Auswahl
+Senha	Ticket
+Senha 	Ticket 
+Senha vazia nao eh permitida.	Leeres Ticket ist nicht erlaubt.
+Senha:	Ticket:
+Senhas	Tickets
+Servidor Fila:	Warteschlangen-Server:
+Servidores	Server
+Serviço de Sintetização de Voz	Sprachsynthese-Dienst
+Setup	Setup
+Setup 	Setup 
+Sobre	Über
+Speak	Sprechen
+Speak:	Sprechen:
+TIPO:	TYP:
+Tela de Tickets	Ticket-Bildschirm
+Tickets	Tickets
+Tipo 1	Typ 1
+Tipo 2	Typ 2
+Tipo 3	Typ 3
+Tipo 4	Typ 4
+Tipo 5	Typ 5
+Tipo Impressora:	Druckertyp:
+Tipo Papel:	Papiertyp:
+Tipo Protocolo:	Protokolltyp:
+Tipo invalido. Deve ser inteiro.	Ungültiger Typ. Muss eine Ganzzahl sein.
+Tipo:	Typ:
+Valores: guiche=%d, senha="%s", tipo=%d	Werte: Schalter=%d, Ticket="%s", Typ=%d
+Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).	Prüfen Sie, ob die Tabelle "registro" die Spalte "tipo" (INTEGER) hat.
+Versao:	Version:
+Versão:	Version:
+don´t show again	Nicht mehr anzeigen
+habilitado 01	aktiviert 01
+habilitado 02	aktiviert 02
+habilitado 03	aktiviert 03
+habilitado 04	aktiviert 04
+habilitado 05	aktiviert 05
+srv Falar:	Sprachserver:
+⚪ Livre • Aguardando chamada	⚪ Frei • Wartet auf Aufruf
+🟡 Senha Chamada • Aguardando cliente	🟡 Ticket aufgerufen • Wartet auf Kunden
+🟢 Em Atendimento no Guichê	🟢 In Bedienung am Schalter

@@ -6,7 +6,7 @@ interface
 
 uses
   Classes, SysUtils, Forms, Controls, Graphics, Dialogs, StdCtrls, ExtCtrls,
-  lNetComponents, lNet, log;
+  lNetComponents, lNet, log, uIdioma;
 
 type
 
@@ -56,18 +56,19 @@ begin
        end
        else
        begin
-         ShowMessage('Email não é valido!');
+         ShowMessage(Tr('Email não é valido!'));
        end;
   end
   else
   begin
-    Showmessage('Preencha os dados do registro!');
+    Showmessage(Tr('Preencha os dados do registro!'));
   end;
 end;
 
 procedure TfrmRegistrar.FormCreate(Sender: TObject);
 begin
   INFO := '';
+  TraduzirFormulario(Self);
 end;
 
 procedure TfrmRegistrar.FormShow(Sender: TObject);

@@ -1,0 +1,220 @@
+# Projeto Fila - Language file (hi)
+  Configurar Servidores e Guichê	  सर्वर और काउंटर कॉन्फ़िगर करें
+  Rechamar	  पुनः बुलाएं
+  Visualizar Histórico e Logs	  इतिहास और लॉग देखें
+&Salvar Configuração	&कॉन्फ़िगरेशन सहेजें
+Abreviação 01	संक्षेप 01
+Abreviação 02	संक्षेप 02
+Abreviação 03	संक्षेप 03
+Abreviação 04	संक्षेप 04
+Abreviação 05	संक्षेप 05
+Acessibilidade	सुलभता
+Antigo Painel APP	पुराना पैनल ऐप
+Anuncios	घोषणाएँ
+Aplicação Fila	कतार एप्लिकेशन
+Aplicação já esta rodando	एप्लिकेशन पहले से चल रहा है
+Atendimento	सेवा
+Ausente	अनुपस्थित
+Banco : 	डेटाबेस: 
+CHAMAR PROXIMO	अगला बुलाएं
+CHAMAR PRÓXIMO	अगला बुलाएं
+CUPOM	टोकन
+Caminho inválido da imagem.	अमान्य छवि पथ।
+Cancelar	रद्द करें
+Cancelar atendimento	सेवा रद्द करें
+Cancelar atendimento com justificativa	कारण के साथ सेवा रद्द करें
+Chama Painel	पैनल बुलाएं
+Chamar	बुलाएं
+Chamar no painel	पैनल पर बुलाएं
+Click ou Pressione o botão para imprimir seu ticket	अपना टिकट प्रिंट करने के लिए क्लिक करें या बटन दबाएँ
+Cliente não compareceu ao chamado	ग्राहक बुलाने पर नहीं आया
+Concluir atendimento com sucesso	सेवा सफलतापूर्वक पूर्ण करें
+Conect	कनेक्ट
+Conectado (Fila: %s)	कनेक्टेड (कतार: %s)
+Configuracoes	सेटिंग्स
+Configurar	कॉन्फ़िगर करें
+Configurações	सेटिंग्स
+Confirmar ausência da senha %s?	क्या टोकन %s की अनुपस्थिति की पुष्टि करें?
+Contador - projeto FILA, gerenciador de atendimentos	Contador - FILA प्रोजेक्ट, सेवा प्रबंधक
+Contagem1	गिनती 1
+Contagem2	गिनती 2
+Contagem3	गिनती 3
+Contagem4	गिनती 4
+Contagem5	गिनती 5
+Criado por Marcelo Maurin Martins	Marcelo Maurin Martins द्वारा निर्मित
+DATA:	दिनांक:
+Data:	दिनांक:
+Disconect	डिस्कनेक्ट
+Duvidas ou sugestoes: marcelomaurinmartins@gmail.com	प्रश्न या सुझाव: marcelomaurinmartins@gmail.com
+EMPRESA	कंपनी
+Email não é valido!	ईमेल मान्य नहीं है!
+Email:	ईमेल:
+Empresa	कंपनी
+Erro ao carregar imagem: 	छवि लोड करने में त्रुटि: 
+Erro na impressão serial: 	सीरियल प्रिंटिंग त्रुटि: 
+Erro: 	त्रुटि: 
+Esconder Painel Esquerdo	बायाँ पैनल छिपाएँ
+Executa o programa:	प्रोग्राम चलाएँ:
+Existe uma operação de atendimento aguardando resposta.	एक सेवा कार्रवाई प्रतिक्रिया की प्रतीक्षा कर रही है।
+FILA - Configuração	FILA - कॉन्फ़िगरेशन
+Fala Senha	टोकन बोलें
+Fila	कतार
+Fila Vazia	कतार खाली है
+Fila1	कतार 1
+Fila2	कतार 2
+Fila3	कतार 3
+Finalizar	समाप्त करें
+Fonte Size	फ़ॉन्ट आकार
+GUICHE	काउंटर
+GUICHÊ	काउंटर
+Guiche de Atendimento	सेवा काउंटर
+Guiche invalido. Deve ser inteiro >= 0.	अमान्य काउंटर। पूर्णांक >= 0 होना चाहिए।
+Guiche pronto para atendimento - Porta 8095	काउंटर सेवा के लिए तैयार - पोर्ट 8095
+Guichê	काउंटर
+Guichê 1:	काउंटर 1:
+Guichê 2:	काउंटर 2:
+Guichê 3:	काउंटर 3:
+Guichê 4:	काउंटर 4:
+Guichê de Atendimento	सेवा काउंटर
+Guichê de Atendimento de Senha	टोकन सेवा काउंटर
+Guichê:	काउंटर:
+Habilita 1	सक्षम 1
+Habilita 2	सक्षम 2
+Habilita 3	सक्षम 3
+Habilita 4	सक्षम 4
+Habilita 5	सक्षम 5
+Historico de Atendimentos Chamados	बुलाए गए सेवाओं का इतिहास
+Histórico de Atendimentos	सेवा इतिहास
+Histórico de Atendimentos Chamados	बुलाए गए सेवाओं का इतिहास
+Hora	समय
+Hora Programada	निर्धारित समय
+Hora:	समय:
+IP Falar:	स्पीक IP:
+IP Fila:	कतार IP:
+IP Painel 01:	पैनल 01 IP:
+IP Painel 02:	पैनल 02 IP:
+IP Painel 03:	पैनल 03 IP:
+IP Painel:	पैनल IP:
+Idioma:	भाषा:
+Imagem	छवि
+Imagem apresentada	प्रदर्शित छवि
+Imagem caminho:	छवि पथ:
+Impressora Bluetooth	ब्लूटूथ प्रिंटर
+Impressora Elgin i7	Elgin i7 प्रिंटर
+Impressora Elgin i9	Elgin i9 प्रिंटर
+Impressora Genérica 58mm	जेनेरिक 58mm प्रिंटर
+Impressora Serial	सीरियल प्रिंटर
+Impressora por Driver	ड्राइवर प्रिंटर
+Informe o motivo do cancelamento da senha %s:	टोकन %s को रद्द करने का कारण दर्ज करें:
+Iniciar	शुरू करें
+Iniciar ao Entrar	लॉगिन पर शुरू करें
+Iniciar atendimento presencial desta senha	इस टोकन की प्रत्यक्ष सेवा शुरू करें
+Itens	आइटम
+Limpar	साफ़ करें
+Limpar Lista	सूची साफ़ करें
+Limpar log	लॉग साफ़ करें
+Listagem	सूची
+Listagem01	सूची 01
+Listagem02	सूची 02
+Listagem03	सूची 03
+Listagem04	सूची 04
+Listagem05	सूची 05
+Livre - Aguardando chamada	खाली - कॉल की प्रतीक्षा
+Localizacao	स्थान
+Localizacao:	स्थान:
+Log de Ocorrências	घटना लॉग
+Marcar	चिह्नित करें
+Maximizar ao Iniciar	प्रारंभ में अधिकतम करें
+Mensagem:	संदेश:
+Modelo:	मॉडल:
+Mostrar	दिखाएँ
+Nenhuma imagem JPG encontrada na pasta: 	फ़ोल्डर में कोई JPG छवि नहीं मिली: 
+Nenhuma senha selecionada.	कोई टोकन चयनित नहीं है।
+Nome:	नाम:
+Nro do Guiche:	काउंटर संख्या:
+Não foi possível concluir a operação de atendimento: 	सेवा कार्रवाई पूरी नहीं की जा सकी: 
+Não há senhas a serem chamadas!	बुलाने के लिए कोई टोकन नहीं है!
+Operação não permitida para a senha %s.	टोकन %s के लिए कार्रवाई की अनुमति नहीं है।
+Painel	पैनल
+Painel Android 	Android पैनल 
+Painel Desktop	डेस्कटॉप पैनल
+Painel de Atendimento de senhas	टोकन सेवा पैनल
+Painel de chamada, aguarde atendimento.	कॉल पैनल, कृपया सेवा की प्रतीक्षा करें।
+Painel:	पैनल:
+Papel 58mm	58mm पेपर
+Papel 80mm	80mm पेपर
+Parametros insuficientes.	अपर्याप्त पैरामीटर।
+Pasta de dados do Windows não encontrada: 	Windows डेटा फ़ोल्डर नहीं मिला: 
+Plataforma:	प्लेटफ़ॉर्म:
+Plataforma: Windows %s (%s bits)	प्लेटफ़ॉर्म: Windows %s (%s बिट्स)
+Port:	पोर्ट:
+Porta Serial:	सीरियल पोर्ट:
+Porta:	पोर्ट:
+Preencha os dados do registro!	कृपया पंजीकरण विवरण भरें!
+Principal	मुख्य
+Programação	शेड्यूल
+Projeto FILA, sistema Opensource de emissão de tickets para controle de fila.	FILA प्रोजेक्ट, कतार नियंत्रण के लिए ओपन-सोर्स टोकन जारी करने की प्रणाली।
+Projeto Open Source	ओपन सोर्स प्रोजेक्ट
+Projeto Open Source FILA	FILA ओपन सोर्स प्रोजेक्ट
+Protocolo Padrão:	डिफ़ॉल्ट प्रोटोकॉल:
+Rechamar	पुनः बुलाएं
+Rechamar senha no Painel	पैनल पर टोकन पुनः बुलाएं
+Registrar	पंजीकरण करें
+Registro	पंजीकरण
+Registro de Marcação	चेक-इन रिकॉर्ड
+Registro inserido com sucesso!	रिकॉर्ड सफलतापूर्वक जोड़ा गया!
+Registro necessário	पंजीकरण आवश्यक है
+Reset automático	स्वतः रीसेट
+Reset de numeração	संख्या रीसेट
+Rotulo 01	लेबल 01
+Rotulo 02	लेबल 02
+Rotulo 03	लेबल 03
+Rotulo 04	लेबल 04
+Rotulo 05	लेबल 05
+Rótulo Topo do Ticket	टिकट शीर्ष लेबल
+SENHA ATIVA NO GUICHE	काउंटर पर सक्रिय टोकन
+SENHA ATIVA NO GUICHÊ	काउंटर पर सक्रिय टोकन
+Sair	बाहर निकलें
+Salvar	सहेजें
+Selecione uma senha ou chame uma senha antes desta operação.	इस कार्रवाई से पहले कोई टोकन चुनें या बुलाएँ।
+Seleção tipo papel	पेपर प्रकार चयन
+Senha	टोकन
+Senha 	टोकन 
+Senha vazia nao eh permitida.	खाली टोकन की अनुमति नहीं है।
+Senha:	टोकन:
+Senhas	टोकन
+Servidor Fila:	कतार सर्वर:
+Servidores	सर्वर
+Serviço de Sintetização de Voz	वॉइस सिंथेसिस सेवा
+Setup	सेटअप
+Setup 	सेटअप 
+Sobre	के बारे में
+Speak	बोलें
+Speak:	बोलें:
+TIPO:	प्रकार:
+Tela de Tickets	टिकट स्क्रीन
+Tickets	टिकट
+Tipo 1	प्रकार 1
+Tipo 2	प्रकार 2
+Tipo 3	प्रकार 3
+Tipo 4	प्रकार 4
+Tipo 5	प्रकार 5
+Tipo Impressora:	प्रिंटर प्रकार:
+Tipo Papel:	पेपर प्रकार:
+Tipo Protocolo:	प्रोटोकॉल प्रकार:
+Tipo invalido. Deve ser inteiro.	अमान्य प्रकार। पूर्णांक होना चाहिए।
+Tipo:	प्रकार:
+Valores: guiche=%d, senha="%s", tipo=%d	मान: काउंटर=%d, टोकन="%s", प्रकार=%d
+Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).	जाँचें कि क्या तालिका "registro" में कॉलम "tipo" (INTEGER) है।
+Versao:	संस्करण:
+Versão:	संस्करण:
+don´t show again	फिर से न दिखाएँ
+habilitado 01	सक्षम 01
+habilitado 02	सक्षम 02
+habilitado 03	सक्षम 03
+habilitado 04	सक्षम 04
+habilitado 05	सक्षम 05
+srv Falar:	स्पीक सर्वर:
+⚪ Livre • Aguardando chamada	⚪ खाली • कॉल की प्रतीक्षा
+🟡 Senha Chamada • Aguardando cliente	🟡 टोकन बुलाया गया • ग्राहक की प्रतीक्षा
+🟢 Em Atendimento no Guichê	🟢 काउंटर पर सेवा जारी

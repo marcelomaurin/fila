@@ -11,7 +11,7 @@ uses
   IdServerInterceptLogEvent, IdSSLOpenSSL, setmain, IdThread, IdCustomTCPServer,
   IdContext, IdTCPServer, IdCmdTCPServer, IdSimpleServer, IdIOHandlerStack,
   IdIOHandlerStream, IdServerIOHandlerStack, IdIntercept, IdComponent, lNet,
-  toolsfalar, fphttpclient, RegExpr, opensslsockets, URIParser, uFilaProtocol;
+  toolsfalar, fphttpclient, RegExpr, opensslsockets, URIParser, uFilaProtocol, uIdioma;
 
 Const
   Versao = '2.2';
@@ -87,7 +87,10 @@ type
     procedure tmEsperaTimer(Sender: TObject);
     procedure tmImagensTimer(Sender: TObject);
   private
-
+    lbIdioma: TLabel;
+    cbIdioma: TComboBox;
+    FAtualizandoIdioma: Boolean;
+    procedure cbIdiomaChange(Sender: TObject);
     procedure SalvarContexto();
   public
     CurrentImageIndex: Integer;
@@ -549,12 +552,12 @@ begin
     end
     else
     begin
-      ShowMessage('Nenhuma imagem JPG encontrada na pasta: ' + AppDataPath);
+      ShowMessage(Tr('Nenhuma imagem JPG encontrada na pasta: ') + AppDataPath);
       FreeAndNil(ImageList); // Libera a memória se nenhuma imagem for encontrada
     end;
   end
   else
-    ShowMessage('Pasta de dados do Windows não encontrada: ' + AppDataPath);
+    ShowMessage(Tr('Pasta de dados do Windows não encontrada: ') + AppDataPath);
 end;
 
 procedure Tfrmmain.ShowNextImage;
@@ -571,11 +574,22 @@ begin
         CurrentImageIndex := 0; // Reinicia o índice quando chegar ao final da lista
     except
       on E: Exception do
-        ShowMessage('Erro ao carregar imagem: ' + E.Message);
+        ShowMessage(Tr('Erro ao carregar imagem: ') + E.Message);
     end;
   end;
 end;
 
+
+procedure Tfrmmain.cbIdiomaChange(Sender: TObject);
+begin
+  if FAtualizandoIdioma then Exit;
+  if (cbIdioma.ItemIndex >= 0) and (cbIdioma.ItemIndex <= High(IDIOMAS_SUPORTADOS)) then
+  begin
+    DefinirIdioma(IDIOMAS_SUPORTADOS[cbIdioma.ItemIndex].Codigo);
+    SalvarIdiomaConfig(IdiomaAtual);
+    TraduzirTodosFormularios;
+  end;
+end;
 
 procedure Tfrmmain.FormCreate(Sender: TObject);
 begin
@@ -609,6 +623,27 @@ begin
   tmImagens.Enabled:= true;
   PageControl1.ActivePage := tsAnuncios;
   lbversao.Caption:= Versao;
+
+  lbIdioma := TLabel.Create(Self);
+  lbIdioma.Parent := tbConfig;
+  lbIdioma.Left := 8;
+  lbIdioma.Top := 184;
+  lbIdioma.Caption := 'Idioma:';
+
+  cbIdioma := TComboBox.Create(Self);
+  cbIdioma.Parent := tbConfig;
+  cbIdioma.Left := 8;
+  cbIdioma.Top := 202;
+  cbIdioma.Width := 220;
+  FAtualizandoIdioma := True;
+  try
+    PopularComboIdiomas(cbIdioma);
+  finally
+    FAtualizandoIdioma := False;
+  end;
+  cbIdioma.OnChange := @cbIdiomaChange;
+
+  TraduzirTodosFormularios;
 
   //Start_srv;
 end;

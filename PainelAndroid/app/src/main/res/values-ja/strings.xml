@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVパネル</string>
+    <string name="header_title">番号呼出パネル</string>
+    <string name="label_current_guiche">窓口</string>
+    <string name="label_current_senha">番号</string>
+    <string name="default_guiche">01</string>
+    <string name="default_senha">A000</string>
+    <string name="history_title">最近の呼出</string>
+    <string name="default_history_guiche">窓口 %1$d</string>
+    <string name="default_history_senha">----</string>
+    <string name="default_message">呼出パネルです。お待ちください。</string>
+    <string name="status_listening">ポート %1$d で待機中 | IP: %2$s</string>
+    <string name="status_connecting">接続中...</string>
+    <string name="status_error">ネットワークエラー</string>
+    <string name="btn_settings">設定</string>
+    <string name="title_settings">パネル設定</string>
+    <string name="pref_port">TCP ポート</string>
+    <string name="pref_tts_enabled">音声読み上げ (TTS)</string>
+    <string name="pref_chime_enabled">通知音</string>
+    <string name="pref_ads_url">画像/広告 URL</string>
+    <string name="pref_idle_seconds">広告表示までの時間（秒）</string>
+    <string name="btn_save">保存して閉じる</string>
+    <string name="btn_test">呼出テスト</string>
+    <string name="btn_check_update">アップデート確認</string>
+    <string name="central_admin_title">中央管理</string>
+    <string name="pref_panel_id">パネル ID</string>
+    <string name="pref_panel_name">パネル名（例：メイン受付）</string>
+    <string name="pref_panel_unit">拠点/場所</string>
+    <string name="pref_admin_url">web-admin URL (例: http://server/fila/web-admin)</string>
+    <string name="pref_panel_token">パネルトークン</string>
+    <string name="diagnostics_title">パネル診断</string>
+    <string name="diagnostics_loading">診断を読み込み中...</string>
+    <string name="media_content">案内メディア</string>
+    <string name="media_offline_cache">オフラインキャッシュ内のメディア</string>
+    <string name="pref_language">言語</string>
+    <string name="tts_call_template">番号 %1$s 番の方、%2$s 番窓口へお越しください</string>
+</resources>

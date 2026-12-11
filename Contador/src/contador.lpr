@@ -3,7 +3,7 @@ program contador;
 {$mode objfpc}{$H+}
 
 uses
-  Classes, SysUtils, Windows, ZConnection, ZDataset;
+  Classes, SysUtils, Windows, ZConnection, ZDataset, uIdiomaCore;
 
 function GetCPUName: string;
 begin
@@ -25,11 +25,11 @@ end;
 
 procedure ShowBanner;
 begin
-  WriteLn('Contador - projeto FILA, gerenciador de atendimentos');
-  WriteLn('Criado por Marcelo Maurin Martins');
-  WriteLn('Projeto Open Source');
-  WriteLn('Duvidas ou sugestoes: marcelomaurinmartins@gmail.com');
-  WriteLn(Format('Plataforma: Windows %s (%s bits)', [GetCPUName, GetBitsStr]));
+  WriteLn(Tr('Contador - projeto FILA, gerenciador de atendimentos'));
+  WriteLn(Tr('Criado por Marcelo Maurin Martins'));
+  WriteLn(Tr('Projeto Open Source'));
+  WriteLn(Tr('Duvidas ou sugestoes: marcelomaurinmartins@gmail.com'));
+  WriteLn(TrFmt('Plataforma: Windows %s (%s bits)', [GetCPUName, GetBitsStr]));
   WriteLn;
 end;
 
@@ -204,6 +204,7 @@ var
   Senha: String;
   Protocol, DatabaseFile, ConfigFile, DriverPath: string;
 begin
+  CarregarIdiomaInicial('pt');
   ShowBanner;
 
   // config ao lado do exe
@@ -216,7 +217,7 @@ begin
   if (ParamCount >= 1) and IsHelpFlag(ParamStr(1)) then begin ShowHelp; Halt(0); end;
   if ParamCount < 3 then
   begin
-    WriteLn('Parametros insuficientes.');
+    WriteLn(Tr('Parametros insuficientes.'));
     ShowHelp; Halt(1);
   end;
 
@@ -224,11 +225,11 @@ begin
   Senha  := ParamStr(2);
   Tipo   := StrToIntDef(ParamStr(3), Low(Integer));
 
-  if Guiche < 0 then begin WriteLn('Guiche invalido. Deve ser inteiro >= 0.'); Halt(1); end;
-  if Trim(Senha) = '' then begin WriteLn('Senha vazia nao eh permitida.'); Halt(1); end;
+  if Guiche < 0 then begin WriteLn(Tr('Guiche invalido. Deve ser inteiro >= 0.')); Halt(1); end;
+  if Trim(Senha) = '' then begin WriteLn(Tr('Senha vazia nao eh permitida.')); Halt(1); end;
   if (ParamStr(3) = '') or (Tipo = Low(Integer)) then
   begin
-    WriteLn('Tipo invalido. Deve ser inteiro.'); Halt(1);
+    WriteLn(Tr('Tipo invalido. Deve ser inteiro.')); Halt(1);
   end;
 
   LoadConfig(ConfigFile, Protocol, DatabaseFile, DriverPath);
@@ -261,14 +262,14 @@ begin
     Query.ParamByName('tipo').AsInteger   := Tipo;
     Query.ExecSQL;
 
-    WriteLn('Registro inserido com sucesso!');
-    WriteLn('Banco : ', DatabaseFile);
-    WriteLn(Format('Valores: guiche=%d, senha="%s", tipo=%d', [Guiche, Senha, Tipo]));
+    WriteLn(Tr('Registro inserido com sucesso!'));
+    WriteLn(Tr('Banco : '), DatabaseFile);
+    WriteLn(TrFmt('Valores: guiche=%d, senha="%s", tipo=%d', [Guiche, Senha, Tipo]));
   except
     on E: Exception do
     begin
-      WriteLn('Erro: ', E.Message);
-      WriteLn('Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).');
+      WriteLn(Tr('Erro: '), E.Message);
+      WriteLn(Tr('Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).'));
       Halt(2);
     end;
   end;

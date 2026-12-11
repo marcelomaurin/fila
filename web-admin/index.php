@@ -1,11 +1,12 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/i18n.php';
 ?><!doctype html>
-<html lang="pt-BR">
+<html lang="<?= htmlspecialchars($htmlLang, ENT_QUOTES, 'UTF-8') ?>" dir="<?= $htmlDir ?>">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fila - Administração</title>
+<title><?= htmlspecialchars(wt('Fila - Administração'), ENT_QUOTES, 'UTF-8') ?></title>
 <style>
 body{font-family:system-ui,sans-serif;margin:0;background:#f5f6f8;color:#20242a}
 header{padding:18px 24px;background:#fff;border-bottom:1px solid #ddd;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
@@ -26,28 +27,30 @@ small{color:#666}
 </head>
 <body>
 <header>
-  <strong>Projeto Fila — Administração</strong>
-  <a href="panels.php">Painéis TV</a>
-  <a href="media.php">Mídia</a>
-  <a href="releases.php">Releases</a>
-  <input id="token" type="password" placeholder="Token administrativo">
-  <button onclick="saveToken()">Conectar</button>
-  <button onclick="refreshAll()">Atualizar</button>
+  <strong><?= htmlspecialchars(wt('Projeto Fila — Administração'), ENT_QUOTES, 'UTF-8') ?></strong>
+  <a href="panels.php"><?= htmlspecialchars(wt('Painéis TV'), ENT_QUOTES, 'UTF-8') ?></a>
+  <a href="media.php"><?= htmlspecialchars(wt('Mídia'), ENT_QUOTES, 'UTF-8') ?></a>
+  <a href="releases.php"><?= htmlspecialchars(wt('Releases'), ENT_QUOTES, 'UTF-8') ?></a>
+  <?= renderLangSelector() ?>
+  <input id="token" type="password" placeholder="<?= htmlspecialchars(wt('Token administrativo'), ENT_QUOTES, 'UTF-8') ?>">
+  <button onclick="saveToken()"><?= htmlspecialchars(wt('Conectar'), ENT_QUOTES, 'UTF-8') ?></button>
+  <button onclick="refreshAll()"><?= htmlspecialchars(wt('Atualizar'), ENT_QUOTES, 'UTF-8') ?></button>
   <span id="msg"></span>
 </header>
 <main>
   <div class="cards" id="cards"></div>
-  <h2>Senhas recentes</h2>
+  <h2><?= htmlspecialchars(wt('Senhas recentes'), ENT_QUOTES, 'UTF-8') ?></h2>
   <div style="overflow:auto;max-height:65vh">
     <table>
       <thead><tr>
-        <th>Senha</th><th>Fila</th><th>Prioridade</th><th>Status</th>
-        <th>Guichê</th><th>Emitida</th><th>Chamada</th><th>Ações</th>
+        <th><?= htmlspecialchars(wt('Senha'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Fila'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Prioridade'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Status'), ENT_QUOTES, 'UTF-8') ?></th>
+        <th><?= htmlspecialchars(wt('Guichê'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Emitida'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Chamada'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Ações'), ENT_QUOTES, 'UTF-8') ?></th>
       </tr></thead>
       <tbody id="rows"></tbody>
     </table>
   </div>
 </main>
+<?= renderWebI18nScript() ?>
 <script>
 const tokenEl=document.getElementById('token');
 tokenEl.value=localStorage.getItem('filaAdminToken')||'';
@@ -64,10 +67,10 @@ async function refreshStats(){
   const j=await api('api/stats.php');
   const m=j.metrics;
   const cards=[
-    ['Aguardando',m.aguardando],['Chamadas',m.chamadas],['Em atendimento',m.em_atendimento],
-    ['Finalizadas hoje',m.finalizadas_hoje],['Ausentes hoje',m.ausentes_hoje],
-    ['Canceladas hoje',m.canceladas_hoje],['Espera média',fmtSec(m.espera_media_seg)],
-    ['Atendimento médio',fmtSec(m.atendimento_medio_seg)]
+    [WT('Aguardando'),m.aguardando],[WT('Chamadas'),m.chamadas],[WT('Em atendimento'),m.em_atendimento],
+    [WT('Finalizadas hoje'),m.finalizadas_hoje],[WT('Ausentes hoje'),m.ausentes_hoje],
+    [WT('Canceladas hoje'),m.canceladas_hoje],[WT('Espera média'),fmtSec(m.espera_media_seg)],
+    [WT('Atendimento médio'),fmtSec(m.atendimento_medio_seg)]
   ];
   document.getElementById('cards').innerHTML=cards.map(c=>'<div class="card"><small>'+c[0]+'</small><b>'+(c[1]??0)+'</b></div>').join('');
 }
@@ -75,9 +78,9 @@ function buttons(t){
   const c=JSON.stringify(t.codigo);
   const g=JSON.stringify(t.guiche||'');
   let a=[];
-  if(t.status==='CHAMADA') a.push('<button onclick=act("INICIAR",'+c+','+g+')>Iniciar</button>');
-  if(t.status==='EM_ATENDIMENTO') a.push('<button onclick=act("FINALIZAR",'+c+','+g+')>Finalizar</button>');
-  if(['CHAMADA','EM_ATENDIMENTO'].includes(t.status)) a.push('<button onclick=act("AUSENTE",'+c+','+g+')>Ausente</button>');
+  if(t.status==='CHAMADA') a.push('<button onclick=act("INICIAR",'+c+','+g+')>'+WT('Iniciar')+'</button>');
+  if(t.status==='EM_ATENDIMENTO') a.push('<button onclick=act("FINALIZAR",'+c+','+g+')>'+WT('Finalizar')+'</button>');
+  if(['CHAMADA','EM_ATENDIMENTO'].includes(t.status)) a.push('<button onclick=act("AUSENTE",'+c+','+g+')>'+WT('Ausente')+'</button>');
   if(['AGUARDANDO','CHAMADA','EM_ATENDIMENTO'].includes(t.status)) a.push('<button onclick=cancelTicket('+c+','+g+')>Cancelar</button>');
   return a.join('');
 }

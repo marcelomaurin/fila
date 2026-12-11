@@ -32,4 +32,6 @@
     <string name="diagnostics_loading">Carregando diagnóstico...</string>
     <string name="media_content">Mídia institucional</string>
     <string name="media_offline_cache">Mídia em cache offline</string>
+    <string name="pref_language">Idioma</string>
+    <string name="tts_call_template">Senha %1$s, dirija-se ao guichê %2$s</string>
 </resources>

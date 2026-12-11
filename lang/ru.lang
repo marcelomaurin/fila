@@ -1,0 +1,220 @@
+# Projeto Fila - Language file (ru)
+  Configurar Servidores e Guichê	  Настройка серверов и окна
+  Rechamar	  Повторить вызов
+  Visualizar Histórico e Logs	  Просмотр истории и журналов
+&Salvar Configuração	&Сохранить настройки
+Abreviação 01	Сокращение 01
+Abreviação 02	Сокращение 02
+Abreviação 03	Сокращение 03
+Abreviação 04	Сокращение 04
+Abreviação 05	Сокращение 05
+Acessibilidade	Доступность
+Antigo Painel APP	Старое приложение панели
+Anuncios	Объявления
+Aplicação Fila	Приложение Fila
+Aplicação já esta rodando	Приложение уже запущено
+Atendimento	Обслуживание
+Ausente	Не явился
+Banco : 	База данных: 
+CHAMAR PROXIMO	ВЫЗВАТЬ СЛЕДУЮЩЕГО
+CHAMAR PRÓXIMO	ВЫЗВАТЬ СЛЕДУЮЩЕГО
+CUPOM	ТАЛОН
+Caminho inválido da imagem.	Неверный путь к изображению.
+Cancelar	Отмена
+Cancelar atendimento	Отменить обслуживание
+Cancelar atendimento com justificativa	Отменить обслуживание с указанием причины
+Chama Painel	Вызов на панель
+Chamar	Вызвать
+Chamar no painel	Вызвать на панели
+Click ou Pressione o botão para imprimir seu ticket	Нажмите кнопку, чтобы распечатать талон
+Cliente não compareceu ao chamado	Клиент не явился на вызов
+Concluir atendimento com sucesso	Успешно завершить обслуживание
+Conect	Подключить
+Conectado (Fila: %s)	Подключено (Очередь: %s)
+Configuracoes	Настройки
+Configurar	Настроить
+Configurações	Настройки
+Confirmar ausência da senha %s?	Подтвердить неявку по талону %s?
+Contador - projeto FILA, gerenciador de atendimentos	Contador - проект FILA, менеджер обслуживания
+Contagem1	Счётчик 1
+Contagem2	Счётчик 2
+Contagem3	Счётчик 3
+Contagem4	Счётчик 4
+Contagem5	Счётчик 5
+Criado por Marcelo Maurin Martins	Создано Marcelo Maurin Martins
+DATA:	ДАТА:
+Data:	Дата:
+Disconect	Отключить
+Duvidas ou sugestoes: marcelomaurinmartins@gmail.com	Вопросы и предложения: marcelomaurinmartins@gmail.com
+EMPRESA	КОМПАНИЯ
+Email não é valido!	Неверный адрес электронной почты!
+Email:	Эл. почта:
+Empresa	Компания
+Erro ao carregar imagem: 	Ошибка загрузки изображения: 
+Erro na impressão serial: 	Ошибка последовательной печати: 
+Erro: 	Ошибка: 
+Esconder Painel Esquerdo	Скрыть левую панель
+Executa o programa:	Запустить программу:
+Existe uma operação de atendimento aguardando resposta.	Операция обслуживания ожидает ответа.
+FILA - Configuração	FILA - Настройка
+Fala Senha	Озвучить талон
+Fila	Очередь
+Fila Vazia	Очередь пуста
+Fila1	Очередь 1
+Fila2	Очередь 2
+Fila3	Очередь 3
+Finalizar	Завершить
+Fonte Size	Размер шрифта
+GUICHE	ОКНО
+GUICHÊ	ОКНО
+Guiche de Atendimento	Окно обслуживания
+Guiche invalido. Deve ser inteiro >= 0.	Неверное окно. Должно быть целое число >= 0.
+Guiche pronto para atendimento - Porta 8095	Окно готово к обслуживанию - Порт 8095
+Guichê	Окно
+Guichê 1:	Окно 1:
+Guichê 2:	Окно 2:
+Guichê 3:	Окно 3:
+Guichê 4:	Окно 4:
+Guichê de Atendimento	Окно обслуживания
+Guichê de Atendimento de Senha	Окно обслуживания талонов
+Guichê:	Окно:
+Habilita 1	Включить 1
+Habilita 2	Включить 2
+Habilita 3	Включить 3
+Habilita 4	Включить 4
+Habilita 5	Включить 5
+Historico de Atendimentos Chamados	История вызванных талонов
+Histórico de Atendimentos	История обслуживания
+Histórico de Atendimentos Chamados	История вызванных талонов
+Hora	Время
+Hora Programada	Запланированное время
+Hora:	Время:
+IP Falar:	IP озвучки:
+IP Fila:	IP очереди:
+IP Painel 01:	IP панели 01:
+IP Painel 02:	IP панели 02:
+IP Painel 03:	IP панели 03:
+IP Painel:	IP панели:
+Idioma:	Язык:
+Imagem	Изображение
+Imagem apresentada	Отображаемое изображение
+Imagem caminho:	Путь к изображению:
+Impressora Bluetooth	Bluetooth-принтер
+Impressora Elgin i7	Принтер Elgin i7
+Impressora Elgin i9	Принтер Elgin i9
+Impressora Genérica 58mm	Универсальный принтер 58 мм
+Impressora Serial	Последовательный принтер
+Impressora por Driver	Принтер через драйвер
+Informe o motivo do cancelamento da senha %s:	Укажите причину отмены талона %s:
+Iniciar	Начать
+Iniciar ao Entrar	Запускать при входе
+Iniciar atendimento presencial desta senha	Начать очное обслуживание по этому талону
+Itens	Элементы
+Limpar	Очистить
+Limpar Lista	Очистить список
+Limpar log	Очистить журнал
+Listagem	Список
+Listagem01	Список 01
+Listagem02	Список 02
+Listagem03	Список 03
+Listagem04	Список 04
+Listagem05	Список 05
+Livre - Aguardando chamada	Свободно - Ожидание вызова
+Localizacao	Расположение
+Localizacao:	Расположение:
+Log de Ocorrências	Журнал событий
+Marcar	Отметить
+Maximizar ao Iniciar	Разворачивать при запуске
+Mensagem:	Сообщение:
+Modelo:	Модель:
+Mostrar	Показать
+Nenhuma imagem JPG encontrada na pasta: 	JPG-изображения не найдены в папке: 
+Nenhuma senha selecionada.	Талон не выбран.
+Nome:	Имя:
+Nro do Guiche:	Номер окна:
+Não foi possível concluir a operação de atendimento: 	Не удалось завершить операцию обслуживания: 
+Não há senhas a serem chamadas!	Нет талонов для вызова!
+Operação não permitida para a senha %s.	Операция не разрешена для талона %s.
+Painel	Панель
+Painel Android 	Android-панель 
+Painel Desktop	Настольная панель
+Painel de Atendimento de senhas	Табло вызова талонов
+Painel de chamada, aguarde atendimento.	Табло вызова, пожалуйста, ожидайте.
+Painel:	Панель:
+Papel 58mm	Бумага 58 мм
+Papel 80mm	Бумага 80 мм
+Parametros insuficientes.	Недостаточно параметров.
+Pasta de dados do Windows não encontrada: 	Папка данных Windows не найдена: 
+Plataforma:	Платформа:
+Plataforma: Windows %s (%s bits)	Платформа: Windows %s (%s бит)
+Port:	Порт:
+Porta Serial:	COM-порт:
+Porta:	Порт:
+Preencha os dados do registro!	Заполните регистрационные данные!
+Principal	Главная
+Programação	Расписание
+Projeto FILA, sistema Opensource de emissão de tickets para controle de fila.	Проект FILA — система с открытым исходным кодом для выдачи талонов и управления очередью.
+Projeto Open Source	Проект с открытым исходным кодом
+Projeto Open Source FILA	Открытый проект FILA
+Protocolo Padrão:	Протокол по умолчанию:
+Rechamar	Повторить вызов
+Rechamar senha no Painel	Повторно вызвать талон на панели
+Registrar	Зарегистрировать
+Registro	Регистрация
+Registro de Marcação	Запись отметки
+Registro inserido com sucesso!	Запись успешно добавлена!
+Registro necessário	Требуется регистрация
+Reset automático	Автосброс
+Reset de numeração	Сброс нумерации
+Rotulo 01	Метка 01
+Rotulo 02	Метка 02
+Rotulo 03	Метка 03
+Rotulo 04	Метка 04
+Rotulo 05	Метка 05
+Rótulo Topo do Ticket	Верхняя надпись талона
+SENHA ATIVA NO GUICHE	АКТИВНЫЙ ТАЛОН В ОКНЕ
+SENHA ATIVA NO GUICHÊ	АКТИВНЫЙ ТАЛОН В ОКНЕ
+Sair	Выход
+Salvar	Сохранить
+Selecione uma senha ou chame uma senha antes desta operação.	Выберите или вызовите талон перед этой операцией.
+Seleção tipo papel	Выбор типа бумаги
+Senha	Талон
+Senha 	Талон 
+Senha vazia nao eh permitida.	Пустой талон не допускается.
+Senha:	Талон:
+Senhas	Талоны
+Servidor Fila:	Сервер очереди:
+Servidores	Серверы
+Serviço de Sintetização de Voz	Служба синтеза речи
+Setup	Настройка
+Setup 	Настройка 
+Sobre	О программе
+Speak	Озвучить
+Speak:	Озвучить:
+TIPO:	ТИП:
+Tela de Tickets	Экран талонов
+Tickets	Талоны
+Tipo 1	Тип 1
+Tipo 2	Тип 2
+Tipo 3	Тип 3
+Tipo 4	Тип 4
+Tipo 5	Тип 5
+Tipo Impressora:	Тип принтера:
+Tipo Papel:	Тип бумаги:
+Tipo Protocolo:	Тип протокола:
+Tipo invalido. Deve ser inteiro.	Неверный тип. Должно быть целое число.
+Tipo:	Тип:
+Valores: guiche=%d, senha="%s", tipo=%d	Значения: окно=%d, талон="%s", тип=%d
+Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).	Проверьте, есть ли в таблице "registro" столбец "tipo" (INTEGER).
+Versao:	Версия:
+Versão:	Версия:
+don´t show again	Больше не показывать
+habilitado 01	включено 01
+habilitado 02	включено 02
+habilitado 03	включено 03
+habilitado 04	включено 04
+habilitado 05	включено 05
+srv Falar:	Сервер озвучки:
+⚪ Livre • Aguardando chamada	⚪ Свободно • Ожидание вызова
+🟡 Senha Chamada • Aguardando cliente	🟡 Талон вызван • Ожидание клиента
+🟢 Em Atendimento no Guichê	🟢 Обслуживается в окне

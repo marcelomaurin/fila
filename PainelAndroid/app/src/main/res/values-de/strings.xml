@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV-Anzeige</string>
+    <string name="header_title">Ticket-Anzeigetafel</string>
+    <string name="label_current_guiche">SCHALTER</string>
+    <string name="label_current_senha">TICKET</string>
+    <string name="default_guiche">01</string>
+    <string name="default_senha">A000</string>
+    <string name="history_title">LETZTE AUFRUFE</string>
+    <string name="default_history_guiche">Schalter %1$d</string>
+    <string name="default_history_senha">----</string>
+    <string name="default_message">Aufrufanzeige, bitte warten Sie.</string>
+    <string name="status_listening">Lauscht auf Port %1$d | IP: %2$s</string>
+    <string name="status_connecting">Verbinde...</string>
+    <string name="status_error">Netzwerkfehler</string>
+    <string name="btn_settings">Einstellungen</string>
+    <string name="title_settings">Anzeigeeinstellungen</string>
+    <string name="pref_port">TCP-Port</string>
+    <string name="pref_tts_enabled">Sprachausgabe (TTS)</string>
+    <string name="pref_chime_enabled">Akustisches Signal</string>
+    <string name="pref_ads_url">Bilder-/Anzeigen-URL</string>
+    <string name="pref_idle_seconds">Wartezeit für Anzeigen (Sekunden)</string>
+    <string name="btn_save">Speichern &amp; Schließen</string>
+    <string name="btn_test">Aufruf simulieren</string>
+    <string name="btn_check_update">Nach Update suchen</string>
+    <string name="central_admin_title">Zentrale Verwaltung</string>
+    <string name="pref_panel_id">Panel-ID</string>
+    <string name="pref_panel_name">Panel-Name (z. B. Hauptempfang)</string>
+    <string name="pref_panel_unit">Einheit/Standort</string>
+    <string name="pref_admin_url">web-admin URL (z. B. http://server/fila/web-admin)</string>
+    <string name="pref_panel_token">Panel-Token</string>
+    <string name="diagnostics_title">Panel-Diagnose</string>
+    <string name="diagnostics_loading">Diagnose wird geladen...</string>
+    <string name="media_content">Institutionelle Medien</string>
+    <string name="media_offline_cache">Medien im Offline-Cache</string>
+    <string name="pref_language">Sprache</string>
+    <string name="tts_call_template">Ticket %1$s, bitte gehen Sie zu Schalter %2$s</string>
+</resources>

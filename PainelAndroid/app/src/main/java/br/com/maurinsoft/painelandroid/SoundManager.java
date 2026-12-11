@@ -34,7 +34,12 @@ public class SoundManager implements TextToSpeech.OnInitListener {
     @Override
     public void onInit(int status) {
         if (status == TextToSpeech.SUCCESS) {
-            int result = tts.setLanguage(new Locale("pt", "BR"));
+            AppPreferences prefs = new AppPreferences(context);
+            Locale targetLocale = LocaleHelper.getLocale(prefs.getLanguage());
+            int result = tts.setLanguage(targetLocale);
+            if (result == TextToSpeech.LANG_MISSING_DATA || result == TextToSpeech.LANG_NOT_SUPPORTED) {
+                result = tts.setLanguage(new Locale("pt", "BR"));
+            }
             if (result == TextToSpeech.LANG_MISSING_DATA || result == TextToSpeech.LANG_NOT_SUPPORTED) {
                 result = tts.setLanguage(Locale.getDefault());
             }
@@ -65,7 +70,12 @@ public class SoundManager implements TextToSpeech.OnInitListener {
 
         handler.postDelayed(() -> {
             try {
-                String textToSpeak = "Senha " + senha + ", dirija-se ao guichê " + guiche;
+                Context localized = LocaleHelper.wrap(context);
+                AppPreferences prefs = new AppPreferences(context);
+                if (tts != null) {
+                    tts.setLanguage(LocaleHelper.getLocale(prefs.getLanguage()));
+                }
+                String textToSpeak = localized.getString(R.string.tts_call_template, senha, guiche);
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
                     tts.speak(textToSpeak, TextToSpeech.QUEUE_FLUSH, null, "CALL_" + System.currentTimeMillis());
                 } else {

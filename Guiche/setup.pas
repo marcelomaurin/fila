@@ -6,7 +6,7 @@ interface
 
 uses
   Classes, SysUtils, FileUtil, Forms, Controls, Graphics, Dialogs, ExtCtrls,
-  StdCtrls, Menus, ComCtrls, lNetComponents, lNet, setmain, Types;
+  StdCtrls, Menus, ComCtrls, lNetComponents, lNet, setmain, Types, uIdioma;
 
 
 
@@ -106,10 +106,16 @@ type
   private
     conn : boolean;
     lastcall : string;
+    lbIdioma: TLabel;
+    cbIdioma: TComboBox;
+    FAtualizandoIdioma: Boolean;
+    FOnIdiomaAlterado: TNotifyEvent;
+    procedure cbIdiomaChange(Sender: TObject);
   public
      procedure default();
      procedure CarregaParametros();
      procedure SalvaParametros();
+     property OnIdiomaAlterado: TNotifyEvent read FOnIdiomaAlterado write FOnIdiomaAlterado;
   end;
 
 var
@@ -142,9 +148,43 @@ begin
 
 end;
 
+procedure TfrmSetup.cbIdiomaChange(Sender: TObject);
+begin
+  if FAtualizandoIdioma then Exit;
+  if (cbIdioma.ItemIndex >= 0) and (cbIdioma.ItemIndex <= High(IDIOMAS_SUPORTADOS)) then
+  begin
+    DefinirIdioma(IDIOMAS_SUPORTADOS[cbIdioma.ItemIndex].Codigo);
+    SalvarIdiomaConfig(IdiomaAtual);
+    TraduzirTodosFormularios;
+    if Assigned(FOnIdiomaAlterado) then
+      FOnIdiomaAlterado(Self);
+  end;
+end;
+
 procedure TfrmSetup.FormCreate(Sender: TObject);
 begin
      CarregaParametros();
+
+     lbIdioma := TLabel.Create(Self);
+     lbIdioma.Parent := Panel1;
+     lbIdioma.Left := 12;
+     lbIdioma.Top := 4;
+     lbIdioma.Caption := 'Idioma:';
+
+     cbIdioma := TComboBox.Create(Self);
+     cbIdioma.Parent := Panel1;
+     cbIdioma.Left := 12;
+     cbIdioma.Top := 22;
+     cbIdioma.Width := 230;
+     FAtualizandoIdioma := True;
+     try
+       PopularComboIdiomas(cbIdioma);
+     finally
+       FAtualizandoIdioma := False;
+     end;
+     cbIdioma.OnChange := @cbIdiomaChange;
+
+     TraduzirFormulario(Self);
 end;
 
 procedure TfrmSetup.MenuItem3Click(Sender: TObject);
@@ -212,11 +252,11 @@ begin
            Painel2(strNro, strtoint(edGuiche.TextHint));
            Painel3(strNro, strtoint(edGuiche.TextHint));
       end;
-      ShowMessage('Senha:'+strNro);
+      ShowMessage(Tr('Senha:') + strNro);
     end
     else
     begin
-      ShowMessage('Fila Vazia');
+      ShowMessage(Tr('Fila Vazia'));
     end;
   end
   else

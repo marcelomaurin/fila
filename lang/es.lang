@@ -1,0 +1,220 @@
+# Projeto Fila - Language file (es)
+  Configurar Servidores e Guichê	  Configurar Servidores y Ventanilla
+  Rechamar	  Volver a llamar
+  Visualizar Histórico e Logs	  Ver Historial y Registros
+&Salvar Configuração	&Guardar Configuración
+Abreviação 01	Abreviatura 01
+Abreviação 02	Abreviatura 02
+Abreviação 03	Abreviatura 03
+Abreviação 04	Abreviatura 04
+Abreviação 05	Abreviatura 05
+Acessibilidade	Accesibilidad
+Antigo Painel APP	APP Panel Antiguo
+Anuncios	Anuncios
+Aplicação Fila	Aplicación Fila
+Aplicação já esta rodando	La aplicación ya está en ejecución
+Atendimento	Atención
+Ausente	Ausente
+Banco : 	Base de datos: 
+CHAMAR PROXIMO	LLAMAR SIGUIENTE
+CHAMAR PRÓXIMO	LLAMAR SIGUIENTE
+CUPOM	CUPÓN
+Caminho inválido da imagem.	Ruta de imagen no válida.
+Cancelar	Cancelar
+Cancelar atendimento	Cancelar atención
+Cancelar atendimento com justificativa	Cancelar atención con motivo
+Chama Painel	Llamar Panel
+Chamar	Llamar
+Chamar no painel	Llamar en el panel
+Click ou Pressione o botão para imprimir seu ticket	Haga clic o presione el botón para imprimir su ticket
+Cliente não compareceu ao chamado	El cliente no se presentó al llamado
+Concluir atendimento com sucesso	Finalizar atención con éxito
+Conect	Conectar
+Conectado (Fila: %s)	Conectado (Fila: %s)
+Configuracoes	Configuraciones
+Configurar	Configurar
+Configurações	Configuraciones
+Confirmar ausência da senha %s?	¿Confirmar ausencia del turno %s?
+Contador - projeto FILA, gerenciador de atendimentos	Contador - proyecto FILA, gestor de atenciones
+Contagem1	Conteo 1
+Contagem2	Conteo 2
+Contagem3	Conteo 3
+Contagem4	Conteo 4
+Contagem5	Conteo 5
+Criado por Marcelo Maurin Martins	Creado por Marcelo Maurin Martins
+DATA:	FECHA:
+Data:	Fecha:
+Disconect	Desconectar
+Duvidas ou sugestoes: marcelomaurinmartins@gmail.com	Dudas o sugerencias: marcelomaurinmartins@gmail.com
+EMPRESA	EMPRESA
+Email não é valido!	¡El correo electrónico no es válido!
+Email:	Correo:
+Empresa	Empresa
+Erro ao carregar imagem: 	Error al cargar la imagen: 
+Erro na impressão serial: 	Error en la impresión serial: 
+Erro: 	Error: 
+Esconder Painel Esquerdo	Ocultar Panel Izquierdo
+Executa o programa:	Ejecutar programa:
+Existe uma operação de atendimento aguardando resposta.	Hay una operación de atención esperando respuesta.
+FILA - Configuração	FILA - Configuración
+Fala Senha	Hablar Turno
+Fila	Cola
+Fila Vazia	Cola Vacía
+Fila1	Cola 1
+Fila2	Cola 2
+Fila3	Cola 3
+Finalizar	Finalizar
+Fonte Size	Tamaño de Fuente
+GUICHE	VENTANILLA
+GUICHÊ	VENTANILLA
+Guiche de Atendimento	Ventanilla de Atención
+Guiche invalido. Deve ser inteiro >= 0.	Ventanilla no válida. Debe ser entero >= 0.
+Guiche pronto para atendimento - Porta 8095	Ventanilla lista para atención - Puerto 8095
+Guichê	Ventanilla
+Guichê 1:	Ventanilla 1:
+Guichê 2:	Ventanilla 2:
+Guichê 3:	Ventanilla 3:
+Guichê 4:	Ventanilla 4:
+Guichê de Atendimento	Ventanilla de Atención
+Guichê de Atendimento de Senha	Ventanilla de Atención de Turnos
+Guichê:	Ventanilla:
+Habilita 1	Habilitar 1
+Habilita 2	Habilitar 2
+Habilita 3	Habilitar 3
+Habilita 4	Habilitar 4
+Habilita 5	Habilitar 5
+Historico de Atendimentos Chamados	Historial de Atenciones Llamadas
+Histórico de Atendimentos	Historial de Atenciones
+Histórico de Atendimentos Chamados	Historial de Atenciones Llamadas
+Hora	Hora
+Hora Programada	Hora Programada
+Hora:	Hora:
+IP Falar:	IP Hablar:
+IP Fila:	IP Fila:
+IP Painel 01:	IP Panel 01:
+IP Painel 02:	IP Panel 02:
+IP Painel 03:	IP Panel 03:
+IP Painel:	IP Panel:
+Idioma:	Idioma:
+Imagem	Imagen
+Imagem apresentada	Imagen mostrada
+Imagem caminho:	Ruta de imagen:
+Impressora Bluetooth	Impresora Bluetooth
+Impressora Elgin i7	Impresora Elgin i7
+Impressora Elgin i9	Impresora Elgin i9
+Impressora Genérica 58mm	Impresora Genérica 58mm
+Impressora Serial	Impresora Serial
+Impressora por Driver	Impresora por Controlador
+Informe o motivo do cancelamento da senha %s:	Ingrese el motivo de cancelación del turno %s:
+Iniciar	Iniciar
+Iniciar ao Entrar	Iniciar al Entrar
+Iniciar atendimento presencial desta senha	Iniciar atención presencial de este turno
+Itens	Elementos
+Limpar	Limpiar
+Limpar Lista	Limpiar Lista
+Limpar log	Limpiar registro
+Listagem	Listado
+Listagem01	Listado 01
+Listagem02	Listado 02
+Listagem03	Listado 03
+Listagem04	Listado 04
+Listagem05	Listado 05
+Livre - Aguardando chamada	Libre - Esperando llamado
+Localizacao	Ubicación
+Localizacao:	Ubicación:
+Log de Ocorrências	Registro de Eventos
+Marcar	Marcar
+Maximizar ao Iniciar	Maximizar al Iniciar
+Mensagem:	Mensaje:
+Modelo:	Modelo:
+Mostrar	Mostrar
+Nenhuma imagem JPG encontrada na pasta: 	No se encontraron imágenes JPG en la carpeta: 
+Nenhuma senha selecionada.	Ningún turno seleccionado.
+Nome:	Nombre:
+Nro do Guiche:	Nro. de Ventanilla:
+Não foi possível concluir a operação de atendimento: 	No se pudo completar la operación de atención: 
+Não há senhas a serem chamadas!	¡No hay turnos para llamar!
+Operação não permitida para a senha %s.	Operación no permitida para el turno %s.
+Painel	Panel
+Painel Android 	Panel Android 
+Painel Desktop	Panel Escritorio
+Painel de Atendimento de senhas	Panel de Atención de Turnos
+Painel de chamada, aguarde atendimento.	Panel de llamados, aguarde atención.
+Painel:	Panel:
+Papel 58mm	Papel 58mm
+Papel 80mm	Papel 80mm
+Parametros insuficientes.	Parámetros insuficientes.
+Pasta de dados do Windows não encontrada: 	Carpeta de datos de Windows no encontrada: 
+Plataforma:	Plataforma:
+Plataforma: Windows %s (%s bits)	Plataforma: Windows %s (%s bits)
+Port:	Puerto:
+Porta Serial:	Puerto Serial:
+Porta:	Puerto:
+Preencha os dados do registro!	¡Complete los datos de registro!
+Principal	Principal
+Programação	Programación
+Projeto FILA, sistema Opensource de emissão de tickets para controle de fila.	Proyecto FILA, sistema de código abierto de emisión de turnos para control de colas.
+Projeto Open Source	Proyecto de Código Abierto
+Projeto Open Source FILA	Proyecto de Código Abierto FILA
+Protocolo Padrão:	Protocolo Predeterminado:
+Rechamar	Volver a llamar
+Rechamar senha no Painel	Volver a llamar turno en el Panel
+Registrar	Registrar
+Registro	Registro
+Registro de Marcação	Registro de Marcación
+Registro inserido com sucesso!	¡Registro insertado con éxito!
+Registro necessário	Registro necesario
+Reset automático	Reinicio automático
+Reset de numeração	Reinicio de numeración
+Rotulo 01	Etiqueta 01
+Rotulo 02	Etiqueta 02
+Rotulo 03	Etiqueta 03
+Rotulo 04	Etiqueta 04
+Rotulo 05	Etiqueta 05
+Rótulo Topo do Ticket	Etiqueta Superior del Ticket
+SENHA ATIVA NO GUICHE	TURNO ACTIVO EN VENTANILLA
+SENHA ATIVA NO GUICHÊ	TURNO ACTIVO EN VENTANILLA
+Sair	Salir
+Salvar	Guardar
+Selecione uma senha ou chame uma senha antes desta operação.	Seleccione o llame un turno antes de esta operación.
+Seleção tipo papel	Selección de tipo de papel
+Senha	Turno
+Senha 	Turno 
+Senha vazia nao eh permitida.	No se permite un turno vacío.
+Senha:	Turno:
+Senhas	Turnos
+Servidor Fila:	Servidor Fila:
+Servidores	Servidores
+Serviço de Sintetização de Voz	Servicio de Síntesis de Voz
+Setup	Configuración
+Setup 	Configuración 
+Sobre	Acerca de
+Speak	Hablar
+Speak:	Hablar:
+TIPO:	TIPO:
+Tela de Tickets	Pantalla de Tickets
+Tickets	Tickets
+Tipo 1	Tipo 1
+Tipo 2	Tipo 2
+Tipo 3	Tipo 3
+Tipo 4	Tipo 4
+Tipo 5	Tipo 5
+Tipo Impressora:	Tipo de Impresora:
+Tipo Papel:	Tipo de Papel:
+Tipo Protocolo:	Tipo de Protocolo:
+Tipo invalido. Deve ser inteiro.	Tipo no válido. Debe ser entero.
+Tipo:	Tipo:
+Valores: guiche=%d, senha="%s", tipo=%d	Valores: ventanilla=%d, turno="%s", tipo=%d
+Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).	Verifique si la tabla "registro" tiene la columna "tipo" (INTEGER).
+Versao:	Versión:
+Versão:	Versión:
+don´t show again	No volver a mostrar
+habilitado 01	habilitado 01
+habilitado 02	habilitado 02
+habilitado 03	habilitado 03
+habilitado 04	habilitado 04
+habilitado 05	habilitado 05
+srv Falar:	Servidor Hablar:
+⚪ Livre • Aguardando chamada	⚪ Libre • Esperando llamado
+🟡 Senha Chamada • Aguardando cliente	🟡 Turno Llamado • Esperando cliente
+🟢 Em Atendimento no Guichê	🟢 En Atención en Ventanilla

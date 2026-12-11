@@ -1,0 +1,220 @@
+# Projeto Fila - Language file (pt)
+  Configurar Servidores e Guichê	  Configurar Servidores e Guichê
+  Rechamar	  Rechamar
+  Visualizar Histórico e Logs	  Visualizar Histórico e Logs
+&Salvar Configuração	&Salvar Configuração
+Abreviação 01	Abreviação 01
+Abreviação 02	Abreviação 02
+Abreviação 03	Abreviação 03
+Abreviação 04	Abreviação 04
+Abreviação 05	Abreviação 05
+Acessibilidade	Acessibilidade
+Antigo Painel APP	Antigo Painel APP
+Anuncios	Anuncios
+Aplicação Fila	Aplicação Fila
+Aplicação já esta rodando	Aplicação já esta rodando
+Atendimento	Atendimento
+Ausente	Ausente
+Banco : 	Banco : 
+CHAMAR PROXIMO	CHAMAR PROXIMO
+CHAMAR PRÓXIMO	CHAMAR PRÓXIMO
+CUPOM	CUPOM
+Caminho inválido da imagem.	Caminho inválido da imagem.
+Cancelar	Cancelar
+Cancelar atendimento	Cancelar atendimento
+Cancelar atendimento com justificativa	Cancelar atendimento com justificativa
+Chama Painel	Chama Painel
+Chamar	Chamar
+Chamar no painel	Chamar no painel
+Click ou Pressione o botão para imprimir seu ticket	Click ou Pressione o botão para imprimir seu ticket
+Cliente não compareceu ao chamado	Cliente não compareceu ao chamado
+Concluir atendimento com sucesso	Concluir atendimento com sucesso
+Conect	Conect
+Conectado (Fila: %s)	Conectado (Fila: %s)
+Configuracoes	Configuracoes
+Configurar	Configurar
+Configurações	Configurações
+Confirmar ausência da senha %s?	Confirmar ausência da senha %s?
+Contador - projeto FILA, gerenciador de atendimentos	Contador - projeto FILA, gerenciador de atendimentos
+Contagem1	Contagem1
+Contagem2	Contagem2
+Contagem3	Contagem3
+Contagem4	Contagem4
+Contagem5	Contagem5
+Criado por Marcelo Maurin Martins	Criado por Marcelo Maurin Martins
+DATA:	DATA:
+Data:	Data:
+Disconect	Disconect
+Duvidas ou sugestoes: marcelomaurinmartins@gmail.com	Duvidas ou sugestoes: marcelomaurinmartins@gmail.com
+EMPRESA	EMPRESA
+Email não é valido!	Email não é valido!
+Email:	Email:
+Empresa	Empresa
+Erro ao carregar imagem: 	Erro ao carregar imagem: 
+Erro na impressão serial: 	Erro na impressão serial: 
+Erro: 	Erro: 
+Esconder Painel Esquerdo	Esconder Painel Esquerdo
+Executa o programa:	Executa o programa:
+Existe uma operação de atendimento aguardando resposta.	Existe uma operação de atendimento aguardando resposta.
+FILA - Configuração	FILA - Configuração
+Fala Senha	Fala Senha
+Fila	Fila
+Fila Vazia	Fila Vazia
+Fila1	Fila1
+Fila2	Fila2
+Fila3	Fila3
+Finalizar	Finalizar
+Fonte Size	Fonte Size
+GUICHE	GUICHE
+GUICHÊ	GUICHÊ
+Guiche de Atendimento	Guiche de Atendimento
+Guiche invalido. Deve ser inteiro >= 0.	Guiche invalido. Deve ser inteiro >= 0.
+Guiche pronto para atendimento - Porta 8095	Guiche pronto para atendimento - Porta 8095
+Guichê	Guichê
+Guichê 1:	Guichê 1:
+Guichê 2:	Guichê 2:
+Guichê 3:	Guichê 3:
+Guichê 4:	Guichê 4:
+Guichê de Atendimento	Guichê de Atendimento
+Guichê de Atendimento de Senha	Guichê de Atendimento de Senha
+Guichê:	Guichê:
+Habilita 1	Habilita 1
+Habilita 2	Habilita 2
+Habilita 3	Habilita 3
+Habilita 4	Habilita 4
+Habilita 5	Habilita 5
+Historico de Atendimentos Chamados	Historico de Atendimentos Chamados
+Histórico de Atendimentos	Histórico de Atendimentos
+Histórico de Atendimentos Chamados	Histórico de Atendimentos Chamados
+Hora	Hora
+Hora Programada	Hora Programada
+Hora:	Hora:
+IP Falar:	IP Falar:
+IP Fila:	IP Fila:
+IP Painel 01:	IP Painel 01:
+IP Painel 02:	IP Painel 02:
+IP Painel 03:	IP Painel 03:
+IP Painel:	IP Painel:
+Idioma:	Idioma:
+Imagem	Imagem
+Imagem apresentada	Imagem apresentada
+Imagem caminho:	Imagem caminho:
+Impressora Bluetooth	Impressora Bluetooth
+Impressora Elgin i7	Impressora Elgin i7
+Impressora Elgin i9	Impressora Elgin i9
+Impressora Genérica 58mm	Impressora Genérica 58mm
+Impressora Serial	Impressora Serial
+Impressora por Driver	Impressora por Driver
+Informe o motivo do cancelamento da senha %s:	Informe o motivo do cancelamento da senha %s:
+Iniciar	Iniciar
+Iniciar ao Entrar	Iniciar ao Entrar
+Iniciar atendimento presencial desta senha	Iniciar atendimento presencial desta senha
+Itens	Itens
+Limpar	Limpar
+Limpar Lista	Limpar Lista
+Limpar log	Limpar log
+Listagem	Listagem
+Listagem01	Listagem01
+Listagem02	Listagem02
+Listagem03	Listagem03
+Listagem04	Listagem04
+Listagem05	Listagem05
+Livre - Aguardando chamada	Livre - Aguardando chamada
+Localizacao	Localizacao
+Localizacao:	Localizacao:
+Log de Ocorrências	Log de Ocorrências
+Marcar	Marcar
+Maximizar ao Iniciar	Maximizar ao Iniciar
+Mensagem:	Mensagem:
+Modelo:	Modelo:
+Mostrar	Mostrar
+Nenhuma imagem JPG encontrada na pasta: 	Nenhuma imagem JPG encontrada na pasta: 
+Nenhuma senha selecionada.	Nenhuma senha selecionada.
+Nome:	Nome:
+Nro do Guiche:	Nro do Guiche:
+Não foi possível concluir a operação de atendimento: 	Não foi possível concluir a operação de atendimento: 
+Não há senhas a serem chamadas!	Não há senhas a serem chamadas!
+Operação não permitida para a senha %s.	Operação não permitida para a senha %s.
+Painel	Painel
+Painel Android 	Painel Android 
+Painel Desktop	Painel Desktop
+Painel de Atendimento de senhas	Painel de Atendimento de senhas
+Painel de chamada, aguarde atendimento.	Painel de chamada, aguarde atendimento.
+Painel:	Painel:
+Papel 58mm	Papel 58mm
+Papel 80mm	Papel 80mm
+Parametros insuficientes.	Parametros insuficientes.
+Pasta de dados do Windows não encontrada: 	Pasta de dados do Windows não encontrada: 
+Plataforma:	Plataforma:
+Plataforma: Windows %s (%s bits)	Plataforma: Windows %s (%s bits)
+Port:	Port:
+Porta Serial:	Porta Serial:
+Porta:	Porta:
+Preencha os dados do registro!	Preencha os dados do registro!
+Principal	Principal
+Programação	Programação
+Projeto FILA, sistema Opensource de emissão de tickets para controle de fila.	Projeto FILA, sistema Opensource de emissão de tickets para controle de fila.
+Projeto Open Source	Projeto Open Source
+Projeto Open Source FILA	Projeto Open Source FILA
+Protocolo Padrão:	Protocolo Padrão:
+Rechamar	Rechamar
+Rechamar senha no Painel	Rechamar senha no Painel
+Registrar	Registrar
+Registro	Registro
+Registro de Marcação	Registro de Marcação
+Registro inserido com sucesso!	Registro inserido com sucesso!
+Registro necessário	Registro necessário
+Reset automático	Reset automático
+Reset de numeração	Reset de numeração
+Rotulo 01	Rotulo 01
+Rotulo 02	Rotulo 02
+Rotulo 03	Rotulo 03
+Rotulo 04	Rotulo 04
+Rotulo 05	Rotulo 05
+Rótulo Topo do Ticket	Rótulo Topo do Ticket
+SENHA ATIVA NO GUICHE	SENHA ATIVA NO GUICHE
+SENHA ATIVA NO GUICHÊ	SENHA ATIVA NO GUICHÊ
+Sair	Sair
+Salvar	Salvar
+Selecione uma senha ou chame uma senha antes desta operação.	Selecione uma senha ou chame uma senha antes desta operação.
+Seleção tipo papel	Seleção tipo papel
+Senha	Senha
+Senha 	Senha 
+Senha vazia nao eh permitida.	Senha vazia nao eh permitida.
+Senha:	Senha:
+Senhas	Senhas
+Servidor Fila:	Servidor Fila:
+Servidores	Servidores
+Serviço de Sintetização de Voz	Serviço de Sintetização de Voz
+Setup	Setup
+Setup 	Setup 
+Sobre	Sobre
+Speak	Speak
+Speak:	Speak:
+TIPO:	TIPO:
+Tela de Tickets	Tela de Tickets
+Tickets	Tickets
+Tipo 1	Tipo 1
+Tipo 2	Tipo 2
+Tipo 3	Tipo 3
+Tipo 4	Tipo 4
+Tipo 5	Tipo 5
+Tipo Impressora:	Tipo Impressora:
+Tipo Papel:	Tipo Papel:
+Tipo Protocolo:	Tipo Protocolo:
+Tipo invalido. Deve ser inteiro.	Tipo invalido. Deve ser inteiro.
+Tipo:	Tipo:
+Valores: guiche=%d, senha="%s", tipo=%d	Valores: guiche=%d, senha="%s", tipo=%d
+Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).	Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).
+Versao:	Versao:
+Versão:	Versão:
+don´t show again	don´t show again
+habilitado 01	habilitado 01
+habilitado 02	habilitado 02
+habilitado 03	habilitado 03
+habilitado 04	habilitado 04
+habilitado 05	habilitado 05
+srv Falar:	srv Falar:
+⚪ Livre • Aguardando chamada	⚪ Livre • Aguardando chamada
+🟡 Senha Chamada • Aguardando cliente	🟡 Senha Chamada • Aguardando cliente
+🟢 Em Atendimento no Guichê	🟢 Em Atendimento no Guichê

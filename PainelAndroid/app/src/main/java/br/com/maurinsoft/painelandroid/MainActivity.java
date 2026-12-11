@@ -82,6 +82,11 @@ public class MainActivity extends AppCompatActivity {
         }
     };
 
+    @Override
+    protected void attachBaseContext(Context newBase) {
+        super.attachBaseContext(LocaleHelper.wrap(newBase));
+    }
+
     private final BroadcastReceiver panelReceiver = new BroadcastReceiver() {
         @Override
         public void onReceive(Context context, Intent intent) {

@@ -34,6 +34,7 @@ public class AppPreferences {
     private static final String KEY_LAST_UPDATE_CHECK_AT = "last_update_check_at";
     private static final String KEY_LAST_UPDATE_VERSION = "last_update_version";
     private static final String KEY_LAST_UPDATE_ERROR = "last_update_error";
+    private static final String KEY_LANGUAGE = "app_language";
 
     private final SharedPreferences prefs;
 
@@ -297,5 +298,13 @@ public class AppPreferences {
 
     public String getLastUpdateError() {
         return prefs.getString(KEY_LAST_UPDATE_ERROR, "");
+    }
+
+    public String getLanguage() {
+        return LocaleHelper.normalizeCode(prefs.getString(KEY_LANGUAGE, "pt"));
+    }
+
+    public void setLanguage(String language) {
+        prefs.edit().putString(KEY_LANGUAGE, LocaleHelper.normalizeCode(language)).apply();
     }
 }

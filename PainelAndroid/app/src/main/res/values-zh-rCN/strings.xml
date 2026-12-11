@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">电视看板</string>
+    <string name="header_title">叫号服务看板</string>
+    <string name="label_current_guiche">窗口</string>
+    <string name="label_current_senha">号码</string>
+    <string name="default_guiche">01</string>
+    <string name="default_senha">A000</string>
+    <string name="history_title">最近叫号</string>
+    <string name="default_history_guiche">窗口 %1$d</string>
+    <string name="default_history_senha">----</string>
+    <string name="default_message">叫号看板，请耐心等待。</string>
+    <string name="status_listening">正在监听端口 %1$d | IP: %2$s</string>
+    <string name="status_connecting">正在连接...</string>
+    <string name="status_error">网络错误</string>
+    <string name="btn_settings">设置</string>
+    <string name="title_settings">看板设置</string>
+    <string name="pref_port">TCP 端口</string>
+    <string name="pref_tts_enabled">启用语音播报 (TTS)</string>
+    <string name="pref_chime_enabled">提示音</string>
+    <string name="pref_ads_url">图片/广告 URL</string>
+    <string name="pref_idle_seconds">广告等待时间（秒）</string>
+    <string name="btn_save">保存并关闭</string>
+    <string name="btn_test">模拟叫号</string>
+    <string name="btn_check_update">检查更新</string>
+    <string name="central_admin_title">中央管理</string>
+    <string name="pref_panel_id">看板 ID</string>
+    <string name="pref_panel_name">看板名称（如：主前台）</string>
+    <string name="pref_panel_unit">网点/位置</string>
+    <string name="pref_admin_url">web-admin 地址（如 http://server/fila/web-admin）</string>
+    <string name="pref_panel_token">看板令牌</string>
+    <string name="diagnostics_title">看板诊断</string>
+    <string name="diagnostics_loading">正在加载诊断...</string>
+    <string name="media_content">宣传媒体</string>
+    <string name="media_offline_cache">离线缓存中的媒体</string>
+    <string name="pref_language">语言</string>
+    <string name="tts_call_template">请 %1$s 号到 %2$s 号窗口办理</string>
+</resources>

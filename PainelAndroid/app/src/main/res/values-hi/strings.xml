@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">टीवी पैनल</string>
+    <string name="header_title">टोकन सेवा पैनल</string>
+    <string name="label_current_guiche">काउंटर</string>
+    <string name="label_current_senha">टोकन</string>
+    <string name="default_guiche">01</string>
+    <string name="default_senha">A000</string>
+    <string name="history_title">अंतिम कॉल</string>
+    <string name="default_history_guiche">काउंटर %1$d</string>
+    <string name="default_history_senha">----</string>
+    <string name="default_message">कॉल पैनल, कृपया सेवा की प्रतीक्षा करें।</string>
+    <string name="status_listening">पोर्ट %1$d पर सुन रहा है | IP: %2$s</string>
+    <string name="status_connecting">कनेक्ट हो रहा है...</string>
+    <string name="status_error">नेटवर्क त्रुटि</string>
+    <string name="btn_settings">सेटिंग्स</string>
+    <string name="title_settings">पैनल सेटिंग्स</string>
+    <string name="pref_port">TCP पोर्ट</string>
+    <string name="pref_tts_enabled">आवाज़ सक्षम करें (TTS)</string>
+    <string name="pref_chime_enabled">ध्वनि अलर्ट</string>
+    <string name="pref_ads_url">चित्र/विज्ञापन URL</string>
+    <string name="pref_idle_seconds">विज्ञापन के लिए समय (सेकंड)</string>
+    <string name="btn_save">सहेजें और बंद करें</string>
+    <string name="btn_test">कॉल सिमुलेट करें</string>
+    <string name="btn_check_update">अपडेट जांचें</string>
+    <string name="central_admin_title">केंद्रीय प्रशासन</string>
+    <string name="pref_panel_id">पैनल आईडी</string>
+    <string name="pref_panel_name">पैनल नाम (जैसे: मुख्य रिसेप्शन)</string>
+    <string name="pref_panel_unit">इकाई/स्थान</string>
+    <string name="pref_admin_url">web-admin URL (जैसे: http://server/fila/web-admin)</string>
+    <string name="pref_panel_token">पैनल टोकन</string>
+    <string name="diagnostics_title">पैनल निदान</string>
+    <string name="diagnostics_loading">निदान लोड हो रहा है...</string>
+    <string name="media_content">संस्थागत मीडिया</string>
+    <string name="media_offline_cache">ऑफ़लाइन कैश में मीडिया</string>
+    <string name="pref_language">भाषा</string>
+    <string name="tts_call_template">टोकन %1$s, कृपया काउंटर %2$s पर जाएँ</string>
+</resources>

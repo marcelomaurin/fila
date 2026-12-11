@@ -1,11 +1,12 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/i18n.php';
 ?><!doctype html>
-<html lang="pt-BR">
+<html lang="<?= htmlspecialchars($htmlLang, ENT_QUOTES, 'UTF-8') ?>" dir="<?= $htmlDir ?>">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fila - Releases PainelAndroid</title>
+<title><?= htmlspecialchars(wt('Fila - Releases PainelAndroid'), ENT_QUOTES, 'UTF-8') ?></title>
 <style>
 body{font-family:system-ui,sans-serif;margin:0;background:#f5f6f8;color:#20242a}
 header{padding:18px 24px;background:#fff;border-bottom:1px solid #ddd;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
@@ -21,25 +22,26 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f7f7f7;padding:12px}
 </head>
 <body>
 <header>
-  <strong>Projeto Fila — Releases PainelAndroid</strong>
-  <a href="panels.php">← Painéis</a>
-  <a href="media.php">Mídia</a>
-  <input id="token" type="password" placeholder="Token administrativo">
-  <button onclick="saveToken()">Conectar</button>
+  <strong><?= htmlspecialchars(wt('Projeto Fila — Releases PainelAndroid'), ENT_QUOTES, 'UTF-8') ?></strong>
+  <a href="panels.php"><?= htmlspecialchars(wt('← Painéis'), ENT_QUOTES, 'UTF-8') ?></a>
+  <a href="media.php"><?= htmlspecialchars(wt('Mídia'), ENT_QUOTES, 'UTF-8') ?></a>
+  <?= renderLangSelector() ?>
+  <input id="token" type="password" placeholder="<?= htmlspecialchars(wt('Token administrativo'), ENT_QUOTES, 'UTF-8') ?>">
+  <button onclick="saveToken()"><?= htmlspecialchars(wt('Conectar'), ENT_QUOTES, 'UTF-8') ?></button>
   <span id="msg"></span>
 </header>
 <main>
   <div class="card">
-    <h2>Publicar nova versão</h2>
+    <h2><?= htmlspecialchars(wt('Publicar nova versão'), ENT_QUOTES, 'UTF-8') ?></h2>
     <p>Envie aqui o APK <strong>release assinado</strong>. A central calcula SHA-256 e passa a oferecê-lo às TVs.</p>
 
-    <label for="versionName">Versão</label>
+    <label for="versionName"><?= htmlspecialchars(wt('Versão'), ENT_QUOTES, 'UTF-8') ?></label>
     <input id="versionName" type="text" placeholder="2.7.0">
 
     <label for="versionCode">Version code</label>
     <input id="versionCode" type="number" min="1" placeholder="6">
 
-    <label for="apk">APK assinado</label>
+    <label for="apk"><?= htmlspecialchars(wt('APK assinado'), ENT_QUOTES, 'UTF-8') ?></label>
     <input id="apk" type="file" accept=".apk,application/vnd.android.package-archive">
 
     <br>

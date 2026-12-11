@@ -1,0 +1,220 @@
+# Projeto Fila - Language file (ja)
+  Configurar Servidores e Guichê	  サーバーと窓口の設定
+  Rechamar	  再呼出
+  Visualizar Histórico e Logs	  履歴とログを表示
+&Salvar Configuração	&設定を保存
+Abreviação 01	略称 01
+Abreviação 02	略称 02
+Abreviação 03	略称 03
+Abreviação 04	略称 04
+Abreviação 05	略称 05
+Acessibilidade	アクセシビリティ
+Antigo Painel APP	旧パネルアプリ
+Anuncios	お知らせ
+Aplicação Fila	Fila アプリ
+Aplicação já esta rodando	アプリケーションは既に実行中です
+Atendimento	対応
+Ausente	不在
+Banco : 	データベース: 
+CHAMAR PROXIMO	次を呼び出す
+CHAMAR PRÓXIMO	次を呼び出す
+CUPOM	チケット
+Caminho inválido da imagem.	無効な画像パスです。
+Cancelar	キャンセル
+Cancelar atendimento	対応をキャンセル
+Cancelar atendimento com justificativa	理由を付けて対応をキャンセル
+Chama Painel	パネル呼出
+Chamar	呼出
+Chamar no painel	パネルで呼び出す
+Click ou Pressione o botão para imprimir seu ticket	クリックまたはボタンを押してチケットを印刷してください
+Cliente não compareceu ao chamado	顧客が呼出に応じませんでした
+Concluir atendimento com sucesso	対応を正常に完了する
+Conect	接続
+Conectado (Fila: %s)	接続済み (キュー: %s)
+Configuracoes	設定
+Configurar	設定
+Configurações	設定
+Confirmar ausência da senha %s?	番号 %s の不在を確認しますか？
+Contador - projeto FILA, gerenciador de atendimentos	Contador - FILA プロジェクト、対応管理
+Contagem1	カウント 1
+Contagem2	カウント 2
+Contagem3	カウント 3
+Contagem4	カウント 4
+Contagem5	カウント 5
+Criado por Marcelo Maurin Martins	作成者: Marcelo Maurin Martins
+DATA:	日付:
+Data:	日付:
+Disconect	切断
+Duvidas ou sugestoes: marcelomaurinmartins@gmail.com	ご質問・ご提案: marcelomaurinmartins@gmail.com
+EMPRESA	会社
+Email não é valido!	メールアドレスが無効です！
+Email:	メール:
+Empresa	会社
+Erro ao carregar imagem: 	画像の読み込みエラー: 
+Erro na impressão serial: 	シリアル印刷エラー: 
+Erro: 	エラー: 
+Esconder Painel Esquerdo	左パネルを隠す
+Executa o programa:	プログラムを実行:
+Existe uma operação de atendimento aguardando resposta.	応答待ちの対応操作があります。
+FILA - Configuração	FILA - 設定
+Fala Senha	番号を読み上げ
+Fila	キュー
+Fila Vazia	キューは空です
+Fila1	キュー 1
+Fila2	キュー 2
+Fila3	キュー 3
+Finalizar	終了
+Fonte Size	フォントサイズ
+GUICHE	窓口
+GUICHÊ	窓口
+Guiche de Atendimento	受付窓口
+Guiche invalido. Deve ser inteiro >= 0.	無効な窓口です。0以上の整数である必要があります。
+Guiche pronto para atendimento - Porta 8095	窓口準備完了 - ポート 8095
+Guichê	窓口
+Guichê 1:	窓口 1:
+Guichê 2:	窓口 2:
+Guichê 3:	窓口 3:
+Guichê 4:	窓口 4:
+Guichê de Atendimento	受付窓口
+Guichê de Atendimento de Senha	番号受付窓口
+Guichê:	窓口:
+Habilita 1	有効 1
+Habilita 2	有効 2
+Habilita 3	有効 3
+Habilita 4	有効 4
+Habilita 5	有効 5
+Historico de Atendimentos Chamados	呼出履歴
+Histórico de Atendimentos	対応履歴
+Histórico de Atendimentos Chamados	呼出履歴
+Hora	時刻
+Hora Programada	予定時刻
+Hora:	時刻:
+IP Falar:	音声IP:
+IP Fila:	キューIP:
+IP Painel 01:	パネル 01 IP:
+IP Painel 02:	パネル 02 IP:
+IP Painel 03:	パネル 03 IP:
+IP Painel:	パネルIP:
+Idioma:	言語:
+Imagem	画像
+Imagem apresentada	表示画像
+Imagem caminho:	画像パス:
+Impressora Bluetooth	Bluetoothプリンター
+Impressora Elgin i7	Elgin i7 プリンター
+Impressora Elgin i9	Elgin i9 プリンター
+Impressora Genérica 58mm	汎用58mmプリンター
+Impressora Serial	シリアルプリンター
+Impressora por Driver	ドライバープリンター
+Informe o motivo do cancelamento da senha %s:	番号 %s のキャンセル理由を入力してください:
+Iniciar	開始
+Iniciar ao Entrar	起動時に開始
+Iniciar atendimento presencial desta senha	この番号の対面対応を開始する
+Itens	項目
+Limpar	クリア
+Limpar Lista	リストをクリア
+Limpar log	ログをクリア
+Listagem	一覧
+Listagem01	一覧 01
+Listagem02	一覧 02
+Listagem03	一覧 03
+Listagem04	一覧 04
+Listagem05	一覧 05
+Livre - Aguardando chamada	空き - 呼出待ち
+Localizacao	場所
+Localizacao:	場所:
+Log de Ocorrências	イベントログ
+Marcar	マーク
+Maximizar ao Iniciar	起動時に最大化
+Mensagem:	メッセージ:
+Modelo:	モデル:
+Mostrar	表示
+Nenhuma imagem JPG encontrada na pasta: 	フォルダーにJPG画像が見つかりません: 
+Nenhuma senha selecionada.	番号が選択されていません。
+Nome:	名前:
+Nro do Guiche:	窓口番号:
+Não foi possível concluir a operação de atendimento: 	対応操作を完了できませんでした: 
+Não há senhas a serem chamadas!	呼び出す番号がありません！
+Operação não permitida para a senha %s.	番号 %s に対して操作は許可されていません。
+Painel	パネル
+Painel Android 	Android パネル 
+Painel Desktop	デスクトップパネル
+Painel de Atendimento de senhas	番号呼出パネル
+Painel de chamada, aguarde atendimento.	呼出パネルです。お待ちください。
+Painel:	パネル:
+Papel 58mm	58mm 用紙
+Papel 80mm	80mm 用紙
+Parametros insuficientes.	パラメーターが不足しています。
+Pasta de dados do Windows não encontrada: 	Windows データフォルダーが見つかりません: 
+Plataforma:	プラットフォーム:
+Plataforma: Windows %s (%s bits)	プラットフォーム: Windows %s (%s ビット)
+Port:	ポート:
+Porta Serial:	シリアルポート:
+Porta:	ポート:
+Preencha os dados do registro!	登録情報を入力してください！
+Principal	メイン
+Programação	スケジュール
+Projeto FILA, sistema Opensource de emissão de tickets para controle de fila.	FILA プロジェクト、行列管理用のオープンソース発券システム。
+Projeto Open Source	オープンソースプロジェクト
+Projeto Open Source FILA	FILA オープンソースプロジェクト
+Protocolo Padrão:	既定のプロトコル:
+Rechamar	再呼出
+Rechamar senha no Painel	パネルで番号を再呼出
+Registrar	登録
+Registro	登録
+Registro de Marcação	打刻記録
+Registro inserido com sucesso!	レコードが正常に挿入されました！
+Registro necessário	登録が必要です
+Reset automático	自動リセット
+Reset de numeração	番号リセット
+Rotulo 01	ラベル 01
+Rotulo 02	ラベル 02
+Rotulo 03	ラベル 03
+Rotulo 04	ラベル 04
+Rotulo 05	ラベル 05
+Rótulo Topo do Ticket	チケット上部ラベル
+SENHA ATIVA NO GUICHE	窓口の現在の番号
+SENHA ATIVA NO GUICHÊ	窓口の現在の番号
+Sair	終了
+Salvar	保存
+Selecione uma senha ou chame uma senha antes desta operação.	この操作の前に番号を選択するか呼び出してください。
+Seleção tipo papel	用紙タイプの選択
+Senha	番号
+Senha 	番号 
+Senha vazia nao eh permitida.	空の番号は許可されていません。
+Senha:	番号:
+Senhas	番号
+Servidor Fila:	キューサーバー:
+Servidores	サーバー
+Serviço de Sintetização de Voz	音声合成サービス
+Setup	セットアップ
+Setup 	セットアップ 
+Sobre	情報
+Speak	読み上げ
+Speak:	読み上げ:
+TIPO:	種別:
+Tela de Tickets	発券画面
+Tickets	チケット
+Tipo 1	種別 1
+Tipo 2	種別 2
+Tipo 3	種別 3
+Tipo 4	種別 4
+Tipo 5	種別 5
+Tipo Impressora:	プリンター種別:
+Tipo Papel:	用紙種別:
+Tipo Protocolo:	プロトコル種別:
+Tipo invalido. Deve ser inteiro.	無効な種別です。整数である必要があります。
+Tipo:	種別:
+Valores: guiche=%d, senha="%s", tipo=%d	値: 窓口=%d, 番号="%s", 種別=%d
+Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).	テーブル "registro" に列 "tipo" (INTEGER) があるか確認してください。
+Versao:	バージョン:
+Versão:	バージョン:
+don´t show again	今後表示しない
+habilitado 01	有効 01
+habilitado 02	有効 02
+habilitado 03	有効 03
+habilitado 04	有効 04
+habilitado 05	有効 05
+srv Falar:	音声サーバー:
+⚪ Livre • Aguardando chamada	⚪ 空き • 呼出待ち
+🟡 Senha Chamada • Aguardando cliente	🟡 番号呼出済 • 顧客待ち
+🟢 Em Atendimento no Guichê	🟢 窓口で対応中

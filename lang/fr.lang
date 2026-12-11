@@ -1,0 +1,220 @@
+# Projeto Fila - Language file (fr)
+  Configurar Servidores e Guichê	  Configurer les serveurs et le guichet
+  Rechamar	  Rappeler
+  Visualizar Histórico e Logs	  Afficher l’historique et les journaux
+&Salvar Configuração	&Enregistrer la configuration
+Abreviação 01	Abréviation 01
+Abreviação 02	Abréviation 02
+Abreviação 03	Abréviation 03
+Abreviação 04	Abréviation 04
+Abreviação 05	Abréviation 05
+Acessibilidade	Accessibilité
+Antigo Painel APP	Ancienne application Panneau
+Anuncios	Annonces
+Aplicação Fila	Application Fila
+Aplicação já esta rodando	L’application est déjà en cours d’exécution
+Atendimento	Service
+Ausente	Absent
+Banco : 	Base de données : 
+CHAMAR PROXIMO	APPELER SUIVANT
+CHAMAR PRÓXIMO	APPELER SUIVANT
+CUPOM	TICKET
+Caminho inválido da imagem.	Chemin d’image invalide.
+Cancelar	Annuler
+Cancelar atendimento	Annuler le service
+Cancelar atendimento com justificativa	Annuler le service avec motif
+Chama Painel	Appeler l’écran
+Chamar	Appeler
+Chamar no painel	Appeler sur l’écran
+Click ou Pressione o botão para imprimir seu ticket	Cliquez ou appuyez sur le bouton pour imprimer votre ticket
+Cliente não compareceu ao chamado	Le client ne s’est pas présenté
+Concluir atendimento com sucesso	Terminer le service avec succès
+Conect	Connecter
+Conectado (Fila: %s)	Connecté (File : %s)
+Configuracoes	Paramètres
+Configurar	Configurer
+Configurações	Paramètres
+Confirmar ausência da senha %s?	Confirmer l’absence du ticket %s ?
+Contador - projeto FILA, gerenciador de atendimentos	Contador - projet FILA, gestionnaire de services
+Contagem1	Compteur 1
+Contagem2	Compteur 2
+Contagem3	Compteur 3
+Contagem4	Compteur 4
+Contagem5	Compteur 5
+Criado por Marcelo Maurin Martins	Créé par Marcelo Maurin Martins
+DATA:	DATE :
+Data:	Date :
+Disconect	Déconnecter
+Duvidas ou sugestoes: marcelomaurinmartins@gmail.com	Questions ou suggestions : marcelomaurinmartins@gmail.com
+EMPRESA	ENTREPRISE
+Email não é valido!	L’e-mail n’est pas valide !
+Email:	E-mail :
+Empresa	Entreprise
+Erro ao carregar imagem: 	Erreur lors du chargement de l’image : 
+Erro na impressão serial: 	Erreur d’impression série : 
+Erro: 	Erreur : 
+Esconder Painel Esquerdo	Masquer le panneau gauche
+Executa o programa:	Exécuter le programme :
+Existe uma operação de atendimento aguardando resposta.	Une opération de service est en attente de réponse.
+FILA - Configuração	FILA - Configuration
+Fala Senha	Annoncer le ticket
+Fila	File
+Fila Vazia	File vide
+Fila1	File 1
+Fila2	File 2
+Fila3	File 3
+Finalizar	Terminer
+Fonte Size	Taille de police
+GUICHE	GUICHET
+GUICHÊ	GUICHET
+Guiche de Atendimento	Guichet de service
+Guiche invalido. Deve ser inteiro >= 0.	Guichet invalide. Doit être un entier >= 0.
+Guiche pronto para atendimento - Porta 8095	Guichet prêt pour le service - Port 8095
+Guichê	Guichet
+Guichê 1:	Guichet 1 :
+Guichê 2:	Guichet 2 :
+Guichê 3:	Guichet 3 :
+Guichê 4:	Guichet 4 :
+Guichê de Atendimento	Guichet de service
+Guichê de Atendimento de Senha	Guichet de service des tickets
+Guichê:	Guichet :
+Habilita 1	Activer 1
+Habilita 2	Activer 2
+Habilita 3	Activer 3
+Habilita 4	Activer 4
+Habilita 5	Activer 5
+Historico de Atendimentos Chamados	Historique des appels
+Histórico de Atendimentos	Historique des services
+Histórico de Atendimentos Chamados	Historique des appels
+Hora	Heure
+Hora Programada	Heure programmée
+Hora:	Heure :
+IP Falar:	IP Synthèse :
+IP Fila:	IP File :
+IP Painel 01:	IP Écran 01 :
+IP Painel 02:	IP Écran 02 :
+IP Painel 03:	IP Écran 03 :
+IP Painel:	IP Écran :
+Idioma:	Langue :
+Imagem	Image
+Imagem apresentada	Image affichée
+Imagem caminho:	Chemin de l’image :
+Impressora Bluetooth	Imprimante Bluetooth
+Impressora Elgin i7	Imprimante Elgin i7
+Impressora Elgin i9	Imprimante Elgin i9
+Impressora Genérica 58mm	Imprimante générique 58 mm
+Impressora Serial	Imprimante série
+Impressora por Driver	Imprimante par pilote
+Informe o motivo do cancelamento da senha %s:	Saisissez le motif d’annulation du ticket %s :
+Iniciar	Démarrer
+Iniciar ao Entrar	Démarrer à l’ouverture
+Iniciar atendimento presencial desta senha	Démarrer le service en personne pour ce ticket
+Itens	Éléments
+Limpar	Effacer
+Limpar Lista	Vider la liste
+Limpar log	Effacer le journal
+Listagem	Liste
+Listagem01	Liste 01
+Listagem02	Liste 02
+Listagem03	Liste 03
+Listagem04	Liste 04
+Listagem05	Liste 05
+Livre - Aguardando chamada	Libre - En attente d’appel
+Localizacao	Emplacement
+Localizacao:	Emplacement :
+Log de Ocorrências	Journal des événements
+Marcar	Marquer
+Maximizar ao Iniciar	Agrandir au démarrage
+Mensagem:	Message :
+Modelo:	Modèle :
+Mostrar	Afficher
+Nenhuma imagem JPG encontrada na pasta: 	Aucune image JPG trouvée dans le dossier : 
+Nenhuma senha selecionada.	Aucun ticket sélectionné.
+Nome:	Nom :
+Nro do Guiche:	N° de guichet :
+Não foi possível concluir a operação de atendimento: 	Impossible de terminer l’opération de service : 
+Não há senhas a serem chamadas!	Il n’y a aucun ticket à appeler !
+Operação não permitida para a senha %s.	Opération non autorisée pour le ticket %s.
+Painel	Écran
+Painel Android 	Écran Android 
+Painel Desktop	Écran Bureau
+Painel de Atendimento de senhas	Panneau d’appel des tickets
+Painel de chamada, aguarde atendimento.	Panneau d’appel, veuillez patienter.
+Painel:	Écran :
+Papel 58mm	Papier 58 mm
+Papel 80mm	Papier 80 mm
+Parametros insuficientes.	Paramètres insuffisants.
+Pasta de dados do Windows não encontrada: 	Dossier de données Windows introuvable : 
+Plataforma:	Plateforme :
+Plataforma: Windows %s (%s bits)	Plateforme : Windows %s (%s bits)
+Port:	Port :
+Porta Serial:	Port série :
+Porta:	Port :
+Preencha os dados do registro!	Veuillez remplir les informations d’inscription !
+Principal	Principal
+Programação	Programmation
+Projeto FILA, sistema Opensource de emissão de tickets para controle de fila.	Projet FILA, système open source d’émission de tickets pour la gestion des files.
+Projeto Open Source	Projet Open Source
+Projeto Open Source FILA	Projet Open Source FILA
+Protocolo Padrão:	Protocole par défaut :
+Rechamar	Rappeler
+Rechamar senha no Painel	Rappeler le ticket sur l’écran
+Registrar	Enregistrer
+Registro	Enregistrement
+Registro de Marcação	Enregistrement de pointage
+Registro inserido com sucesso!	Enregistrement inséré avec succès !
+Registro necessário	Enregistrement requis
+Reset automático	Réinitialisation automatique
+Reset de numeração	Réinitialisation de la numérotation
+Rotulo 01	Libellé 01
+Rotulo 02	Libellé 02
+Rotulo 03	Libellé 03
+Rotulo 04	Libellé 04
+Rotulo 05	Libellé 05
+Rótulo Topo do Ticket	En-tête du ticket
+SENHA ATIVA NO GUICHE	TICKET ACTIF AU GUICHET
+SENHA ATIVA NO GUICHÊ	TICKET ACTIF AU GUICHET
+Sair	Quitter
+Salvar	Enregistrer
+Selecione uma senha ou chame uma senha antes desta operação.	Sélectionnez ou appelez un ticket avant cette opération.
+Seleção tipo papel	Sélection du type de papier
+Senha	Ticket
+Senha 	Ticket 
+Senha vazia nao eh permitida.	Un ticket vide n’est pas autorisé.
+Senha:	Ticket :
+Senhas	Tickets
+Servidor Fila:	Serveur File :
+Servidores	Serveurs
+Serviço de Sintetização de Voz	Service de synthèse vocale
+Setup	Configuration
+Setup 	Configuration 
+Sobre	À propos
+Speak	Parler
+Speak:	Parler :
+TIPO:	TYPE :
+Tela de Tickets	Écran des tickets
+Tickets	Tickets
+Tipo 1	Type 1
+Tipo 2	Type 2
+Tipo 3	Type 3
+Tipo 4	Type 4
+Tipo 5	Type 5
+Tipo Impressora:	Type d’imprimante :
+Tipo Papel:	Type de papier :
+Tipo Protocolo:	Type de protocole :
+Tipo invalido. Deve ser inteiro.	Type invalide. Doit être un entier.
+Tipo:	Type :
+Valores: guiche=%d, senha="%s", tipo=%d	Valeurs : guichet=%d, ticket="%s", type=%d
+Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).	Vérifiez si la table "registro" possède la colonne "tipo" (INTEGER).
+Versao:	Version :
+Versão:	Version :
+don´t show again	Ne plus afficher
+habilitado 01	activé 01
+habilitado 02	activé 02
+habilitado 03	activé 03
+habilitado 04	activé 04
+habilitado 05	activé 05
+srv Falar:	Serveur Synthèse :
+⚪ Livre • Aguardando chamada	⚪ Libre • En attente d’appel
+🟡 Senha Chamada • Aguardando cliente	🟡 Ticket appelé • En attente du client
+🟢 Em Atendimento no Guichê	🟢 En service au guichet

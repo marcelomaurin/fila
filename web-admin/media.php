@@ -1,11 +1,12 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/i18n.php';
 ?><!doctype html>
-<html lang="pt-BR">
+<html lang="<?= htmlspecialchars($htmlLang, ENT_QUOTES, 'UTF-8') ?>" dir="<?= $htmlDir ?>">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fila - Mídia Institucional</title>
+<title><?= htmlspecialchars(wt('Fila - Mídia Institucional'), ENT_QUOTES, 'UTF-8') ?></title>
 <style>
 body{font-family:system-ui,sans-serif;margin:0;background:#f5f6f8;color:#20242a}
 header{padding:18px 24px;background:#fff;border-bottom:1px solid #ddd;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
@@ -21,23 +22,24 @@ input[type=number]{width:90px}
 </head>
 <body>
 <header>
-  <strong>Projeto Fila — Mídia Institucional</strong>
-  <a href="panels.php">← Painéis</a>
-  <a href="releases.php">Releases</a>
-  <input id="token" type="password" placeholder="Token administrativo">
-  <button onclick="saveToken()">Conectar</button>
+  <strong><?= htmlspecialchars(wt('Projeto Fila — Mídia Institucional'), ENT_QUOTES, 'UTF-8') ?></strong>
+  <a href="panels.php"><?= htmlspecialchars(wt('← Painéis'), ENT_QUOTES, 'UTF-8') ?></a>
+  <a href="releases.php"><?= htmlspecialchars(wt('Releases'), ENT_QUOTES, 'UTF-8') ?></a>
+  <?= renderLangSelector() ?>
+  <input id="token" type="password" placeholder="<?= htmlspecialchars(wt('Token administrativo'), ENT_QUOTES, 'UTF-8') ?>">
+  <button onclick="saveToken()"><?= htmlspecialchars(wt('Conectar'), ENT_QUOTES, 'UTF-8') ?></button>
   <span id="msg"></span>
 </header>
 <main>
   <div class="card">
-    <h2>Enviar mídia</h2>
+    <h2><?= htmlspecialchars(wt('Enviar mídia'), ENT_QUOTES, 'UTF-8') ?></h2>
     <p class="muted">Formatos: JPG, JPEG, PNG, WEBP, MP4 e WEBM. Limite por arquivo: 200 MB.</p>
     <input id="mediaFile" type="file" accept=".jpg,.jpeg,.png,.webp,.mp4,.webm,image/*,video/mp4,video/webm">
-    <button onclick="uploadMedia()">Enviar</button>
+    <button onclick="uploadMedia()"><?= htmlspecialchars(wt('Enviar'), ENT_QUOTES, 'UTF-8') ?></button>
   </div>
 
   <div class="card">
-    <h2>Playlist</h2>
+    <h2><?= htmlspecialchars(wt('Playlist'), ENT_QUOTES, 'UTF-8') ?></h2>
     <p>
       URL para configurar nas TVs:
       <code id="playlistUrl"></code>

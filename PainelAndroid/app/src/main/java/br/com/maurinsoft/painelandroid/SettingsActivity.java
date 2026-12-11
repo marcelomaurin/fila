@@ -1,11 +1,14 @@
 package br.com.maurinsoft.painelandroid;
 
+import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.os.Bundle;
+import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.Spinner;
 import android.widget.Toast;
 import android.widget.TextView;
 
@@ -32,7 +35,13 @@ public class SettingsActivity extends AppCompatActivity {
     private Button btnTestCall;
     private Button btnCheckUpdate;
     private TextView tvDiagnostics;
+    private Spinner spLanguage;
     private AppPreferences preferences;
+
+    @Override
+    protected void attachBaseContext(Context newBase) {
+        super.attachBaseContext(LocaleHelper.wrap(newBase));
+    }
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -55,6 +64,14 @@ public class SettingsActivity extends AppCompatActivity {
         btnTestCall = findViewById(R.id.btnTestCall);
         btnCheckUpdate = findViewById(R.id.btnCheckUpdate);
         tvDiagnostics = findViewById(R.id.tvDiagnostics);
+        spLanguage = findViewById(R.id.spLanguage);
+
+        if (spLanguage != null) {
+            ArrayAdapter<String> langAdapter = new ArrayAdapter<>(
+                    this, android.R.layout.simple_spinner_item, LocaleHelper.LANG_NAMES);
+            langAdapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+            spLanguage.setAdapter(langAdapter);
+        }
 
         loadPreferences();
         refreshDiagnostics();
@@ -158,6 +175,9 @@ public class SettingsActivity extends AppCompatActivity {
         switchChime.setChecked(preferences.isChimeEnabled());
         etAdsUrl.setText(preferences.getAdsUrl());
         etIdleSeconds.setText(String.valueOf(preferences.getIdleSeconds()));
+        if (spLanguage != null) {
+            spLanguage.setSelection(LocaleHelper.indexForCode(preferences.getLanguage()));
+        }
     }
 
     private void saveAndExit() {
@@ -182,6 +202,12 @@ public class SettingsActivity extends AppCompatActivity {
             preferences.setTtsEnabled(switchTts.isChecked());
             preferences.setChimeEnabled(switchChime.isChecked());
             preferences.setAdsUrl(etAdsUrl.getText().toString().trim());
+            if (spLanguage != null) {
+                int idx = spLanguage.getSelectedItemPosition();
+                if (idx >= 0 && idx < LocaleHelper.LANG_CODES.length) {
+                    preferences.setLanguage(LocaleHelper.LANG_CODES[idx]);
+                }
+            }
             int idleSeconds = Integer.parseInt(etIdleSeconds.getText().toString().trim());
             preferences.setIdleSeconds(Math.max(5, Math.min(3600, idleSeconds)));
 

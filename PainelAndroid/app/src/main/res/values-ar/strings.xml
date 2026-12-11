@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">شاشة التلفاز</string>
+    <string name="header_title">لوحة خدمة التذاكر</string>
+    <string name="label_current_guiche">الشباك</string>
+    <string name="label_current_senha">التذكرة</string>
+    <string name="default_guiche">01</string>
+    <string name="default_senha">A000</string>
+    <string name="history_title">آخر النداءات</string>
+    <string name="default_history_guiche">شباك %1$d</string>
+    <string name="default_history_senha">----</string>
+    <string name="default_message">لوحة النداء، يرجى الانتظار للخدمة.</string>
+    <string name="status_listening">الاستماع على المنفذ %1$d | IP: %2$s</string>
+    <string name="status_connecting">جارٍ الاتصال...</string>
+    <string name="status_error">خطأ في الشبكة</string>
+    <string name="btn_settings">الإعدادات</string>
+    <string name="title_settings">إعدادات اللوحة</string>
+    <string name="pref_port">منفذ TCP</string>
+    <string name="pref_tts_enabled">تفعيل الصوت (TTS)</string>
+    <string name="pref_chime_enabled">تنبيه صوتي</string>
+    <string name="pref_ads_url">رابط الصور/الإعلانات</string>
+    <string name="pref_idle_seconds">وقت الانتظار للإعلانات (ثوانٍ)</string>
+    <string name="btn_save">حفظ وإغلاق</string>
+    <string name="btn_test">محاكاة النداء</string>
+    <string name="btn_check_update">التحقق من التحديثات</string>
+    <string name="central_admin_title">الإدارة المركزية</string>
+    <string name="pref_panel_id">معرّف اللوحة</string>
+    <string name="pref_panel_name">اسم اللوحة (مثال: الاستقبال الرئيسي)</string>
+    <string name="pref_panel_unit">الوحدة/الموقع</string>
+    <string name="pref_admin_url">رابط web-admin (مثال: http://server/fila/web-admin)</string>
+    <string name="pref_panel_token">رمز اللوحة</string>
+    <string name="diagnostics_title">تشخيص اللوحة</string>
+    <string name="diagnostics_loading">جارٍ تحميل التشخيص...</string>
+    <string name="media_content">الوسائط المؤسسية</string>
+    <string name="media_offline_cache">الوسائط في الذاكرة المحلية</string>
+    <string name="pref_language">اللغة</string>
+    <string name="tts_call_template">التذكرة %1$s، يرجى التوجه إلى الشباك %2$s</string>
+</resources>

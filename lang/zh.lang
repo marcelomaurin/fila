@@ -1,0 +1,220 @@
+# Projeto Fila - Language file (zh)
+  Configurar Servidores e Guichê	  配置服务器与窗口
+  Rechamar	  重呼
+  Visualizar Histórico e Logs	  查看历史与日志
+&Salvar Configuração	&保存配置
+Abreviação 01	缩写 01
+Abreviação 02	缩写 02
+Abreviação 03	缩写 03
+Abreviação 04	缩写 04
+Abreviação 05	缩写 05
+Acessibilidade	辅助功能
+Antigo Painel APP	旧版看板应用
+Anuncios	公告
+Aplicação Fila	Fila 应用程序
+Aplicação já esta rodando	应用程序已在运行中
+Atendimento	服务
+Ausente	过号
+Banco : 	数据库：
+CHAMAR PROXIMO	呼叫下一位
+CHAMAR PRÓXIMO	呼叫下一位
+CUPOM	小票
+Caminho inválido da imagem.	无效的图片路径。
+Cancelar	取消
+Cancelar atendimento	取消服务
+Cancelar atendimento com justificativa	带原因取消服务
+Chama Painel	呼叫看板
+Chamar	呼叫
+Chamar no painel	在看板上呼叫
+Click ou Pressione o botão para imprimir seu ticket	点击或按按钮打印您的取号凭条
+Cliente não compareceu ao chamado	顾客未到场
+Concluir atendimento com sucesso	成功完成服务
+Conect	连接
+Conectado (Fila: %s)	已连接（队列：%s）
+Configuracoes	设置
+Configurar	配置
+Configurações	设置
+Confirmar ausência da senha %s?	确认号码 %s 过号吗？
+Contador - projeto FILA, gerenciador de atendimentos	Contador - FILA 项目，服务管理器
+Contagem1	计数 1
+Contagem2	计数 2
+Contagem3	计数 3
+Contagem4	计数 4
+Contagem5	计数 5
+Criado por Marcelo Maurin Martins	作者：Marcelo Maurin Martins
+DATA:	日期：
+Data:	日期：
+Disconect	断开
+Duvidas ou sugestoes: marcelomaurinmartins@gmail.com	疑问或建议：marcelomaurinmartins@gmail.com
+EMPRESA	公司
+Email não é valido!	邮箱地址无效！
+Email:	邮箱：
+Empresa	公司
+Erro ao carregar imagem: 	加载图片出错：
+Erro na impressão serial: 	串口打印错误：
+Erro: 	错误：
+Esconder Painel Esquerdo	隐藏左侧面板
+Executa o programa:	运行程序：
+Existe uma operação de atendimento aguardando resposta.	有一个服务操作正在等待响应。
+FILA - Configuração	FILA - 配置
+Fala Senha	语音播报号码
+Fila	队列
+Fila Vazia	队列为空
+Fila1	队列 1
+Fila2	队列 2
+Fila3	队列 3
+Finalizar	完成
+Fonte Size	字体大小
+GUICHE	窗口
+GUICHÊ	窗口
+Guiche de Atendimento	服务窗口
+Guiche invalido. Deve ser inteiro >= 0.	无效窗口号，必须为 >= 0 的整数。
+Guiche pronto para atendimento - Porta 8095	窗口就绪 - 端口 8095
+Guichê	窗口
+Guichê 1:	窗口 1：
+Guichê 2:	窗口 2：
+Guichê 3:	窗口 3：
+Guichê 4:	窗口 4：
+Guichê de Atendimento	服务窗口
+Guichê de Atendimento de Senha	叫号服务窗口
+Guichê:	窗口：
+Habilita 1	启用 1
+Habilita 2	启用 2
+Habilita 3	启用 3
+Habilita 4	启用 4
+Habilita 5	启用 5
+Historico de Atendimentos Chamados	已呼叫服务历史
+Histórico de Atendimentos	服务历史
+Histórico de Atendimentos Chamados	已呼叫服务历史
+Hora	时间
+Hora Programada	计划时间
+Hora:	时间：
+IP Falar:	语音IP：
+IP Fila:	队列IP：
+IP Painel 01:	看板 01 IP：
+IP Painel 02:	看板 02 IP：
+IP Painel 03:	看板 03 IP：
+IP Painel:	看板IP：
+Idioma:	语言：
+Imagem	图片
+Imagem apresentada	显示的图片
+Imagem caminho:	图片路径：
+Impressora Bluetooth	蓝牙打印机
+Impressora Elgin i7	Elgin i7 打印机
+Impressora Elgin i9	Elgin i9 打印机
+Impressora Genérica 58mm	通用58mm打印机
+Impressora Serial	串口打印机
+Impressora por Driver	驱动打印机
+Informe o motivo do cancelamento da senha %s:	请输入号码 %s 的取消原因：
+Iniciar	开始
+Iniciar ao Entrar	启动时运行
+Iniciar atendimento presencial desta senha	开始此号码的现场服务
+Itens	项目
+Limpar	清空
+Limpar Lista	清空列表
+Limpar log	清空日志
+Listagem	列表
+Listagem01	列表 01
+Listagem02	列表 02
+Listagem03	列表 03
+Listagem04	列表 04
+Listagem05	列表 05
+Livre - Aguardando chamada	空闲 - 等待呼叫
+Localizacao	位置
+Localizacao:	位置：
+Log de Ocorrências	事件日志
+Marcar	标记
+Maximizar ao Iniciar	启动时最大化
+Mensagem:	消息：
+Modelo:	型号：
+Mostrar	显示
+Nenhuma imagem JPG encontrada na pasta: 	文件夹中未找到 JPG 图片：
+Nenhuma senha selecionada.	未选择任何号码。
+Nome:	名称：
+Nro do Guiche:	窗口编号：
+Não foi possível concluir a operação de atendimento: 	无法完成服务操作：
+Não há senhas a serem chamadas!	没有可呼叫的号码！
+Operação não permitida para a senha %s.	号码 %s 不允许此操作。
+Painel	看板
+Painel Android 	Android 看板 
+Painel Desktop	桌面看板
+Painel de Atendimento de senhas	叫号服务看板
+Painel de chamada, aguarde atendimento.	叫号看板，请耐心等待。
+Painel:	看板：
+Papel 58mm	58mm 纸张
+Papel 80mm	80mm 纸张
+Parametros insuficientes.	参数不足。
+Pasta de dados do Windows não encontrada: 	未找到 Windows 数据文件夹：
+Plataforma:	平台：
+Plataforma: Windows %s (%s bits)	平台：Windows %s（%s 位）
+Port:	端口：
+Porta Serial:	串口：
+Porta:	端口：
+Preencha os dados do registro!	请填写注册信息！
+Principal	主页
+Programação	定时计划
+Projeto FILA, sistema Opensource de emissão de tickets para controle de fila.	FILA 项目，开源的队列控制取号系统。
+Projeto Open Source	开源项目
+Projeto Open Source FILA	FILA 开源项目
+Protocolo Padrão:	默认协议：
+Rechamar	重呼
+Rechamar senha no Painel	在看板上重呼号码
+Registrar	注册
+Registro	注册
+Registro de Marcação	登记记录
+Registro inserido com sucesso!	记录插入成功！
+Registro necessário	需要注册
+Reset automático	自动重置
+Reset de numeração	编号重置
+Rotulo 01	标签 01
+Rotulo 02	标签 02
+Rotulo 03	标签 03
+Rotulo 04	标签 04
+Rotulo 05	标签 05
+Rótulo Topo do Ticket	小票顶部标题
+SENHA ATIVA NO GUICHE	窗口当前号码
+SENHA ATIVA NO GUICHÊ	窗口当前号码
+Sair	退出
+Salvar	保存
+Selecione uma senha ou chame uma senha antes desta operação.	请先选择或呼叫一个号码再执行此操作。
+Seleção tipo papel	纸张类型选择
+Senha	号码
+Senha 	号码 
+Senha vazia nao eh permitida.	不允许空号码。
+Senha:	号码：
+Senhas	号码
+Servidor Fila:	队列服务器：
+Servidores	服务器
+Serviço de Sintetização de Voz	语音合成服务
+Setup	设置
+Setup 	设置 
+Sobre	关于
+Speak	播报
+Speak:	播报：
+TIPO:	类型：
+Tela de Tickets	取号屏幕
+Tickets	取号
+Tipo 1	类型 1
+Tipo 2	类型 2
+Tipo 3	类型 3
+Tipo 4	类型 4
+Tipo 5	类型 5
+Tipo Impressora:	打印机类型：
+Tipo Papel:	纸张类型：
+Tipo Protocolo:	协议类型：
+Tipo invalido. Deve ser inteiro.	无效类型，必须为整数。
+Tipo:	类型：
+Valores: guiche=%d, senha="%s", tipo=%d	数值：窗口=%d，号码="%s"，类型=%d
+Verifique se a tabela "registro" possui a coluna "tipo" (INTEGER).	请检查表 "registro" 是否包含列 "tipo" (INTEGER)。
+Versao:	版本：
+Versão:	版本：
+don´t show again	不再显示
+habilitado 01	启用 01
+habilitado 02	启用 02
+habilitado 03	启用 03
+habilitado 04	启用 04
+habilitado 05	启用 05
+srv Falar:	语音服务器：
+⚪ Livre • Aguardando chamada	⚪ 空闲 • 等待呼叫
+🟡 Senha Chamada • Aguardando cliente	🟡 已叫号 • 等待顾客
+🟢 Em Atendimento no Guichê	🟢 窗口服务中

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ТВ-панель</string>
+    <string name="header_title">Табло вызова талонов</string>
+    <string name="label_current_guiche">ОКНО</string>
+    <string name="label_current_senha">ТАЛОН</string>
+    <string name="default_guiche">01</string>
+    <string name="default_senha">A000</string>
+    <string name="history_title">ПОСЛЕДНИЕ ВЫЗОВЫ</string>
+    <string name="default_history_guiche">Окно %1$d</string>
+    <string name="default_history_senha">----</string>
+    <string name="default_message">Табло вызова, пожалуйста, ожидайте.</string>
+    <string name="status_listening">Прослушивание порта %1$d | IP: %2$s</string>
+    <string name="status_connecting">Подключение...</string>
+    <string name="status_error">Ошибка сети</string>
+    <string name="btn_settings">Настройки</string>
+    <string name="title_settings">Настройки панели</string>
+    <string name="pref_port">TCP-порт</string>
+    <string name="pref_tts_enabled">Включить голос (TTS)</string>
+    <string name="pref_chime_enabled">Звуковой сигнал</string>
+    <string name="pref_ads_url">URL изображений/рекламы</string>
+    <string name="pref_idle_seconds">Время до рекламы (секунды)</string>
+    <string name="btn_save">Сохранить и закрыть</string>
+    <string name="btn_test">Симулировать вызов</string>
+    <string name="btn_check_update">Проверить обновления</string>
+    <string name="central_admin_title">Центральное управление</string>
+    <string name="pref_panel_id">ID панели</string>
+    <string name="pref_panel_name">Имя панели (напр.: Главная стойка)</string>
+    <string name="pref_panel_unit">Подразделение/место</string>
+    <string name="pref_admin_url">URL web-admin (напр.: http://server/fila/web-admin)</string>
+    <string name="pref_panel_token">Токен панели</string>
+    <string name="diagnostics_title">Диагностика панели</string>
+    <string name="diagnostics_loading">Загрузка диагностики...</string>
+    <string name="media_content">Корпоративное медиа</string>
+    <string name="media_offline_cache">Медиа в офлайн-кэше</string>
+    <string name="pref_language">Язык</string>
+    <string name="tts_call_template">Талон %1$s, пройдите к окну %2$s</string>
+</resources>

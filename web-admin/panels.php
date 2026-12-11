@@ -1,11 +1,12 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/i18n.php';
 ?><!doctype html>
-<html lang="pt-BR">
+<html lang="<?= htmlspecialchars($htmlLang, ENT_QUOTES, 'UTF-8') ?>" dir="<?= $htmlDir ?>">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fila - Painéis</title>
+<title><?= htmlspecialchars(wt('Fila - Painéis'), ENT_QUOTES, 'UTF-8') ?></title>
 <style>
 body{font-family:system-ui,sans-serif;margin:0;background:#f5f6f8;color:#20242a}
 header{padding:18px 24px;background:#fff;border-bottom:1px solid #ddd;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
@@ -25,22 +26,23 @@ th{background:#fafafa;position:sticky;top:0}
 </head>
 <body>
 <header>
-  <strong>Projeto Fila — Painéis TV</strong>
-  <a href="index.php">← Atendimento</a>
-  <a href="media.php">Mídia</a>
-  <a href="releases.php">Releases</a>
-  <input id="token" type="password" placeholder="Token administrativo">
-  <button onclick="saveToken()">Conectar</button>
-  <button onclick="refreshPanels()">Atualizar</button>
+  <strong><?= htmlspecialchars(wt('Projeto Fila — Painéis TV'), ENT_QUOTES, 'UTF-8') ?></strong>
+  <a href="index.php"><?= htmlspecialchars(wt('← Atendimento'), ENT_QUOTES, 'UTF-8') ?></a>
+  <a href="media.php"><?= htmlspecialchars(wt('Mídia'), ENT_QUOTES, 'UTF-8') ?></a>
+  <a href="releases.php"><?= htmlspecialchars(wt('Releases'), ENT_QUOTES, 'UTF-8') ?></a>
+  <?= renderLangSelector() ?>
+  <input id="token" type="password" placeholder="<?= htmlspecialchars(wt('Token administrativo'), ENT_QUOTES, 'UTF-8') ?>">
+  <button onclick="saveToken()"><?= htmlspecialchars(wt('Conectar'), ENT_QUOTES, 'UTF-8') ?></button>
+  <button onclick="refreshPanels()"><?= htmlspecialchars(wt('Atualizar'), ENT_QUOTES, 'UTF-8') ?></button>
   <span id="msg"></span>
 </header>
 <main>
-  <h2>Painéis registrados</h2>
+  <h2><?= htmlspecialchars(wt('Painéis registrados'), ENT_QUOTES, 'UTF-8') ?></h2>
   <div style="overflow:auto;max-height:78vh">
     <table>
       <thead><tr>
-        <th>Status</th><th>Painel</th><th>Unidade</th><th>Rede</th>
-        <th>Versão</th><th>Uso</th><th>Última chamada</th><th>Erro</th><th>Ações</th>
+        <th><?= htmlspecialchars(wt('Status'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Painel'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Unidade'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Rede'), ENT_QUOTES, 'UTF-8') ?></th>
+        <th><?= htmlspecialchars(wt('Versão'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Uso'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Última chamada'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Erro'), ENT_QUOTES, 'UTF-8') ?></th><th><?= htmlspecialchars(wt('Ações'), ENT_QUOTES, 'UTF-8') ?></th>
       </tr></thead>
       <tbody id="rows"></tbody>
     </table>

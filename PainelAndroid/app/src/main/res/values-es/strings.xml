@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Panel TV</string>
+    <string name="header_title">Panel de Atención de Turnos</string>
+    <string name="label_current_guiche">VENTANILLA</string>
+    <string name="label_current_senha">TURNO</string>
+    <string name="default_guiche">01</string>
+    <string name="default_senha">A000</string>
+    <string name="history_title">ÚLTIMOS LLAMADOS</string>
+    <string name="default_history_guiche">Ventanilla %1$d</string>
+    <string name="default_history_senha">----</string>
+    <string name="default_message">Panel de llamados, aguarde atención.</string>
+    <string name="status_listening">Escuchando en puerto %1$d | IP: %2$s</string>
+    <string name="status_connecting">Conectando...</string>
+    <string name="status_error">Error de red</string>
+    <string name="btn_settings">Configuración</string>
+    <string name="title_settings">Configuración del Panel</string>
+    <string name="pref_port">Puerto TCP</string>
+    <string name="pref_tts_enabled">Activar Voz (TTS)</string>
+    <string name="pref_chime_enabled">Alerta Sonora</string>
+    <string name="pref_ads_url">URL de Imágenes/Anuncios</string>
+    <string name="pref_idle_seconds">Tiempo para Anuncios (segundos)</string>
+    <string name="btn_save">Guardar y Cerrar</string>
+    <string name="btn_test">Simular Llamado</string>
+    <string name="btn_check_update">Buscar Actualización</string>
+    <string name="central_admin_title">Administración Central</string>
+    <string name="pref_panel_id">ID del panel</string>
+    <string name="pref_panel_name">Nombre del panel (ej.: Recepción Principal)</string>
+    <string name="pref_panel_unit">Unidad/Ubicación</string>
+    <string name="pref_admin_url">URL de web-admin (ej.: http://servidor/fila/web-admin)</string>
+    <string name="pref_panel_token">Token del panel</string>
+    <string name="diagnostics_title">Diagnóstico del Panel</string>
+    <string name="diagnostics_loading">Cargando diagnóstico...</string>
+    <string name="media_content">Multimedia institucional</string>
+    <string name="media_offline_cache">Multimedia en caché offline</string>
+    <string name="pref_language">Idioma</string>
+    <string name="tts_call_template">Turno %1$s, diríjase a la ventanilla %2$s</string>
+</resources>
