@@ -1,5 +1,7 @@
 # Projeto Fila
 
+**Idiomas:** Português · [English](README_EN.md) · [Español](README_ES.md) · [Français](README_FR.md) · [Italiano](README_IT.md) · [Deutsch](README_DE.md) · [Русский](README_RU.md) · [日本語](README_JA.md) · [中文](README_ZH.md) · [العربية](README_AR.md) · [हिन्दी](README_HI.md)
+
 Sistema de controle de filas, emissão de tickets, chamada de senhas e exibição em painel, desenvolvido principalmente em **Lazarus / Free Pascal**.
 
 O projeto foi criado para cenários de atendimento em balcão, recepção, unidades públicas, postos de atendimento, unidades de saúde, repartições, escolas, clínicas ou qualquer ambiente onde seja necessário emitir uma senha, organizar a ordem de chamada e mostrar o atendimento em um painel.
@@ -41,7 +43,37 @@ Cada módulo possui uma documentação própria:
 | Guichê | [Guiche/README.md](Guiche/README.md) | terminal do atendente para chamar senhas |
 | PainelDesk | [PainelDesk/README.md](PainelDesk/README.md) | painel desktop TCP para exibir senhas chamadas |
 | Contador | [Contador/README.md](Contador/README.md) | executável auxiliar para registrar chamadas em SQLite |
+| PainelAndroid | [PainelAndroid/README.md](PainelAndroid/README.md) | painel para Smart TV Android / TV Box |
 | Web Admin | [web-admin/README.md](web-admin/README.md) | indicadores, histórico e ações administrativas |
+
+Manual do usuário (instalação, primeiro uso, operação diária e solução de problemas): [docs/README.md](docs/README.md).
+
+---
+
+## Suporte a idiomas
+
+Os aplicativos (Fila, Guichê, PainelDesk, Contador e PainelAndroid) e os instaladores Windows suportam 10 idiomas, com **português como padrão**:
+
+| Código | Idioma |
+|---|---|
+| `pt` | Português (padrão) |
+| `en` | English |
+| `es` | Español |
+| `fr` | Français |
+| `de` | Deutsch |
+| `ru` | Русский |
+| `ja` | 日本語 |
+| `zh` | 中文 (简体) |
+| `ar` | العربية |
+| `hi` | हिन्दी |
+
+- O idioma é escolhido no instalador (Inno Setup) e pode ser trocado depois na tela de configuração dos aplicativos com interface gráfica.
+- A escolha é gravada em `idioma.cfg` (linha `IDIOMA=<código>`) e no registro do Windows em `HKCU\Software\Maurinsoft\Fila\Language`.
+- Ordem de leitura: `idioma.cfg` do usuário → `idioma.cfg` da pasta do aplicativo → registro HKCU → registro HKLM → `pt`.
+- As traduções ficam na pasta `lang/` (`<código>.lang`, texto original e tradução separados por TAB); a lógica está em `shared/uIdioma.pas` e `shared/uIdiomaCore.pas`.
+- O PainelAndroid usa os recursos `values-<código>/strings.xml` e permite trocar o idioma nas configurações.
+
+Esta documentação também está disponível em italiano; a interface dos aplicativos ainda não possui tradução para italiano.
 
 ---
 
@@ -184,6 +216,8 @@ Opcionalmente, Contador registra a chamada no SQLite
 ```text
 fila/
 ├── database/              # esquema SQLite do núcleo
+├── docs/                  # manual do usuário (instalação e operação)
+├── lang/                  # arquivos de tradução dos aplicativos (<código>.lang)
 ├── shared/                # protocolo, serviço de filas, tipos e repositório SQLite
 ├── tests/                 # testes automatizados do núcleo
 ├── web-admin/             # administração PHP, indicadores e ações
@@ -196,11 +230,14 @@ fila/
 ├── Painel/Painel_Laz/     # módulo antigo/Android LAMW relacionado a painel
 ├── PainelDesk/            # painel desktop TCP
 │   └── README.md
+├── PainelAndroid/         # painel para Android TV / TV Box
+│   └── README.md
 ├── bin/                   # binários e arquivos de distribuição
 ├── drivers/               # drivers e dependências externas
 ├── img/                   # imagens usadas na documentação
 ├── tools/SQLiteStudio/    # ferramenta auxiliar para SQLite
-├── README.MD              # documentação central
+├── README.MD              # documentação central (português)
+├── README_XX.md           # documentação central em outros idiomas
 └── readme.txt             # instruções antigas de build Android/LAMW
 ```
 
@@ -360,7 +397,8 @@ O sistema usa mensagens simples em texto.
 Exemplos observados nos fontes:
 
 ```text
-Fila:<tipo>><guiche>;
+Fila:<tipo>
+><guiche>;
 Fila:<senha>
 FILA:<senha>><guiche>;
 GUICHE><guiche>:<senha>;
@@ -419,48 +457,6 @@ GitHub: https://github.com/marcelomaurin
 Site: http://maurinsoft.com.br/
 
 ---
-
-## English summary
-
-**Fila** is a queue management system built mainly with Lazarus / Free Pascal.
-
-It includes:
-
-- a ticket issuing server/application;
-- a counter desk application to call the next ticket;
-- a desktop display panel;
-- a console helper to register calls in SQLite;
-- TCP communication over a local network;
-- configurable queue types;
-- thermal printer support.
-
-Main ports:
-
-- `8095`: Guichê to Fila;
-- `8096`: Fila panel/query channel;
-- `8196`: Guichê to PainelDesk.
-
----
-
-## Resumen en español
-
-**Fila** es un sistema de control de turnos desarrollado principalmente con Lazarus / Free Pascal.
-
-Incluye:
-
-- aplicación principal para emisión de tickets;
-- módulo de guiché para llamar el próximo número;
-- panel desktop para mostrar las llamadas;
-- utilitario de consola para registrar llamadas en SQLite;
-- comunicación TCP en red local;
-- soporte para impresoras térmicas.
-
-Puertos principales:
-
-- `8095`: Guiché hacia Fila;
-- `8096`: canal de panel/consulta de Fila;
-- `8196`: Guiché hacia PainelDesk.
-
 
 ## CI do Guichê
 
