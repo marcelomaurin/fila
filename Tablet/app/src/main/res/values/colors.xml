@@ -1,0 +1,14 @@
+<resources>
+    <!-- Cores da tela de retirada de senha do Fila (frmMenu) -->
+    <color name="fila_background">#F0F0F0</color>
+    <color name="fila_divider">#A0A0A0</color>
+    <color name="fila_button">#FDFDFD</color>
+    <color name="fila_button_pressed">#E5F1FB</color>
+    <color name="fila_button_border">#C8C8C8</color>
+    <color name="fila_button_border_pressed">#0078D7</color>
+    <color name="fila_text">#000000</color>
+    <color name="fila_text_secondary">#505050</color>
+    <color name="fila_text_muted">#808080</color>
+    <color name="fila_overlay">#99000000</color>
+    <color name="fila_ticket">#000000</color>
+</resources>

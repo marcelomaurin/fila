@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Tablet" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/fila_background</item>
+        <item name="android:textColorPrimary">@color/fila_text</item>
+        <item name="android:textColorSecondary">@color/fila_text_secondary</item>
+        <item name="colorPrimary">@color/fila_button_border_pressed</item>
+        <item name="colorAccent">@color/fila_button_border_pressed</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

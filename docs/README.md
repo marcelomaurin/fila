@@ -18,6 +18,8 @@ A linguagem desta documentação é simples e prática. O objetivo é permitir q
 8. [Operação diária](08-operacao-diaria.md)
 9. [Solução de problemas](09-solucao-de-problemas.md)
 10. [Glossário](10-glossario.md)
+11. [Tablet como tela touch (opcional)](11-instalar-tablet.md)
+12. [Protocolo de comunicação tablet ↔ Fila (técnico)](12-protocolo-tablet.md)
 
 ---
 

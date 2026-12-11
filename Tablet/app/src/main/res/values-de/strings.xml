@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_settings">Einstellungen</string>
+    <string name="rotulo_default">Tippen Sie auf die Taste, um Ihr Ticket zu drucken</string>
+    <string name="your_ticket">Ihre Nummer</string>
+    <string name="take_printed_ticket">Warten Sie auf den Aufruf am Bildschirm</string>
+    <string name="status_not_configured">Text oben lange drücken, um den Fila-Server einzurichten</string>
+    <string name="status_connected">Verbunden mit Fila unter %1$s</string>
+    <string name="status_no_queues">Keine Warteschlange in Fila aktiviert</string>
+    <string name="status_requesting">Nummer wird angefordert…</string>
+    <string name="status_testing">Verbindung wird getestet…</string>
+    <string name="status_printing">Wird gedruckt…</string>
+    <string name="error_connection">Keine Verbindung zu Fila unter %1$s:%2$d</string>
+    <string name="error_invalid_response">Ungültige Antwort von Fila</string>
+    <string name="error_from_fila">Fila antwortete: %1$s</string>
+    <string name="error_try_again">Nummer konnte nicht ausgegeben werden. Bitte erneut versuchen.</string>
+    <string name="test_ok">Verbindung OK: %1$d Ticketart(en)</string>
+    <string name="label_host">IP-Adresse von Fila</string>
+    <string name="label_port">Port (Standard 8097)</string>
+    <string name="label_ticket_seconds">Sekunden Anzeige der Nummer</string>
+    <string name="label_title">Text oben (optional)</string>
+    <string name="label_language">Sprache</string>
+    <string name="button_test">Verbindung testen</string>
+    <string name="button_save">Speichern</string>
+    <string name="label_bt_print">Ticket am Tablet drucken (Bluetooth-Drucker)</string>
+    <string name="label_bt_printer">Gekoppelter Bluetooth-Drucker</string>
+    <string name="button_test_print">Testdruck</string>
+    <string name="bt_no_paired">Kein gekoppelter Drucker. In den Android-Bluetooth-Einstellungen koppeln.</string>
+    <string name="bt_print_ok">Druck gesendet</string>
+    <string name="bt_print_error">Druckerfehler: %1$s</string>
+    <string name="ticket_footer">Bitte warten Sie auf den Aufruf</string>
+    <string name="footer_project">Projekt FILA, Open-Source-System zur Ticketausgabe für Warteschlangen.</string>
+</resources>

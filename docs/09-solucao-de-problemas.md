@@ -245,6 +245,7 @@ Se não responder, pode haver problema de rede, IP ou firewall.
 [ ] IP do Painel correto
 [ ] Porta 8095 liberada
 [ ] Porta 8196 liberada
+[ ] Porta 8097 liberada (se usar tablet)
 [ ] Impressora ligada
 [ ] Papel OK
 [ ] Driver instalado

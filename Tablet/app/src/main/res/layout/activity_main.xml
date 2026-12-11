@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mesmo layout da tela de retirada de senha do Fila (Fila/menu.lfm):
+     faixa superior com o rotulo, botoes empilhados e rodape. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fila_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- pntop / lbRotulo -->
+        <TextView
+            android:id="@+id/tvRotulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:minHeight="72dp"
+            android:paddingStart="24dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="12dp"
+            android:text="@string/rotulo_default"
+            android:textColor="@color/fila_text"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/fila_divider" />
+
+        <!-- Panel2 / BtFila1..BtFila5 -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:id="@+id/buttonContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="16dp"
+                android:paddingTop="16dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="16dp" />
+        </ScrollView>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingBottom="4dp"
+            android:textColor="@color/fila_text_muted"
+            android:textSize="14sp" />
+
+        <!-- Label2 (rodape) -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingBottom="6dp"
+            android:text="@string/footer_project"
+            android:textColor="@color/fila_text"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Senha emitida: aparece por alguns segundos e volta a tela de escolha -->
+    <FrameLayout
+        android:id="@+id/ticketOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/fila_overlay"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_card"
+            android:gravity="center"
+            android:minWidth="380dp"
+            android:orientation="vertical"
+            android:padding="40dp">
+
+            <TextView
+                android:id="@+id/tvTicketLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/your_ticket"
+                android:textColor="@color/fila_text_secondary"
+                android:textSize="28sp" />
+
+            <TextView
+                android:id="@+id/tvTicketNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/fila_ticket"
+                android:textSize="110sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvTicketQueue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/fila_text"
+                android:textSize="28sp" />
+
+            <TextView
+                android:id="@+id/tvTicketHint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:text="@string/take_printed_ticket"
+                android:textColor="@color/fila_text_secondary"
+                android:textSize="22sp" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

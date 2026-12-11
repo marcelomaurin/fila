@@ -44,7 +44,7 @@ Cada módulo possui uma documentação própria:
 | PainelDesk | [PainelDesk/README.md](PainelDesk/README.md) | painel desktop TCP para exibir senhas chamadas |
 | Contador | [Contador/README.md](Contador/README.md) | executável auxiliar para registrar chamadas em SQLite |
 | PainelAndroid | [PainelAndroid/README.md](PainelAndroid/README.md) | painel para Smart TV Android / TV Box |
-| TabletTouch | [TabletTouch/README.md](TabletTouch/README.md) | tablet como tela touch para retirar senha |
+| Tablet | [Tablet/README.md](Tablet/README.md) | aplicativo Android (Kotlin): tablet como tela touch para retirar senha |
 | Web Admin | [web-admin/README.md](web-admin/README.md) | indicadores, histórico e ações administrativas |
 
 Manual do usuário (instalação, primeiro uso, operação diária e solução de problemas): [docs/README.md](docs/README.md).
@@ -180,7 +180,7 @@ Em ambiente real, essas portas devem estar liberadas no firewall.
 
 ## Porta do tablet (tela touch)
 
-A porta `8097` permite usar um **tablet como tela touch de baixo custo**: o tablet mostra os tipos de ticket e o cliente toca no desejado; o Fila gera a senha e devolve ao tablet, que mostra a senha por 5 segundos. O ticket é impresso na impressora do servidor Fila e/ou numa impressora térmica Bluetooth ligada ao tablet. O aplicativo está em [TabletTouch/](TabletTouch/README.md).
+A porta `8097` permite usar um **tablet como tela touch de baixo custo**: o tablet mostra os tipos de ticket e o cliente toca no desejado; o Fila gera a senha e devolve ao tablet, que mostra a senha por 5 segundos. O ticket é impresso na impressora do servidor Fila e/ou numa impressora térmica Bluetooth ligada ao tablet. O aplicativo está em [Tablet/](Tablet/README.md). Passo a passo de instalação: [docs/11-instalar-tablet.md](docs/11-instalar-tablet.md); especificação completa do protocolo: [docs/12-protocolo-tablet.md](docs/12-protocolo-tablet.md).
 
 **Ativação:** nas configurações do Fila (aba *Iniciar*), marque **"Aceitar tablet (tela touch, porta 8097)"**. Desmarcada (padrão), a porta não é aberta. A porta só fica ativa com o Fila em execução.
 
@@ -263,7 +263,7 @@ fila/
 │   └── README.md
 ├── PainelAndroid/         # painel para Android TV / TV Box
 │   └── README.md
-├── TabletTouch/           # app Android: tablet como tela touch para retirar senha
+├── Tablet/                # app Android: tablet como tela touch para retirar senha
 │   └── README.md
 ├── bin/                   # binários e arquivos de distribuição
 ├── drivers/               # drivers e dependências externas
