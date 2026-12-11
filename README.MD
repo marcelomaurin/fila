@@ -44,6 +44,7 @@ Cada módulo possui uma documentação própria:
 | PainelDesk | [PainelDesk/README.md](PainelDesk/README.md) | painel desktop TCP para exibir senhas chamadas |
 | Contador | [Contador/README.md](Contador/README.md) | executável auxiliar para registrar chamadas em SQLite |
 | PainelAndroid | [PainelAndroid/README.md](PainelAndroid/README.md) | painel para Smart TV Android / TV Box |
+| TabletTouch | [TabletTouch/README.md](TabletTouch/README.md) | tablet como tela touch para retirar senha |
 | Web Admin | [web-admin/README.md](web-admin/README.md) | indicadores, histórico e ações administrativas |
 
 Manual do usuário (instalação, primeiro uso, operação diária e solução de problemas): [docs/README.md](docs/README.md).
@@ -171,8 +172,38 @@ Nesse exemplo:
 | `8095` | Guichê | Fila | solicitar próxima senha |
 | `8096` | Painel/cliente | Fila | consulta/envio de informações de painel no módulo Fila |
 | `8196` | Guichê | PainelDesk | enviar senha chamada ao painel |
+| `8097` | Tablet | Fila | tela touch remota para retirar senha (ver [Porta do tablet](#porta-do-tablet-tela-touch)) |
 
 Em ambiente real, essas portas devem estar liberadas no firewall.
+
+---
+
+## Porta do tablet (tela touch)
+
+A porta `8097` permite usar um **tablet como tela touch de baixo custo**: o tablet mostra os tipos de ticket e o cliente toca no desejado; o Fila gera a senha e devolve ao tablet, que mostra a senha por 5 segundos. O ticket é impresso na impressora do servidor Fila e/ou numa impressora térmica Bluetooth ligada ao tablet. O aplicativo está em [TabletTouch/](TabletTouch/README.md).
+
+**Ativação:** nas configurações do Fila (aba *Iniciar*), marque **"Aceitar tablet (tela touch, porta 8097)"**. Desmarcada (padrão), a porta não é aberta. A porta só fica ativa com o Fila em execução.
+
+O protocolo é texto simples, um comando por linha, terminado em `<CR>`:
+
+| Tablet → Fila | Fila → Tablet |
+|---|---|
+| `LISTATICKETS<CR>` | `LISTATICKETS 1=Normal;2=Preferencial<CR>` (somente filas habilitadas) |
+| `SOLICITATICKET <fila><CR>` | `TICKET <senha><CR>` |
+
+- Se houver apenas uma fila habilitada, `SOLICITATICKET<CR>` (sem número) também é aceito.
+- Em caso de erro o Fila responde `ERRO <motivo><CR>`, com motivo `FILA_INVALIDA`, `FILA_DESABILITADA`, `INFORME_A_FILA`, `FILA_NAO_INICIADO`, `FALHA <mensagem>` ou `COMANDO_DESCONHECIDO`.
+
+Exemplo:
+
+```text
+tablet → LISTATICKETS
+fila   → LISTATICKETS 1=Normal;2=Preferencial
+tablet → SOLICITATICKET 2
+fila   → TICKET P15
+```
+
+A codificação está em `shared/uFilaProtocol.pas` (coberta por `tests/test_core.lpr`) e o tratamento em `Fila/main.pas` (`LTCPTabletReceive` e `ProcessaComandoTablet`).
 
 ---
 
@@ -232,6 +263,8 @@ fila/
 │   └── README.md
 ├── PainelAndroid/         # painel para Android TV / TV Box
 │   └── README.md
+├── TabletTouch/           # app Android: tablet como tela touch para retirar senha
+│   └── README.md
 ├── bin/                   # binários e arquivos de distribuição
 ├── drivers/               # drivers e dependências externas
 ├── img/                   # imagens usadas na documentação
@@ -270,7 +303,7 @@ fila/
 - pacotes Lazarus exigidos por cada projeto;
 - drivers de impressora térmica, quando usados;
 - `sqlite3.dll` compatível com a arquitetura do executável no Windows, para o novo histórico SQLite do Fila e para o Contador;
-- permissões de firewall para as portas `8095`, `8096` e `8196`;
+- permissões de firewall para as portas `8095`, `8096`, `8097` (tablet) e `8196`;
 - permissão de porta serial, quando usar impressora serial;
 - ambiente LAMW configurado, caso vá trabalhar com a versão Android.
 

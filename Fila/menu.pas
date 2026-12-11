@@ -62,7 +62,7 @@ type
     comport : string;
 
 
-    procedure Imprime(Tipo : integer);
+    function Imprime(Tipo : integer): string;
     function PegaNro(Tipo: integer): integer;
     function PegaNomeFila(Tipo : integer): string;
     function PegaLocalizacao(): string;
@@ -233,7 +233,7 @@ end;
 
 
 
-procedure TfrmMenu.Imprime(Tipo : integer);
+function TfrmMenu.Imprime(Tipo : integer): string;
 var
   nro : integer;
   Senha : String;
@@ -261,6 +261,7 @@ begin
   end;
   frmmain.RegistraEvento('0',Senha , 1);  //Registra inicio de atendimento
   frmmain.salvarContexto();
+  Result := Senha;
 
 end;
 

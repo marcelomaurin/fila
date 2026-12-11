@@ -171,6 +171,7 @@ En este ejemplo:
 | `8095` | Guichê | Fila | solicitar siguiente turno |
 | `8096` | Pantalla/cliente | Fila | consulta/envío de información de pantalla en el módulo Fila |
 | `8196` | Guichê | PainelDesk | enviar el turno llamado a la pantalla |
+| `8097` | Tablet | Fila | pantalla táctil remota para retirar turnos |
 
 En un entorno real, estos puertos deben estar abiertos en el firewall.
 

@@ -68,6 +68,39 @@ begin
     'Conteudo resposta ERRO');
 end;
 
+procedure TestTabletProtocol;
+var
+  Command, Args: string;
+begin
+  Check(FILA_PORT_TABLET = 8097, 'Porta do tablet');
+  Check((FILA_PORT_TABLET <> FILA_PORT_GUICHE) and
+    (FILA_PORT_TABLET <> FILA_PORT_AUX) and
+    (FILA_PORT_TABLET <> FILA_PORT_PAINEL), 'Porta do tablet nao conflita');
+
+  Check(EncodeTabletCommand('listatickets', '') = 'LISTATICKETS' + #13,
+    'EncodeTabletCommand sem args');
+  Check(EncodeTabletCommand('solicitaticket', '2') = 'SOLICITATICKET 2' + #13,
+    'EncodeTabletCommand com args');
+
+  Check(TryParseTabletCommand('LISTATICKETS' + #13, Command, Args), 'Parse LISTATICKETS');
+  Check((Command = 'LISTATICKETS') and (Args = ''), 'Conteudo LISTATICKETS');
+  Check(TryParseTabletCommand('solicitaticket  2' + #13#10, Command, Args),
+    'Parse SOLICITATICKET com minusculas');
+  Check((Command = 'SOLICITATICKET') and (Args = '2'), 'Conteudo SOLICITATICKET');
+  Check(not TryParseTabletCommand(#13, Command, Args), 'Linha vazia');
+
+  Check(TabletSafeText(' Caixa;1=x' + #13#10) = 'Caixa 1 x',
+    'TabletSafeText remove separadores');
+  Check(EncodeTabletQueueItem(2, 'Preferencial') = '2=Preferencial',
+    'EncodeTabletQueueItem');
+  Check(EncodeTabletTicketList(['1=Normal', '2=Preferencial']) =
+    'LISTATICKETS 1=Normal;2=Preferencial' + #13, 'EncodeTabletTicketList');
+  Check(EncodeTabletTicketList([]) = 'LISTATICKETS ' + #13, 'Lista vazia');
+  Check(EncodeTabletTicket('P15') = 'TICKET P15' + #13, 'EncodeTabletTicket');
+  Check(EncodeTabletError('FILA_INVALIDA') = 'ERRO FILA_INVALIDA' + #13,
+    'EncodeTabletError');
+end;
+
 procedure TestQueueService;
 var
   Service: TFilaService;
@@ -187,6 +220,7 @@ end;
 begin
   try
     TestProtocol;
+    TestTabletProtocol;
     TestQueueService;
     TestSQLiteRepository;
     WriteLn('OK - testes do nucleo e SQLite passaram.');

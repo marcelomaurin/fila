@@ -171,6 +171,7 @@ In this example:
 | `8095` | Guichê | Fila | request next ticket |
 | `8096` | Panel/client | Fila | query/send panel information in the Fila module |
 | `8196` | Guichê | PainelDesk | send the called ticket to the panel |
+| `8097` | Tablet | Fila | remote touch screen for taking tickets |
 
 In a real deployment, these ports must be open in the firewall.
 

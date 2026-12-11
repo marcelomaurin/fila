@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_settings">Настройки</string>
+    <string name="title_default">Возьмите талон</string>
+    <string name="subtitle_touch">Выберите тип обслуживания</string>
+    <string name="your_ticket">Ваш талон</string>
+    <string name="take_printed_ticket">Ожидайте вызова на табло</string>
+    <string name="status_not_configured">Нажмите и удерживайте заголовок, чтобы настроить сервер Fila</string>
+    <string name="status_connected">Подключено к Fila: %1$s</string>
+    <string name="status_no_queues">В Fila нет включённых очередей</string>
+    <string name="status_requesting">Запрос талона…</string>
+    <string name="status_testing">Проверка соединения…</string>
+    <string name="status_printing">Печать…</string>
+    <string name="error_connection">Нет связи с Fila по адресу %1$s:%2$d</string>
+    <string name="error_invalid_response">Неверный ответ Fila</string>
+    <string name="error_from_fila">Ответ Fila: %1$s</string>
+    <string name="error_try_again">Не удалось выдать талон. Попробуйте ещё раз.</string>
+    <string name="test_ok">Соединение OK: типов талонов — %1$d</string>
+    <string name="label_host">IP-адрес Fila</string>
+    <string name="label_port">Порт (по умолчанию 8097)</string>
+    <string name="label_ticket_seconds">Секунд показа талона</string>
+    <string name="label_title">Заголовок экрана (необязательно)</string>
+    <string name="label_language">Язык</string>
+    <string name="button_test">Проверить соединение</string>
+    <string name="button_save">Сохранить</string>
+    <string name="label_bt_print">Печатать талон на планшете (Bluetooth-принтер)</string>
+    <string name="label_bt_printer">Сопряжённый Bluetooth-принтер</string>
+    <string name="button_test_print">Пробная печать</string>
+    <string name="bt_no_paired">Нет сопряжённых принтеров. Выполните сопряжение в настройках Bluetooth Android.</string>
+    <string name="bt_print_ok">Отправлено на печать</string>
+    <string name="bt_print_error">Ошибка принтера: %1$s</string>
+    <string name="ticket_footer">Ожидайте вызова</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_settings">الإعدادات</string>
+    <string name="title_default">اسحب رقمك</string>
+    <string name="subtitle_touch">المس نوع الخدمة</string>
+    <string name="your_ticket">رقمك</string>
+    <string name="take_printed_ticket">انتظر النداء على الشاشة</string>
+    <string name="status_not_configured">المس العنوان مطولًا لإعداد خادم Fila</string>
+    <string name="status_connected">متصل بـ Fila على %1$s</string>
+    <string name="status_no_queues">لا توجد طوابير مفعّلة في Fila</string>
+    <string name="status_requesting">جارٍ طلب الرقم…</string>
+    <string name="status_testing">جارٍ اختبار الاتصال…</string>
+    <string name="status_printing">جارٍ الطباعة…</string>
+    <string name="error_connection">لا يوجد اتصال بـ Fila على %1$s:%2$d</string>
+    <string name="error_invalid_response">استجابة غير صالحة من Fila</string>
+    <string name="error_from_fila">ردّ Fila: %1$s</string>
+    <string name="error_try_again">تعذّر إصدار الرقم. حاول مرة أخرى.</string>
+    <string name="test_ok">الاتصال سليم: %1$d نوع/أنواع تذاكر</string>
+    <string name="label_host">عنوان IP لـ Fila</string>
+    <string name="label_port">المنفذ (الافتراضي 8097)</string>
+    <string name="label_ticket_seconds">ثوانٍ لعرض الرقم</string>
+    <string name="label_title">عنوان الشاشة (اختياري)</string>
+    <string name="label_language">اللغة</string>
+    <string name="button_test">اختبار الاتصال</string>
+    <string name="button_save">حفظ</string>
+    <string name="label_bt_print">طباعة التذكرة على الجهاز اللوحي (طابعة بلوتوث)</string>
+    <string name="label_bt_printer">طابعة بلوتوث مقترنة</string>
+    <string name="button_test_print">طباعة تجريبية</string>
+    <string name="bt_no_paired">لا توجد طابعة مقترنة. قم بالإقران من إعدادات بلوتوث في Android.</string>
+    <string name="bt_print_ok">تم إرسال الطباعة</string>
+    <string name="bt_print_error">خطأ في الطابعة: %1$s</string>
+    <string name="ticket_footer">انتظر النداء</string>
+</resources>

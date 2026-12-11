@@ -171,6 +171,7 @@ In diesem Beispiel:
 | `8095` | Guichê | Fila | nächste Nummer anfordern |
 | `8096` | Anzeige/Client | Fila | Abfrage/Übermittlung von Anzeigeinformationen im Modul Fila |
 | `8196` | Guichê | PainelDesk | aufgerufene Nummer an die Anzeige senden |
+| `8097` | Tablet | Fila | entfernter Touchscreen zum Ziehen einer Nummer |
 
 Im Produktivbetrieb müssen diese Ports in der Firewall freigegeben sein.
 

@@ -1,0 +1,64 @@
+name: TabletTouch build
+
+concurrency:
+  group: tablettouch-${{ github.ref }}
+  cancel-in-progress: true
+
+on:
+  push:
+    branches:
+      - master
+      - 'feat/**'
+    paths:
+      - 'TabletTouch/**'
+      - '.github/workflows/tablettouch-build.yml'
+  pull_request:
+    branches:
+      - master
+    paths:
+      - 'TabletTouch/**'
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout TabletTouch
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            TabletTouch
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install Android SDK 34
+        shell: bash
+        run: |
+          set -euo pipefail
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKMANAGER" --licenses >/dev/null || true
+          "$SDKMANAGER" "platforms;android-34" "build-tools;34.0.0"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Unit tests
+        working-directory: TabletTouch
+        run: gradle --no-daemon testDebugUnitTest
+
+      - name: Build debug APK
+        working-directory: TabletTouch
+        run: gradle --no-daemon assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: TabletTouch-debug
+          path: TabletTouch/app/build/outputs/apk/debug/app-debug.apk

@@ -171,6 +171,7 @@ In questo esempio:
 | `8095` | Guichê | Fila | richiedere il numero successivo |
 | `8096` | Display/client | Fila | consultazione/invio di informazioni del display nel modulo Fila |
 | `8196` | Guichê | PainelDesk | inviare il numero chiamato al display |
+| `8097` | Tablet | Fila | touch screen remoto per ritirare il numero |
 
 In un ambiente reale, queste porte devono essere aperte nel firewall.
 

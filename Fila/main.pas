@@ -181,7 +181,14 @@ type
     lbIdioma: TLabel;
     cbIdioma: TComboBox;
     FAtualizandoIdioma: Boolean;
+    LTCPTablet: TLTCPComponent;
+    ckAceitaTablet: TCheckBox;
     procedure cbIdiomaChange(Sender: TObject);
+    procedure LTCPTabletConnect(aSocket: TLSocket);
+    procedure LTCPTabletReceive(aSocket: TLSocket);
+    function FilaHabilitada(AQueueId: Integer): Boolean;
+    function NomeFila(AQueueId: Integer): string;
+    function ProcessaComandoTablet(const ACommand, AArgs: string): string;
     procedure SobreProjeto();
     procedure InicializaPersistencia();
     procedure CarregaFilasDoBanco();
@@ -607,6 +614,122 @@ begin
 end;
 
 
+procedure Tfrmmain.LTCPTabletConnect(aSocket: TLSocket);
+begin
+  frmLog.Log('Tablet conectado: ' + aSocket.PeerAddress);
+end;
+
+procedure Tfrmmain.LTCPTabletReceive(aSocket: TLSocket);
+var
+  mensagem, Linha, Command, Args: string;
+  PFim: SizeInt;
+begin
+  aSocket.GetMessage(mensagem);
+  frmlog.Log('Tablet ' + aSocket.PeerAddress + ': ' + mensagem);
+
+  // Cada comando termina em <CR> (aceita tambem <LF>). Uma mensagem TCP pode
+  // trazer mais de um comando; a conexao permanece aberta.
+  mensagem := StringReplace(mensagem, #10, #13, [rfReplaceAll]);
+  while mensagem <> '' do
+  begin
+    PFim := Pos(#13, mensagem);
+    if PFim = 0 then
+      PFim := Length(mensagem) + 1;
+    Linha := Copy(mensagem, 1, PFim - 1);
+    Delete(mensagem, 1, PFim);
+    if TryParseTabletCommand(Linha, Command, Args) then
+      aSocket.SendMessage(ProcessaComandoTablet(Command, Args));
+  end;
+end;
+
+function Tfrmmain.FilaHabilitada(AQueueId: Integer): Boolean;
+begin
+  case AQueueId of
+    1: Result := cbhab01.Checked;
+    2: Result := cbhab02.Checked;
+    3: Result := cbhab03.Checked;
+    4: Result := cbhab04.Checked;
+    5: Result := cbhab05.Checked;
+  else
+    Result := False;
+  end;
+end;
+
+function Tfrmmain.NomeFila(AQueueId: Integer): string;
+begin
+  case AQueueId of
+    1: Result := edTipo1.Text;
+    2: Result := edTipo2.Text;
+    3: Result := edTipo3.Text;
+    4: Result := edTipo4.Text;
+    5: Result := edTipo5.Text;
+  else
+    Result := '';
+  end;
+end;
+
+{ Comandos do tablet (porta 8097, cada linha termina em <CR>):
+    LISTATICKETS             -> LISTATICKETS 1=Normal;2=Preferencial  (filas habilitadas)
+    SOLICITATICKET <fila>    -> TICKET <senha>  (imprime o ticket no Fila)
+    erro                     -> ERRO <motivo> }
+function Tfrmmain.ProcessaComandoTablet(const ACommand, AArgs: string): string;
+var
+  QueueId, Habilitadas, Unica: Integer;
+  Itens: array of string;
+  Senha: string;
+begin
+  if ACommand = 'LISTATICKETS' then
+  begin
+    SetLength(Itens, 0);
+    for QueueId := 1 to 5 do
+      if FilaHabilitada(QueueId) then
+      begin
+        SetLength(Itens, Length(Itens) + 1);
+        Itens[High(Itens)] := EncodeTabletQueueItem(QueueId, NomeFila(QueueId));
+      end;
+    Exit(EncodeTabletTicketList(Itens));
+  end;
+
+  if ACommand = 'SOLICITATICKET' then
+  begin
+    if AArgs = '' then
+    begin
+      // Sem parametro: aceito somente quando ha uma unica fila habilitada.
+      Habilitadas := 0;
+      Unica := 0;
+      for QueueId := 1 to 5 do
+        if FilaHabilitada(QueueId) then
+        begin
+          Inc(Habilitadas);
+          Unica := QueueId;
+        end;
+      if Habilitadas <> 1 then
+        Exit(EncodeTabletError('INFORME_A_FILA'));
+      QueueId := Unica;
+    end
+    else if (not TryStrToInt(AArgs, QueueId)) or (QueueId < 1) or (QueueId > 5) then
+      Exit(EncodeTabletError('FILA_INVALIDA'));
+
+    if not FilaHabilitada(QueueId) then
+      Exit(EncodeTabletError('FILA_DESABILITADA'));
+    if frmMenu = nil then
+      Exit(EncodeTabletError('FILA_NAO_INICIADO'));
+    try
+      Senha := frmMenu.Imprime(QueueId);
+      frmlog.Log('Tablet emitiu senha ' + Senha + ' na fila ' + IntToStr(QueueId));
+      Exit(EncodeTabletTicket(Senha));
+    except
+      on E: Exception do
+      begin
+        frmlog.Log('Tablet SOLICITATICKET: ' + E.Message);
+        Exit(EncodeTabletError('FALHA ' + E.Message));
+      end;
+    end;
+  end;
+
+  Result := EncodeTabletError('COMANDO_DESCONHECIDO');
+end;
+
 procedure Tfrmmain.edCont2Change(Sender: TObject);
 begin
 end;
@@ -727,6 +850,21 @@ begin
   end;
   cbIdioma.OnChange := @cbIdiomaChange;
 
+  ckAceitaTablet := TCheckBox.Create(Self);
+  ckAceitaTablet.Parent := tbIniciar;
+  ckAceitaTablet.Left := 16;
+  ckAceitaTablet.Top := 72;
+  ckAceitaTablet.Caption := 'Aceitar tablet (tela touch, porta 8097)';
+  ckAceitaTablet.Checked := FSETMAIN.AceitaTablet;
+
+  // Porta do tablet (tela touch remota para retirada de senha)
+  LTCPTablet := TLTCPComponent.Create(Self);
+  LTCPTablet.Port := FILA_PORT_TABLET;
+  LTCPTablet.Timeout := 0;
+  LTCPTablet.ReuseAddress := True;
+  LTCPTablet.OnConnect := @LTCPTabletConnect;
+  LTCPTablet.OnReceive := @LTCPTabletReceive;
+
   TraduzirTodosFormularios;
 end;
 
@@ -785,6 +923,8 @@ begin
 
   FSETMAIN.PainelMaximizar:=  ckPainelMaximizar.Checked;
   FSETMAIN.PainelEsquerdo:=  ckPainelEsquerdo.Checked;
+  if Assigned(ckAceitaTablet) then
+    FSETMAIN.AceitaTablet := ckAceitaTablet.Checked;
   FSETMAIN.RotuloTopo:= edRotuloTopo.text;
 
   FSETMAIN.FonteSize:= seFonteSize.Value;
@@ -902,6 +1042,12 @@ begin
     TrayIcon1.Visible:=true;
     LTCPComponent1.Listen(FILA_PORT_GUICHE);
     LTCPComponent2.Listen(FILA_PORT_AUX);
+    if not FSETMAIN.AceitaTablet then
+      frmlog.Log('Tablet: desativado nas configuracoes')
+    else if not LTCPTablet.Listen(FILA_PORT_TABLET) then
+      frmlog.Log('Tablet: falha ao abrir a porta ' + IntToStr(FILA_PORT_TABLET))
+    else
+      frmlog.Log('Tablet: escutando a porta ' + IntToStr(FILA_PORT_TABLET));
     frmmenu.show;
   end
   else

@@ -11,6 +11,7 @@ const
   FILA_PORT_GUICHE = 8095;
   FILA_PORT_AUX = 8096;
   FILA_PORT_PAINEL = 8196;
+  FILA_PORT_TABLET = 8097;
 
 function EncodeCallRequest(AQueueId: Integer; const ADeskId: string): string;
 function EncodeTicketResponse(AQueueId: Integer; const ATicket: string): string;
@@ -30,6 +31,20 @@ function TryParseLifecycleCommand(const AData: string; out AAction,
   ATicket, ADeskId, ADetails: string): Boolean;
 function TryParseLifecycleResponse(const AData: string; out AOk: Boolean;
   out AAction, ATicket: string): Boolean;
+
+{ Protocolo do tablet (porta FILA_PORT_TABLET) - texto simples, cada linha termina em <CR>
+    Tablet -> Fila: LISTATICKETS<CR>
+    Fila -> Tablet: LISTATICKETS 1=Normal;2=Preferencial<CR>   (filas habilitadas)
+    Tablet -> Fila: SOLICITATICKET <fila><CR>
+    Fila -> Tablet: TICKET <senha><CR>   ou   ERRO <motivo><CR> }
+function EncodeTabletCommand(const ACommand, AArgs: string): string;
+function TryParseTabletCommand(const AData: string; out ACommand,
+  AArgs: string): Boolean;
+function TabletSafeText(const AText: string): string;
+function EncodeTabletQueueItem(AQueueId: Integer; const AName: string): string;
+function EncodeTabletTicketList(const AItems: array of string): string;
+function EncodeTabletTicket(const ATicket: string): string;
+function EncodeTabletError(const AReason: string): string;
 
 implementation
 
@@ -245,6 +260,75 @@ begin
 
   AOk := Status = 'OK';
   Result := (AAction <> '') and (ATicket <> '');
+end;
+
+function EncodeTabletCommand(const ACommand, AArgs: string): string;
+begin
+  Result := UpperCase(Trim(ACommand));
+  if Trim(AArgs) <> '' then
+    Result := Result + ' ' + Trim(AArgs);
+  Result := Result + #13;
+end;
+
+function TryParseTabletCommand(const AData: string; out ACommand,
+  AArgs: string): Boolean;
+var
+  S: string;
+  PSpace: SizeInt;
+begin
+  ACommand := '';
+  AArgs := '';
+  S := Trim(StripLineBreaks(AData));
+  PSpace := Pos(' ', S);
+  if PSpace > 0 then
+  begin
+    ACommand := UpperCase(Copy(S, 1, PSpace - 1));
+    AArgs := Trim(Copy(S, PSpace + 1, MaxInt));
+  end
+  else
+    ACommand := UpperCase(S);
+  Result := ACommand <> '';
+end;
+
+function TabletSafeText(const AText: string): string;
+const
+  Reserved: array[0..3] of Char = (';', '=', #13, #10);
+var
+  C: Char;
+begin
+  Result := AText;
+  for C in Reserved do
+    Result := StringReplace(Result, C, ' ', [rfReplaceAll]);
+  Result := Trim(Result);
+end;
+
+function EncodeTabletQueueItem(AQueueId: Integer; const AName: string): string;
+begin
+  Result := IntToStr(AQueueId) + '=' + TabletSafeText(AName);
+end;
+
+function EncodeTabletTicketList(const AItems: array of string): string;
+var
+  I: Integer;
+begin
+  Result := 'LISTATICKETS ';
+  for I := Low(AItems) to High(AItems) do
+  begin
+    if I > Low(AItems) then
+      Result := Result + ';';
+    Result := Result + AItems[I];
+  end;
+  Result := Result + #13;
+end;
+
+function EncodeTabletTicket(const ATicket: string): string;
+begin
+  Result := 'TICKET ' + TabletSafeText(ATicket) + #13;
+end;
+
+function EncodeTabletError(const AReason: string): string;
+begin
+  Result := 'ERRO ' + TabletSafeText(AReason) + #13;
 end;
 
 end.

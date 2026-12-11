@@ -171,6 +171,7 @@ Dans cet exemple :
 | `8095` | Guichê | Fila | demander le ticket suivant |
 | `8096` | Écran/client | Fila | consultation/envoi d'informations d'affichage dans le module Fila |
 | `8196` | Guichê | PainelDesk | envoyer le ticket appelé à l'écran |
+| `8097` | Tablette | Fila | écran tactile distant pour prendre un ticket |
 
 En environnement réel, ces ports doivent être ouverts dans le pare-feu.
 

@@ -81,6 +81,7 @@ type
 
         FPainelMaximizar : boolean;
         FPainelEsquerdo : boolean;
+        FAceitaTablet : boolean;
         FRotuloTopo : String;
         FFonteSize : integer;
         Freset : boolean;
@@ -167,6 +168,7 @@ type
 
         property PainelMaximizar : boolean read FPainelMaximizar write FPainelMaximizar;
         property PainelEsquerdo : boolean read FPainelEsquerdo write FPainelEsquerdo;
+        property AceitaTablet : boolean read FAceitaTablet write FAceitaTablet;
         property RotuloTopo : String read FRotuloTopo write FRotuloTopo;
         property FonteSize : integer read FFonteSize write FFonteSize;
         property Reset : boolean read FReset write FReset;
@@ -552,6 +554,10 @@ begin
     begin
       FPainelEsquerdo := StrToBool(RetiraInfo(arquivo.Strings[posicao]));
     end;
+    if  BuscaChave(arquivo,'ACEITATABLET:',posicao) then
+    begin
+      FAceitaTablet := StrToBool(RetiraInfo(arquivo.Strings[posicao]));
+    end;
     if  BuscaChave(arquivo,'ROTULOTOPO:',posicao) then
     begin
       FRotuloTopo := RetiraInfo(arquivo.Strings[posicao]);
@@ -661,6 +667,7 @@ begin
   arquivo.Append('ABREV05:'+ FAbrev05);
   arquivo.Append('PAINELMAXIMIZAR:'+ booltostr(FPainelMaximizar));
   arquivo.Append('PAINELESQUERDO:'+ booltostr(FPainelEsquerdo));
+  arquivo.Append('ACEITATABLET:'+ booltostr(FAceitaTablet));
   arquivo.Append('ROTULOTOPO:'+ FRotuloTopo);
   arquivo.Append('FONTESIZE:'+ inttostr(FFonteSize));
   arquivo.Append('RESET:'+ booltostr(FRESET));

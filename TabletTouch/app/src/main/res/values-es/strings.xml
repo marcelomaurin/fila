@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_settings">Configuración</string>
+    <string name="title_default">Retire su turno</string>
+    <string name="subtitle_touch">Toque el tipo de atención</string>
+    <string name="your_ticket">Su turno</string>
+    <string name="take_printed_ticket">Espere su llamada en la pantalla</string>
+    <string name="status_not_configured">Mantenga pulsado el título para configurar el servidor Fila</string>
+    <string name="status_connected">Conectado a Fila en %1$s</string>
+    <string name="status_no_queues">Ninguna fila habilitada en Fila</string>
+    <string name="status_requesting">Solicitando turno…</string>
+    <string name="status_testing">Probando conexión…</string>
+    <string name="status_printing">Imprimiendo…</string>
+    <string name="error_connection">Sin conexión con Fila en %1$s:%2$d</string>
+    <string name="error_invalid_response">Respuesta inválida de Fila</string>
+    <string name="error_from_fila">Fila respondió: %1$s</string>
+    <string name="error_try_again">No se pudo emitir el turno. Inténtelo de nuevo.</string>
+    <string name="test_ok">Conexión OK: %1$d tipo(s) de ticket</string>
+    <string name="label_host">Dirección IP de Fila</string>
+    <string name="label_port">Puerto (predeterminado 8097)</string>
+    <string name="label_ticket_seconds">Segundos mostrando el turno</string>
+    <string name="label_title">Título de la pantalla (opcional)</string>
+    <string name="label_language">Idioma</string>
+    <string name="button_test">Probar conexión</string>
+    <string name="button_save">Guardar</string>
+    <string name="label_bt_print">Imprimir el ticket en la tablet (impresora Bluetooth)</string>
+    <string name="label_bt_printer">Impresora Bluetooth emparejada</string>
+    <string name="button_test_print">Imprimir prueba</string>
+    <string name="bt_no_paired">Ninguna impresora emparejada. Emparéjela en los ajustes de Bluetooth de Android.</string>
+    <string name="bt_print_ok">Impresión enviada</string>
+    <string name="bt_print_error">Error de impresora: %1$s</string>
+    <string name="ticket_footer">Espere su llamada</string>
+</resources>
